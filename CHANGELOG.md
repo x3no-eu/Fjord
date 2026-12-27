@@ -3,6 +3,13 @@
 Wszystkie istotne zmiany w projekcie Fjord są dokumentowane w tym pliku.
 Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 
+## [0.6.3]
+
+- Dodano Web TV z 16 stacjami i wspólny wybór źródeł na ekranie TV na żywo.
+- Rozdzielono numery, logotypy i godziny audycji na liście PVR. Pasek pokazuje postęp programu z EPG.
+- Usunięto przełącznik sprawdzania źródeł. Na komputerach skrót strony używa przeglądarki domyślnej. Na Androidzie pozostaje przeglądanie przez wtyczkę Kodi.
+- Dodano kontrolę zgodności M3U z widokiem Web TV i poprawiono odczyt wersji w GitHub Actions.
+
 ## [0.6.1] - 2026-12-27
 
 ### Added

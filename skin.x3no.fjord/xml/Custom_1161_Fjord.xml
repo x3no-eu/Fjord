@@ -1,0 +1,337 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window id="1161">
+  <defaultcontrol>8610</defaultcontrol>
+  <backgroundcolor>FF080F1E</backgroundcolor>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="FF6D82A2">fjord/night.jpg</texture>
+    </control>
+    <control type="label">
+      <left>84</left>
+      <top>38</top>
+      <width>800</width>
+      <height>48</height>
+      <label>FJORD     /     TV NA ŻYWO</label>
+      <font>fj22</font>
+      <textcolor>FF9AE1FF</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>80</left>
+      <top>85</top>
+      <width>900</width>
+      <height>88</height>
+      <label>Web TV</label>
+      <font>fj66</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>1550</left>
+      <top>60</top>
+      <width>280</width>
+      <height>60</height>
+      <label>$INFO[System.Time(HH:mm)]</label>
+      <font>fj32</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+      <visible>!Skin.HasSetting(FjordNoClock)</visible>
+    </control>
+    <control type="label">
+      <left>920</left>
+      <top>107</top>
+      <width>910</width>
+      <height>52</height>
+      <label>$INFO[Container(8610).ListItem.Label]   /   $INFO[Container(8610).ListItem.Label2]</label>
+      <font>fj28</font>
+      <textcolor>FFE7F4FF</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="panel" id="8610">
+      <left>68</left>
+      <top>190</top>
+      <width>1784</width>
+      <height>772</height>
+      <onleft>8610</onleft>
+      <onright>8610</onright>
+      <onup>8610</onup>
+      <ondown>8610</ondown>
+      <orientation>vertical</orientation>
+      <scrolltime>160</scrolltime>
+      <itemlayout width="446" height="193">
+        <control type="image">
+          <left>8</left>
+          <top>7</top>
+          <width>430</width>
+          <height>179</height>
+          <texture colordiffuse="ED11233E" border="30">fjord/solid.png</texture>
+        </control>
+        <control type="label">
+          <left>35</left>
+          <top>18</top>
+          <width>85</width>
+          <height>44</height>
+          <label>$INFO[ListItem.Property(number)]</label>
+          <font>fj24</font>
+          <textcolor>FFBCD6EC</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>135</left>
+          <top>18</top>
+          <width>274</width>
+          <height>44</height>
+          <label>$INFO[ListItem.Property(section)]</label>
+          <font>fj22</font>
+          <textcolor>FFBCD6EC</textcolor>
+          <align>right</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>34</left>
+          <top>62</top>
+          <width>377</width>
+          <height>63</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj32</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+          <scroll>false</scroll>
+        </control>
+        <control type="label">
+          <left>35</left>
+          <top>126</top>
+          <width>287</width>
+          <height>43</height>
+          <label>$INFO[ListItem.Label2]</label>
+          <font>fj24</font>
+          <textcolor>FFBCD6EC</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>326</left>
+          <top>126</top>
+          <width>82</width>
+          <height>43</height>
+          <label>TV</label>
+          <font>fj22</font>
+          <textcolor>FF79E8D0</textcolor>
+          <align>right</align>
+          <aligny>center</aligny>
+        </control>
+      </itemlayout>
+      <focusedlayout width="446" height="193">
+        <control type="image">
+          <left>8</left>
+          <top>7</top>
+          <width>430</width>
+          <height>179</height>
+          <texture colordiffuse="FFFFFFFF" border="30">fjord/solid.png</texture>
+        </control>
+        <control type="label">
+          <left>35</left>
+          <top>18</top>
+          <width>85</width>
+          <height>44</height>
+          <label>$INFO[ListItem.Property(number)]</label>
+          <font>fj24</font>
+          <textcolor>FF224769</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>135</left>
+          <top>18</top>
+          <width>274</width>
+          <height>44</height>
+          <label>$INFO[ListItem.Property(section)]</label>
+          <font>fj22</font>
+          <textcolor>FF224769</textcolor>
+          <align>right</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>34</left>
+          <top>62</top>
+          <width>377</width>
+          <height>63</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj32</font>
+          <textcolor>FF0A172D</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+          <scroll>true</scroll>
+        </control>
+        <control type="label">
+          <left>35</left>
+          <top>126</top>
+          <width>287</width>
+          <height>43</height>
+          <label>$INFO[ListItem.Label2]</label>
+          <font>fj24</font>
+          <textcolor>FF224769</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>326</left>
+          <top>126</top>
+          <width>82</width>
+          <height>43</height>
+          <label>GRAJ</label>
+          <font>fj22</font>
+          <textcolor>FF006A78</textcolor>
+          <align>right</align>
+          <aligny>center</aligny>
+        </control>
+      </focusedlayout>
+      <content>
+        <item id="1">
+          <label>Euronews Polska</label>
+          <label2>Informacje</label2>
+          <property name="number">01</property>
+          <property name="section">INFORMACJE</property>
+          <onclick>PlayMedia(https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8)</onclick>
+        </item>
+        <item id="2">
+          <label>Telewizja Biznesowa</label>
+          <label2>Gospodarka</label2>
+          <property name="number">02</property>
+          <property name="section">INFORMACJE</property>
+          <onclick>PlayMedia(https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8)</onclick>
+        </item>
+        <item id="3">
+          <label>Super Express TV</label>
+          <label2>Informacje</label2>
+          <property name="number">03</property>
+          <property name="section">INFORMACJE</property>
+          <onclick>PlayMedia(https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8)</onclick>
+        </item>
+        <item id="4">
+          <label>Echo24</label>
+          <label2>Wrocław</label2>
+          <property name="number">04</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8)</onclick>
+        </item>
+        <item id="5">
+          <label>TVT</label>
+          <label2>Rybnik</label2>
+          <property name="number">05</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://live.streamtvt.pl/LiveAppStreamTVT/streams/853271271313930867905724.m3u8)</onclick>
+        </item>
+        <item id="6">
+          <label>Telewizja Jasło</label>
+          <label2>Jasło</label2>
+          <property name="number">06</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8)</onclick>
+        </item>
+        <item id="7">
+          <label>TV Imperium</label>
+          <label2>Gliwice</label2>
+          <property name="number">07</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8)</onclick>
+        </item>
+        <item id="8">
+          <label>TV ASTA</label>
+          <label2>Piła</label2>
+          <property name="number">08</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8)</onclick>
+        </item>
+        <item id="9">
+          <label>Sfera TV</label>
+          <label2>Śląsk</label2>
+          <property name="number">09</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://stream.sferatv.pl/sferatvlive/live.m3u8)</onclick>
+        </item>
+        <item id="10">
+          <label>TVK Stella</label>
+          <label2>Stalowa Wola</label2>
+          <property name="number">10</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://stream.tvkstella.pl/stella/stella.m3u8)</onclick>
+        </item>
+        <item id="11">
+          <label>dlaCiebie.tv</label>
+          <label2>Jaworzno</label2>
+          <property name="number">11</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8)</onclick>
+        </item>
+        <item id="12">
+          <label>TV Białogard</label>
+          <label2>Białogard</label2>
+          <property name="number">12</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://bsmbialogard.pl/live/index.m3u8)</onclick>
+        </item>
+        <item id="13">
+          <label>TV Regionalna Lubin</label>
+          <label2>Lubin</label2>
+          <property name="number">13</property>
+          <property name="section">REGIONALNE</property>
+          <onclick>PlayMedia(https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8)</onclick>
+        </item>
+        <item id="14">
+          <label>Twoja.TV</label>
+          <label2>Rozrywka</label2>
+          <property name="number">14</property>
+          <property name="section">ROZRYWKA</property>
+          <onclick>PlayMedia(https://stream.twoja.tv/ttv_hls/live.m3u8)</onclick>
+        </item>
+        <item id="15">
+          <label>4FUN.TV</label>
+          <label2>Muzyka</label2>
+          <property name="number">15</property>
+          <property name="section">ROZRYWKA</property>
+          <onclick>PlayMedia(https://stream.4fun.tv:8888/hls/4f.m3u8)</onclick>
+        </item>
+        <item id="16">
+          <label>4FUN Kids</label>
+          <label2>Dla dzieci</label2>
+          <property name="number">16</property>
+          <property name="section">ROZRYWKA</property>
+          <onclick>PlayMedia(https://stream.4fun.tv:8889/hls/4fk.m3u8)</onclick>
+        </item>
+      </content>
+    </control>
+    <control type="label">
+      <left>84</left>
+      <top>979</top>
+      <width>1250</width>
+      <height>58</height>
+      <label>OK    Oglądaj        /        Wstecz    Źródła TV</label>
+      <font>fj25</font>
+      <textcolor>FFCEE4F6</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>1440</left>
+      <top>979</top>
+      <width>390</width>
+      <height>58</height>
+      <label>$INFO[Container(8610).CurrentItem]   /   $INFO[Container(8610).NumItems]</label>
+      <font>fj25</font>
+      <textcolor>FFCEE4F6</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+    </control>
+  </controls>
+</window>

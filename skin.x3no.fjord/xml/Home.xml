@@ -606,8 +606,7 @@
         <onright>7102</onright>
         <onback>7100</onback>
         <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
-        <onclick condition="!String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=fjord",return)</onclick>
-        <onclick condition="String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=lives",return)</onclick>
+        <onclick>ActivateWindow(1160)</onclick>
       </control>
       <control type="group">
         <left>691</left>

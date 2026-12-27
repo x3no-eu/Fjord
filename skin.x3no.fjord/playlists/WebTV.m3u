@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Euronews.pl@FAST" group-title="Informacje" tvg-name="Euronews Polska" fjord-detail="Informacje",Euronews Polska
+https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
+#EXTINF:-1 tvg-id="TelewizjaBiznesowa.pl@SD" group-title="Informacje" tvg-name="Telewizja Biznesowa" fjord-detail="Gospodarka",Telewizja Biznesowa
+https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8
+#EXTINF:-1 tvg-id="SuperExpressTV.pl@FAST" group-title="Informacje" tvg-name="Super Express TV" fjord-detail="Informacje",Super Express TV
+https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8
+#EXTINF:-1 tvg-id="Echo24.pl@SD" group-title="Regionalne" tvg-name="Echo24" fjord-detail="Wrocław",Echo24
+https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8
+#EXTINF:-1 tvg-id="TVT.pl@SD" group-title="Regionalne" tvg-name="TVT" fjord-detail="Rybnik",TVT
+https://live.streamtvt.pl/LiveAppStreamTVT/streams/853271271313930867905724.m3u8
+#EXTINF:-1 tvg-id="TelewizjaJaslo.pl@SD" group-title="Regionalne" tvg-name="Telewizja Jasło" fjord-detail="Jasło",Telewizja Jasło
+https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TelewizjaImperium.pl@SD" group-title="Regionalne" tvg-name="TV Imperium" fjord-detail="Gliwice",TV Imperium
+https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8
+#EXTINF:-1 tvg-id="TVASTA.pl@SD" group-title="Regionalne" tvg-name="TV ASTA" fjord-detail="Piła",TV ASTA
+https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SferaTV.pl@SD" group-title="Regionalne" tvg-name="Sfera TV" fjord-detail="Śląsk",Sfera TV
+https://stream.sferatv.pl/sferatvlive/live.m3u8
+#EXTINF:-1 tvg-id="TVKStella.pl@SD" group-title="Regionalne" tvg-name="TVK Stella" fjord-detail="Stalowa Wola",TVK Stella
+https://stream.tvkstella.pl/stella/stella.m3u8
+#EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" group-title="Regionalne" tvg-name="dlaCiebie.tv" fjord-detail="Jaworzno",dlaCiebie.tv
+https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8
+#EXTINF:-1 tvg-id="BialogardzkaTelewizjaKablowa.pl@HD" group-title="Regionalne" tvg-name="TV Białogard" fjord-detail="Białogard",TV Białogard
+https://bsmbialogard.pl/live/index.m3u8
+#EXTINF:-1 tvg-id="TVRegionalnaLubin.pl@SD" group-title="Regionalne" tvg-name="TV Regionalna Lubin" fjord-detail="Lubin",TV Regionalna Lubin
+https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8
+#EXTINF:-1 tvg-id="TwojaTV.pl@SD" group-title="Rozrywka" tvg-name="Twoja.TV" fjord-detail="Rozrywka",Twoja.TV
+https://stream.twoja.tv/ttv_hls/live.m3u8
+#EXTINF:-1 tvg-id="4FunTV.pl@SD" group-title="Rozrywka" tvg-name="4FUN.TV" fjord-detail="Muzyka",4FUN.TV
+https://stream.4fun.tv:8888/hls/4f.m3u8
+#EXTINF:-1 tvg-id="4FunKids.pl@SD" group-title="Rozrywka" tvg-name="4FUN Kids" fjord-detail="Dla dzieci",4FUN Kids
+https://stream.4fun.tv:8889/hls/4fk.m3u8

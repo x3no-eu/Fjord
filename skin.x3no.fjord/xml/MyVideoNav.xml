@@ -383,7 +383,7 @@
               <scrollspeed>55</scrollspeed>
             </control>
           </focusedlayout>
-          <visible>!String.Contains(Container.FolderPath,mode=fjord)</visible>
+          <visible>![String.Contains(Container.FolderPath,mode=fjord) | String.Contains(Container.FolderPath,mode=lives)]</visible>
         </control>
       </control>
       <control type="group">
@@ -439,8 +439,8 @@
             <top>246</top>
             <width>1600</width>
             <height>55</height>
-            <visible>String.Contains(Container.FolderPath,mode=fjord)</visible>
-            <label>$INFO[ListItem.Property(Fjord.Time),,    ]$INFO[ListItem.Property(Fjord.Now)]</label>
+            <visible>[String.Contains(Container.FolderPath,mode=fjord) | String.Contains(Container.FolderPath,mode=lives)]</visible>
+            <label>$INFO[ListItem.Property(Fjord.Time),,    ]$VAR[FJStationNow]</label>
             <font>fj36</font>
             <textcolor>FFFFFFFF</textcolor>
             <align>left</align>
@@ -453,7 +453,7 @@
             <top>307</top>
             <width>1220</width>
             <height>50</height>
-            <visible>String.Contains(Container.FolderPath,mode=fjord)</visible>
+            <visible>[String.Contains(Container.FolderPath,mode=fjord) | String.Contains(Container.FolderPath,mode=lives)]</visible>
             <label>$INFO[ListItem.Property(Fjord.Next),Następnie     ]</label>
             <font>fj28</font>
             <textcolor>DBE6EFFF</textcolor>
@@ -467,7 +467,7 @@
             <top>316</top>
             <width>480</width>
             <height>42</height>
-            <visible>String.Contains(Container.FolderPath,mode=fjord)</visible>
+            <visible>[String.Contains(Container.FolderPath,mode=fjord) | String.Contains(Container.FolderPath,mode=lives)]</visible>
             <label>$INFO[ListItem.Property(Fjord.Guide)]</label>
             <font>fj24</font>
             <textcolor>C8FFFFFF</textcolor>
@@ -479,7 +479,7 @@
             <top>252</top>
             <width>1160</width>
             <height>112</height>
-            <visible>!String.Contains(Container.FolderPath,mode=fjord) + !ListItem.IsParentFolder</visible>
+            <visible>![String.Contains(Container.FolderPath,mode=fjord) | String.Contains(Container.FolderPath,mode=lives)] + !ListItem.IsParentFolder</visible>
             <label>$VAR[FJBlurb]</label>
             <font>fj28</font>
             <textcolor>DBE6EFFF</textcolor>
@@ -543,7 +543,7 @@
               <width>334</width>
               <height>178</height>
               <visible>!String.IsEmpty(ListItem.Property(Fjord.Station))</visible>
-              <texture background="true" diffuse="fjord/mask318.png">$INFO[ListItem.Art(thumb)]</texture>
+              <texture background="true" fallback="fjord/tv.png" diffuse="fjord/mask318.png">$VAR[FJAppIcon]</texture>
               <aspectratio>scale</aspectratio>
             </control>
             <control type="label">
@@ -574,7 +574,7 @@
               <top>232</top>
               <width>328</width>
               <height>28</height>
-              <label>$INFO[ListItem.Property(Fjord.Now)]</label>
+              <label>$VAR[FJStationNow]</label>
               <font>fj22</font>
               <textcolor>CDDAE1EE</textcolor>
               <align>center</align>
@@ -621,7 +621,7 @@
               <width>334</width>
               <height>178</height>
               <visible>!String.IsEmpty(ListItem.Property(Fjord.Station))</visible>
-              <texture background="true" diffuse="fjord/mask318.png">$INFO[ListItem.Art(thumb)]</texture>
+              <texture background="true" fallback="fjord/tv.png" diffuse="fjord/mask318.png">$VAR[FJAppIcon]</texture>
               <aspectratio>scale</aspectratio>
             </control>
             <control type="label">
@@ -654,7 +654,8 @@
               <top>232</top>
               <width>328</width>
               <height>28</height>
-              <label>$INFO[ListItem.Property(Fjord.Now)]</label>
+              <scroll>true</scroll>
+              <label>$VAR[FJStationNow]</label>
               <font>fj22</font>
               <textcolor>CDDAE1EE</textcolor>
               <align>center</align>

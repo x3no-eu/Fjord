@@ -176,12 +176,6 @@
           <selected>Skin.HasSetting(FjordAllowPremium)</selected>
           <onclick>Skin.ToggleSetting(FjordAllowPremium)</onclick>
         </control>
-        <control type="radiobutton" id="8131">
-          <label>Sprawdzaj źródła przed pokazaniem listy</label>
-          <include>DefaultSettingButton</include>
-          <selected>!Skin.HasSetting(FjordSkipCheck)</selected>
-          <onclick>Skin.ToggleSetting(FjordSkipCheck)</onclick>
-        </control>
         <control type="radiobutton" id="8132">
           <label>Pokaż źródła z błędami</label>
           <include>DefaultSettingButton</include>
@@ -189,7 +183,7 @@
           <onclick>Skin.ToggleSetting(FjordShowFailed)</onclick>
         </control>
         <control type="radiobutton" id="8133">
-          <label>Ukryj pozycje tylko do Brave</label>
+          <label>Ukryj pozycje wymagające przeglądarki</label>
           <include>DefaultSettingButton</include>
           <selected>Skin.HasSetting(FjordHideWeb)</selected>
           <onclick>Skin.ToggleSetting(FjordHideWeb)</onclick>

@@ -154,6 +154,7 @@
       </focusedlayout>
       <content>
         <item>
+          <visible>System.AddonIsEnabled(plugin.video.youtube)</visible>
           <label>Szukaj</label>
           <label2>Znajdź film lub kanał.</label2>
           <icon>fjord/nav0.png</icon>
@@ -163,15 +164,21 @@
           <label>Przeglądaj</label>
           <label2>Otwórz katalog YouTube.</label2>
           <icon>fjord/nav1.png</icon>
-          <onclick>ActivateWindow(Videos,"plugin://plugin.video.youtube/",return)</onclick>
+          <onclick condition="System.AddonIsEnabled(plugin.video.youtube)">ActivateWindow(Videos,"plugin://plugin.video.youtube/",return)</onclick>
+          <onclick condition="!System.HasAddon(plugin.video.youtube)">InstallAddon(plugin.video.youtube)</onclick>
+          <onclick condition="System.HasAddon(plugin.video.youtube) + !System.AddonIsEnabled(plugin.video.youtube)">ActivateWindow(AddonBrowser,addons://user/xbmc.addon.video,return)</onclick>
         </item>
         <item>
-          <label>W Brave</label>
-          <label2>Otwórz stronę YouTube w Brave.</label2>
+          <label>W przeglądarce</label>
+          <label2>Otwórz stronę w domyślnej przeglądarce.</label2>
           <icon>fjord/nav4.png</icon>
-          <onclick>System.Exec(/usr/bin/open -b com.brave.Browser https://www.youtube.com/)</onclick>
+          <visible>!System.Platform.Android + [System.Platform.OSX | System.Platform.Windows | System.Platform.Linux]</visible>
+          <onclick condition="System.Platform.OSX">System.Exec(/usr/bin/open https://www.youtube.com/)</onclick>
+          <onclick condition="System.Platform.Windows">System.Exec(cmd.exe /d /c start https://www.youtube.com/)</onclick>
+          <onclick condition="System.Platform.Linux + !System.Platform.Android">System.Exec(xdg-open https://www.youtube.com/)</onclick>
         </item>
         <item>
+          <visible>System.AddonIsEnabled(plugin.video.youtube)</visible>
           <label>Ustawienia</label>
           <label2>Konto i odtwarzanie.</label2>
           <icon>fjord/nav9.png</icon>

@@ -61,131 +61,91 @@
           <scrolltime tween="cubic" easing="out">210</scrolltime>
           <preloaditems>3</preloaditems>
           <itemlayout width="912" height="102">
-            <control type="image">
-              <left>18</left>
-              <top>14</top>
-              <width>76</width>
-              <height>74</height>
-              <texture background="true" fallback="DefaultFolder.png">$VAR[FJAppIcon]</texture>
-              <aspectratio>keep</aspectratio>
-            </control>
-            <control type="label">
-              <left>115</left>
-              <top>8</top>
-              <width>750</width>
-              <height>50</height>
-              <label>$INFO[ListItem.ChannelNumberLabel,,    ]$INFO[ListItem.ChannelName]</label>
-              <font>fj28</font>
-              <textcolor>FFFFFFFF</textcolor>
-              <align>left</align>
-              <aligny>center</aligny>
-            </control>
-            <control type="label">
-              <left>116</left>
-              <top>55</top>
-              <width>750</width>
-              <height>37</height>
-              <label>$INFO[ListItem.Title]</label>
-              <font>fj22</font>
-              <textcolor>BCFFFFFF</textcolor>
-              <align>left</align>
-              <aligny>center</aligny>
-            </control>
-            <control type="label">
-              <left>858</left>
-              <top>0</top>
-              <width>48</width>
-              <height>100</height>
-              <visible>ListItem.IsFolder</visible>
-              <label>›</label>
-              <font>fj38</font>
-              <textcolor>90FFFFFF</textcolor>
-              <align>center</align>
-              <aligny>center</aligny>
-            </control>
-            <control type="progress">
-              <left>116</left>
-              <top>91</top>
-              <width>701</width>
-              <height>3</height>
-              <visible>Integer.IsGreater(ListItem.PercentPlayed,0) + !Integer.IsGreater(ListItem.PercentPlayed,97)</visible>
-              <info>ListItem.PercentPlayed</info>
-              <lefttexture>-</lefttexture>
-              <righttexture>-</righttexture>
-              <overlaytexture>-</overlaytexture>
-              <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
-              <midtexture>colors/white.png</midtexture>
-            </control>
-          </itemlayout>
-          <focusedlayout width="912" height="102">
-            <control type="image">
-              <left>0</left>
-              <top>4</top>
-              <width>912</width>
-              <height>94</height>
-              <texture border="30">fjord/solid.png</texture>
-            </control>
-            <control type="image">
-              <left>18</left>
-              <top>14</top>
-              <width>76</width>
-              <height>74</height>
-              <texture background="true" fallback="DefaultFolder.png">$VAR[FJAppIcon]</texture>
-              <aspectratio>keep</aspectratio>
-            </control>
-            <control type="label">
-              <left>115</left>
-              <top>8</top>
-              <width>750</width>
-              <height>50</height>
-              <label>$INFO[ListItem.ChannelNumberLabel,,    ]$INFO[ListItem.ChannelName]</label>
-              <font>fj28</font>
-              <textcolor>FF0A111C</textcolor>
-              <align>left</align>
-              <aligny>center</aligny>
-              <scroll>true</scroll>
-              <scrollspeed>55</scrollspeed>
-            </control>
-            <control type="label">
-              <left>116</left>
-              <top>55</top>
-              <width>750</width>
-              <height>37</height>
-              <label>$INFO[ListItem.Title]</label>
-              <font>fj22</font>
-              <textcolor>CD151922</textcolor>
-              <align>left</align>
-              <aligny>center</aligny>
-            </control>
-            <control type="label">
-              <left>858</left>
-              <top>0</top>
-              <width>48</width>
-              <height>100</height>
-              <visible>ListItem.IsFolder</visible>
-              <label>›</label>
-              <font>fj38</font>
-              <textcolor>AA101218</textcolor>
-              <align>center</align>
-              <aligny>center</aligny>
-            </control>
-            <control type="progress">
-              <left>116</left>
-              <top>91</top>
-              <width>701</width>
-              <height>3</height>
-              <visible>Integer.IsGreater(ListItem.PercentPlayed,0) + !Integer.IsGreater(ListItem.PercentPlayed,97)</visible>
-              <info>ListItem.PercentPlayed</info>
-              <lefttexture>-</lefttexture>
-              <righttexture>-</righttexture>
-              <overlaytexture>-</overlaytexture>
-              <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
-              <midtexture>colors/white.png</midtexture>
-            </control>
-          </focusedlayout>
+          <control type="image">
+            <left>0</left><top>4</top><width>912</width><height>94</height>
+            <texture border="30" colordiffuse="B311243F">fjord/solid.png</texture>
+          </control>
+          <control type="label">
+            <left>14</left><top>12</top><width>74</width><height>76</height>
+            <label>$INFO[ListItem.ChannelNumberLabel]</label><font>fj24</font><textcolor>FF88DEF5</textcolor>
+            <aligny>center</aligny><align>center</align>
+          </control>
+          <control type="image">
+            <left>96</left><top>14</top><width>92</width><height>72</height>
+            <texture background="true" fallback="fjord/tv.png">$INFO[ListItem.Icon]</texture>
+            <aspectratio>keep</aspectratio>
+          </control>
+          <control type="label">
+            <left>210</left><top>7</top><width>482</width><height>45</height>
+            <label>$INFO[ListItem.ChannelName]</label><font>fj28</font><textcolor>FFFFFFFF</textcolor>
+            <aligny>center</aligny>
+          </control>
+          <control type="label">
+            <left>704</left><top>10</top><width>182</width><height>40</height>
+            <label>$INFO[ListItem.StartTime,, – ]$INFO[ListItem.EndTime]</label><font>fj22</font><textcolor>FF88DEF5</textcolor>
+            <aligny>center</aligny><align>right</align>
+          </control>
+          <control type="label">
+            <left>210</left><top>49</top><width>674</width><height>36</height>
+            <label>$VAR[FJLiveTitle]</label><font>fj24</font><textcolor>FFB2C7E4</textcolor>
+            <aligny>center</aligny>
+          </control>
+          <control type="progress">
+            <left>211</left><top>88</top><width>663</width><height>4</height>
+            <visible>Integer.IsGreater(ListItem.Progress,0)</visible>
+            <info>ListItem.Progress</info>
+            <lefttexture>-</lefttexture><righttexture>-</righttexture><overlaytexture>-</overlaytexture>
+            <texturebg colordiffuse="455F819D">colors/white.png</texturebg>
+            <midtexture colordiffuse="FF88DEF5">colors/white.png</midtexture>
+          </control>
+        </itemlayout>
+        <focusedlayout width="912" height="102">
+          <control type="image">
+            <left>0</left><top>4</top><width>912</width><height>94</height>
+            <texture border="30" colordiffuse="FFFFFFFF">fjord/solid.png</texture>
+          </control>
+          <control type="label">
+            <left>14</left><top>12</top><width>74</width><height>76</height>
+            <label>$INFO[ListItem.ChannelNumberLabel]</label><font>fj24</font><textcolor>FF006081</textcolor>
+            <aligny>center</aligny><align>center</align>
+          </control>
+          <control type="image">
+            <left>96</left><top>14</top><width>92</width><height>72</height>
+            <texture background="true" fallback="fjord/tv.png">$INFO[ListItem.Icon]</texture>
+            <aspectratio>keep</aspectratio>
+          </control>
+          <control type="label">
+            <left>210</left><top>7</top><width>482</width><height>45</height>
+            <label>$INFO[ListItem.ChannelName]</label><font>fj28</font><textcolor>FF0B1C32</textcolor>
+            <aligny>center</aligny><scroll>true</scroll><scrollspeed>42</scrollspeed>
+          </control>
+          <control type="label">
+            <left>704</left><top>10</top><width>182</width><height>40</height>
+            <label>$INFO[ListItem.StartTime,, – ]$INFO[ListItem.EndTime]</label><font>fj22</font><textcolor>FF006081</textcolor>
+            <aligny>center</aligny><align>right</align>
+          </control>
+          <control type="label">
+            <left>210</left><top>49</top><width>674</width><height>36</height>
+            <label>$VAR[FJLiveTitle]</label><font>fj24</font><textcolor>FF314560</textcolor>
+            <aligny>center</aligny><scroll>true</scroll><scrollspeed>42</scrollspeed>
+          </control>
+          <control type="progress">
+            <left>211</left><top>88</top><width>663</width><height>4</height>
+            <visible>Integer.IsGreater(ListItem.Progress,0)</visible>
+            <info>ListItem.Progress</info>
+            <lefttexture>-</lefttexture><righttexture>-</righttexture><overlaytexture>-</overlaytexture>
+            <texturebg colordiffuse="455F819D">colors/white.png</texturebg>
+            <midtexture colordiffuse="FF006081">colors/white.png</midtexture>
+          </control>
+        </focusedlayout>
         </control>
         <control type="image">
-          <left>1190</left>
+          <left>1034</left><top>120</top><width>823</width><height>858</height>
+          <texture border="30" colordiffuse="DA0B192D">fjord/solid.png</texture>
+          <visible>Control.IsVisible(50)</visible>
+        </control>
+        <control type="image">
+          <left>1205</left>
           <top>151</top>
           <width>470</width>
           <height>235</height>
@@ -224,7 +184,7 @@
           <top>555</top>
           <width>760</width>
           <height>56</height>
-          <label>$INFO[ListItem.Title]</label>
+          <label>$VAR[FJLiveTitle]</label>
           <font>fj36</font>
           <textcolor>FFFFFFFF</textcolor>
           <align>left</align>
@@ -250,7 +210,7 @@
           <top>874</top>
           <width>760</width>
           <height>70</height>
-          <label>$INFO[ListItem.NextTitle,Następnie     ]</label>
+          <label>$INFO[ListItem.NextStartTime,,     ]$INFO[ListItem.NextTitle,Następnie   ]</label>
           <font>fj28</font>
           <textcolor>FFFFFFFF</textcolor>
           <align>left</align>
@@ -265,7 +225,7 @@
         <top>33</top>
         <width>1450</width>
         <height>64</height>
-        <label>Telewizja i radio</label>
+        <label>Moje kanały$INFO[Control.GetLabel(29),    /    ]</label>
         <font>fj36</font>
         <textcolor>FFFFFFFF</textcolor>
         <align>left</align>
@@ -301,7 +261,7 @@
         <top>989</top>
         <width>220</width>
         <height>48</height>
-        <label>Opcje   ‹</label>
+        <label>‹   Opcje</label>
         <font>fj25</font>
         <textcolor>BDFFFFFF</textcolor>
         <align>left</align>

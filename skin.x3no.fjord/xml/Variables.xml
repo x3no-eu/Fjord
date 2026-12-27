@@ -1048,7 +1048,7 @@
   </variable>
   <variable name="FJOnAir">
     <value condition="!String.IsEmpty(Window(Home).Property(Fjord.live))">$INFO[Window(Home).Property(Fjord.live)]</value>
-    <value>Kanały TVP</value>
+    <value>Web TV i moje kanały</value>
   </variable>
   <variable name="FJSectionMyVideoNav">
     <value condition="!Integer.IsGreater(Container(55).NumItems,0)">Brak pozycji</value>
@@ -1133,5 +1133,13 @@
   <variable name="FJTileName">
     <value condition="ListItem.IsParentFolder">Wróć</value>
     <value>$INFO[ListItem.Label]</value>
+  </variable>
+  <variable name="FJLiveTitle">
+    <value condition="!String.IsEmpty(ListItem.Title)">$INFO[ListItem.Title]</value>
+    <value>Brak danych EPG</value>
+  </variable>
+  <variable name="FJStationNow">
+    <value condition="!String.IsEmpty(ListItem.Property(Fjord.Now))">$INFO[ListItem.Property(Fjord.Now)]</value>
+    <value condition="!ListItem.IsParentFolder + [String.Contains(Container.FolderPath,mode=fjord) | String.Contains(Container.FolderPath,mode=lives)]">Brak danych EPG</value>
   </variable>
 </includes>

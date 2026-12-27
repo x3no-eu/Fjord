@@ -43,7 +43,7 @@
       <top>58</top>
       <width>900</width>
       <height>80</height>
-      <label>Program TV</label>
+      <label>TV na żywo</label>
       <font>fj38</font>
       <textcolor>FFFFFFFF</textcolor>
       <align>left</align>
@@ -84,7 +84,7 @@
       <top>628</top>
       <width>1560</width>
       <height>48</height>
-      <label>$INFO[Window(Home).Property(Fjord.guide)]</label>
+      <label>Wybierz źródło i naciśnij OK</label>
       <font>fj25</font>
       <textcolor>BFFFFFFF</textcolor>
       <align>center</align>
@@ -165,7 +165,21 @@
       </focusedlayout>
       <content>
         <item>
-          <label>Kanały TV</label>
+          <label>Web TV</label>
+          <label2>Polskie kanały internetowe. Wybierz stację, aby rozpocząć oglądanie.</label2>
+          <icon>fjord/tv.png</icon>
+          <onclick>ActivateWindow(1161)</onclick>
+        </item>
+        <item>
+          <label>Moje kanały</label>
+          <label2>Telewizja z Twoich źródeł PVR i IPTV w Kodi.</label2>
+          <icon>fjord/nav1.png</icon>
+          <visible>PVR.HasTVChannels</visible>
+          <onclick>ActivateWindow(TVChannels)</onclick>
+        </item>
+        <item>
+          <visible>System.AddonIsEnabled(plugin.video.TVP_VOD)</visible>
+          <label>Kanały TVP</label>
           <label2>Przejdź do kanałów telewizyjnych TVP.</label2>
           <icon>fjord/nav4.png</icon>
           <onclick condition="!String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=fjord",return)</onclick>
@@ -177,10 +191,11 @@
           <icon>fjord/nav9.png</icon>
           <onclick condition="!String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=fjord&amp;refresh=1",return)</onclick>
           <onclick condition="String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=lives",return)</onclick>
-          <visible>!String.IsEmpty(Window(Home).Property(Fjord.tvready))</visible>
+          <visible>System.AddonIsEnabled(plugin.video.TVP_VOD) + !String.IsEmpty(Window(Home).Property(Fjord.tvready))</visible>
         </item>
         <item>
-          <label>Archiwum</label>
+          <visible>System.AddonIsEnabled(plugin.video.TVP_VOD)</visible>
+          <label>Archiwum TVP</label>
           <label2>Obejrzyj wcześniejsze programy z TVP.</label2>
           <icon>fjord/nav5.png</icon>
           <onclick>ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=archive",return)</onclick>
@@ -189,13 +204,13 @@
           <label>Ramówka</label>
           <label2>Zobacz, co będzie w telewizji przez kolejne dni.</label2>
           <icon>fjord/nav1.png</icon>
-          <onclick condition="!String.IsEmpty(Window(Home).Property(Fjord.tvready))">RunPlugin(plugin://plugin.video.TVP_VOD/?mode=fjord_plan)</onclick>
-          <onclick condition="String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(TVGuide)</onclick>
-          <visible>!String.IsEmpty(Window(Home).Property(Fjord.tvready)) | System.AddonIsEnabled(pvr.iptvsimple)</visible>
+          <onclick condition="System.AddonIsEnabled(plugin.video.TVP_VOD) + !String.IsEmpty(Window(Home).Property(Fjord.tvready))">RunPlugin(plugin://plugin.video.TVP_VOD/?mode=fjord_plan)</onclick>
+          <onclick condition="!System.AddonIsEnabled(plugin.video.TVP_VOD) | String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(TVGuide)</onclick>
+          <visible>[System.AddonIsEnabled(plugin.video.TVP_VOD) + !String.IsEmpty(Window(Home).Property(Fjord.tvready))] | PVR.HasTVChannels</visible>
         </item>
         <item>
           <label>Klient IPTV</label>
-          <label2>Zainstaluj klienta IPTV Simple z repozytorium Kodi.</label2>
+          <label2>Instalacja i ustawienia klienta IPTV Simple.</label2>
           <icon>fjord/nav8.png</icon>
           <onclick condition="!System.HasAddon(pvr.iptvsimple)">InstallAddon(pvr.iptvsimple)</onclick>
           <onclick condition="System.HasAddon(pvr.iptvsimple)">Addon.OpenSettings(pvr.iptvsimple)</onclick>

@@ -12,15 +12,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install xmllint
-        run: sudo apt-get update && sudo apt-get install -y libxml2-utils
-      - name: Validate XML files
-        run: find skin.x3no.fjord -name "*.xml" -exec xmllint --noout {} \;
+      - name: Validate XML and check the Web TV playlist against the skin
+        run: |
+          python3 -c "from pathlib import Path; import xml.etree.ElementTree as ET; [ET.parse(p) for p in Path('skin.x3no.fjord').rglob('*.xml')]"
+          python3 scripts/build_webtv.py --check
       - name: Check addon.xml version matches tag
         if: startsWith(github.ref, 'refs/tags/v')
         run: |
           TAG_VERSION=${GITHUB_REF#refs/tags/v}
-          ADDON_VERSION=$(grep -oP '(?<=<addon[^>]*version=")[^"]+' skin.x3no.fjord/addon.xml | head -1)
+          ADDON_VERSION=$(python3 -c "import xml.etree.ElementTree as ET; print(ET.parse('skin.x3no.fjord/addon.xml').getroot().get('version'))")
           [ "$TAG_VERSION" = "$ADDON_VERSION" ] || exit 1
   release:
     needs: validate

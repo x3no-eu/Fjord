@@ -15,6 +15,16 @@
 - Przeprojektowane ustawienia
 - Polska wersja interfejsu
 
+## TV na żywo
+
+- **Web TV** otwiera 16 stacji z [listy M3U](skin.x3no.fjord/playlists/WebTV.m3u). Naciśnij OK na wybranym kanale. Wstecz prowadzi do wyboru źródła. Nie trzeba instalować klienta IPTV.
+- **Moje kanały** pokazuje stacje z PVR, gdy Kodi je udostępnia. Godziny, postęp i kolejna audycja pochodzą z EPG dostawcy. Web TV nie zawiera osobnego przewodnika.
+- **Kanały TVP** i archiwum wymagają włączonej wtyczki TVP VOD.
+
+Lista zawiera wybrane adresy HTTPS z [IPTV-org](https://github.com/iptv-org/iptv/blob/master/streams/pl.m3u). Skórka łączy się z serwerem nadawcy lub jego CDN dopiero po wyborze kanału. Adresy, ramówki i dostępność regionalna mogą się zmienić. Skórka nie modyfikuje innych list IPTV.
+
+Po zmianie listy przebuduj okno poleceniem `python3 scripts/build_webtv.py` (Python 3.9 lub nowszy). Zatwierdź razem plik M3U i wygenerowany XML.
+
 ## Zrzuty ekranu
 
 ![TV](docs/screenshots/tv.jpg)
@@ -36,6 +46,8 @@ Dodaj repozytorium X3nO w Kodi (**Dodatki → Zainstaluj z pliku ZIP** → `repo
 
 Fjord is an independent Kodi 21 skin inspired by Apple TV 4K and tvOS. It features a modern home screen, movie and TV hub, recommendations, YouTube and TVP VOD integration, live TV, control centre and a redesigned settings experience.
 
+**Live TV → Web TV** includes 16 Polish internet streams. Select a channel to connect. Existing PVR sources and their programme guides stay separate. Availability depends on each broadcaster and region.
+
 ### Installation
 
 1. Download the latest ZIP from [Releases](https://github.com/x3no-eu/Fjord/releases).
@@ -44,7 +56,7 @@ Fjord is an independent Kodi 21 skin inspired by Apple TV 4K and tvOS. It featur
 
 ## Projekt
 
-- **Wersja:** 0.6.1
+- **Wersja:** 0.6.3
 - **Add-on ID:** `skin.x3no.fjord`
 - **Status:** Pre-release
 - **Autor:** X3nO.eu
