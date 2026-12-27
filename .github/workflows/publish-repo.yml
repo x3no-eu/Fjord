@@ -67,9 +67,9 @@ jobs:
           {
             echo '<?xml version="1.0" encoding="UTF-8"?>'
             echo '<addons>'
-            cat skin.x3no.fjord/addon.xml
+            grep -v '<?xml' skin.x3no.fjord/addon.xml
             echo ''
-            cat repository.x3no.fjord/addon.xml
+            grep -v '<?xml' repository.x3no.fjord/addon.xml
             echo '</addons>'
           } > zips/addons.xml
           md5sum zips/addons.xml | awk '{print $1}' > zips/addons.xml.md5
