@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="repository.x3no.fjord" name="X3nO Fjord Repository" version="1.0.0" provider-name="X3nO.eu">
+<addon id="repository.x3no.fjord"
+       name="X3nO Fjord Repository"
+       version="1.0.0"
+       provider-name="X3nO.eu">
   <extension point="xbmc.addon.repository" name="X3nO Fjord Repository">
-    <info compressed="false">https://x3no-eu.github.io/Fjord/zips/addons.xml</info>
-    <checksum>https://x3no-eu.github.io/Fjord/zips/addons.xml.md5</checksum>
-    <datadir zip="true">https://x3no-eu.github.io/Fjord/zips/</datadir>
+    <info compressed="false">https://x3no-eu.github.io/Fjord/addons.xml</info>
+    <checksum>https://x3no-eu.github.io/Fjord/addons.xml.md5</checksum>
+    <datadir zip="true">https://x3no-eu.github.io/Fjord/</datadir>
   </extension>
   <extension point="xbmc.addon.metadata">
     <summary lang="pl_PL">Oficjalne repozytorium skórki Fjord</summary>
