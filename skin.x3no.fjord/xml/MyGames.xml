@@ -1,0 +1,798 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <defaultcontrol always="true">50</defaultcontrol>
+  <backgroundcolor>FF090B11</backgroundcolor>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>special://skin/media/fjord/night.jpg</texture>
+    </control>
+    <control type="group">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <control type="group">
+        <left>0</left>
+        <top>0</top>
+        <width>1920</width>
+        <height>1080</height>
+        <control type="image">
+          <left>350</left>
+          <top>0</top>
+          <width>1570</width>
+          <height>883</height>
+          <texture background="true">$VAR[FJFan]</texture>
+          <aspectratio>scale</aspectratio>
+          <fadetime>350</fadetime>
+          <visible>Control.IsVisible(50)</visible>
+        </control>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>1920</width>
+          <height>1080</height>
+          <texture>fjord/shadow.png</texture>
+          <visible>Control.IsVisible(50)</visible>
+        </control>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>1920</width>
+          <height>1080</height>
+          <texture>fjord/shelfshade.png</texture>
+          <visible>Control.IsVisible(50)</visible>
+        </control>
+        <control type="label">
+          <left>81</left>
+          <top>120</top>
+          <width>1208</width>
+          <height>91</height>
+          <label>$VAR[FJHeading]</label>
+          <font>fj58</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+          <scroll>true</scroll>
+          <scrollspeed>55</scrollspeed>
+          <visible>Control.IsVisible(50)</visible>
+        </control>
+        <control type="label">
+          <left>85</left>
+          <top>216</top>
+          <width>1030</width>
+          <height>48</height>
+          <label>$VAR[FJHint]</label>
+          <font>fj28</font>
+          <textcolor>FFD8E1F7</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+          <scroll>true</scroll>
+          <scrollspeed>55</scrollspeed>
+          <visible>Control.IsVisible(50)</visible>
+        </control>
+        <control type="textbox">
+          <left>85</left>
+          <top>285</top>
+          <width>925</width>
+          <height>125</height>
+          <label>$VAR[FJBlurb]</label>
+          <font>font27</font>
+          <textcolor>DEFFFFFF</textcolor>
+          <align>left</align>
+          <aligny>top</aligny>
+          <visible>Control.IsVisible(50)</visible>
+        </control>
+        <control type="panel" id="50">
+          <left>85</left>
+          <top>453</top>
+          <width>1750</width>
+          <height>516</height>
+          <orientation>vertical</orientation>
+          <preloaditems>2</preloaditems>
+          <scrolltime tween="cubic" easing="out">210</scrolltime>
+          <onup>9000</onup>
+          <ondown>50</ondown>
+          <onleft>9000</onleft>
+          <onright>50</onright>
+          <viewtype label="Kafelki">icon</viewtype>
+          <itemlayout width="250" height="405" condition="Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons) | Container.Content(sets)">
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>226</width>
+              <height>339</height>
+              <texture border="30">fjord/soft.png</texture>
+            </control>
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>226</width>
+              <height>339</height>
+              <texture diffuse="fjord/mask216.png" background="true" fallback="DefaultVideo.png">$VAR[FJPoster]</texture>
+              <aspectratio>scale</aspectratio>
+            </control>
+            <control type="progress">
+              <left>25</left>
+              <top>337</top>
+              <width>200</width>
+              <height>5</height>
+              <visible>Integer.IsGreater(ListItem.PercentPlayed,0) + !Integer.IsGreater(ListItem.PercentPlayed,97)</visible>
+              <info>ListItem.PercentPlayed</info>
+              <lefttexture>-</lefttexture>
+              <righttexture>-</righttexture>
+              <overlaytexture>-</overlaytexture>
+              <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+              <midtexture>colors/white.png</midtexture>
+            </control>
+            <control type="image">
+              <left>209</left>
+              <top>22</top>
+              <width>16</width>
+              <height>16</height>
+              <visible>Integer.IsGreater(ListItem.PlayCount,0)</visible>
+              <texture colordiffuse="FF82D4FF">fjord/pip.png</texture>
+            </control>
+            <control type="label">
+              <left>12</left>
+              <top>356</top>
+              <width>226</width>
+              <height>42</height>
+              <label>$VAR[FJHeading]</label>
+              <font>fj24</font>
+              <textcolor>E4FFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </itemlayout>
+          <focusedlayout width="250" height="405" condition="Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons) | Container.Content(sets)">
+            <control type="image">
+              <left>5</left>
+              <top>4</top>
+              <width>240</width>
+              <height>353</height>
+              <visible>Control.HasFocus(50)</visible>
+              <texture>fjord/outline216.png</texture>
+            </control>
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>226</width>
+              <height>339</height>
+              <texture border="30">fjord/soft.png</texture>
+            </control>
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>226</width>
+              <height>339</height>
+              <texture diffuse="fjord/mask216.png" background="true" fallback="DefaultVideo.png">$VAR[FJPoster]</texture>
+              <aspectratio>scale</aspectratio>
+            </control>
+            <control type="progress">
+              <left>25</left>
+              <top>337</top>
+              <width>200</width>
+              <height>5</height>
+              <visible>Integer.IsGreater(ListItem.PercentPlayed,0) + !Integer.IsGreater(ListItem.PercentPlayed,97)</visible>
+              <info>ListItem.PercentPlayed</info>
+              <lefttexture>-</lefttexture>
+              <righttexture>-</righttexture>
+              <overlaytexture>-</overlaytexture>
+              <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+              <midtexture>colors/white.png</midtexture>
+            </control>
+            <control type="image">
+              <left>209</left>
+              <top>22</top>
+              <width>16</width>
+              <height>16</height>
+              <visible>Integer.IsGreater(ListItem.PlayCount,0)</visible>
+              <texture colordiffuse="FF82D4FF">fjord/pip.png</texture>
+            </control>
+            <control type="label">
+              <left>12</left>
+              <top>356</top>
+              <width>226</width>
+              <height>42</height>
+              <label>$VAR[FJHeading]</label>
+              <font>fj25</font>
+              <textcolor>FFFFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>55</scrollspeed>
+            </control>
+          </focusedlayout>
+          <itemlayout width="350" height="258" condition="Container.Content(episodes) | Container.Content(videos) | Container.Content(musicvideos) | Container.Content(files) | Container.Content(images) | Container.Content(pictures)">
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>326</width>
+              <height>192</height>
+              <texture border="30">fjord/soft.png</texture>
+            </control>
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>326</width>
+              <height>192</height>
+              <texture diffuse="fjord/mask318.png" background="true" fallback="DefaultVideo.png">$VAR[FJStill]</texture>
+              <aspectratio>scale</aspectratio>
+            </control>
+            <control type="progress">
+              <left>25</left>
+              <top>190</top>
+              <width>300</width>
+              <height>5</height>
+              <visible>Integer.IsGreater(ListItem.PercentPlayed,0) + !Integer.IsGreater(ListItem.PercentPlayed,97)</visible>
+              <info>ListItem.PercentPlayed</info>
+              <lefttexture>-</lefttexture>
+              <righttexture>-</righttexture>
+              <overlaytexture>-</overlaytexture>
+              <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+              <midtexture>colors/white.png</midtexture>
+            </control>
+            <control type="image">
+              <left>309</left>
+              <top>22</top>
+              <width>16</width>
+              <height>16</height>
+              <visible>Integer.IsGreater(ListItem.PlayCount,0)</visible>
+              <texture colordiffuse="FF82D4FF">fjord/pip.png</texture>
+            </control>
+            <control type="label">
+              <left>12</left>
+              <top>209</top>
+              <width>326</width>
+              <height>42</height>
+              <label>$VAR[FJHeading]</label>
+              <font>fj24</font>
+              <textcolor>E4FFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </itemlayout>
+          <focusedlayout width="350" height="258" condition="Container.Content(episodes) | Container.Content(videos) | Container.Content(musicvideos) | Container.Content(files) | Container.Content(images) | Container.Content(pictures)">
+            <control type="image">
+              <left>5</left>
+              <top>4</top>
+              <width>340</width>
+              <height>206</height>
+              <visible>Control.HasFocus(50)</visible>
+              <texture>fjord/outline318.png</texture>
+            </control>
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>326</width>
+              <height>192</height>
+              <texture border="30">fjord/soft.png</texture>
+            </control>
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>326</width>
+              <height>192</height>
+              <texture diffuse="fjord/mask318.png" background="true" fallback="DefaultVideo.png">$VAR[FJStill]</texture>
+              <aspectratio>scale</aspectratio>
+            </control>
+            <control type="progress">
+              <left>25</left>
+              <top>190</top>
+              <width>300</width>
+              <height>5</height>
+              <visible>Integer.IsGreater(ListItem.PercentPlayed,0) + !Integer.IsGreater(ListItem.PercentPlayed,97)</visible>
+              <info>ListItem.PercentPlayed</info>
+              <lefttexture>-</lefttexture>
+              <righttexture>-</righttexture>
+              <overlaytexture>-</overlaytexture>
+              <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+              <midtexture>colors/white.png</midtexture>
+            </control>
+            <control type="image">
+              <left>309</left>
+              <top>22</top>
+              <width>16</width>
+              <height>16</height>
+              <visible>Integer.IsGreater(ListItem.PlayCount,0)</visible>
+              <texture colordiffuse="FF82D4FF">fjord/pip.png</texture>
+            </control>
+            <control type="label">
+              <left>12</left>
+              <top>209</top>
+              <width>326</width>
+              <height>42</height>
+              <label>$VAR[FJHeading]</label>
+              <font>fj25</font>
+              <textcolor>FFFFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>55</scrollspeed>
+            </control>
+          </focusedlayout>
+          <itemlayout width="350" height="258">
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>326</width>
+              <height>192</height>
+              <texture border="30">fjord/soft.png</texture>
+            </control>
+            <control type="image">
+              <left>88</left>
+              <top>20</top>
+              <width>174</width>
+              <height>174</height>
+              <texture background="true" fallback="DefaultFolder.png">$VAR[FJAppIcon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>12</left>
+              <top>209</top>
+              <width>326</width>
+              <height>42</height>
+              <label>$INFO[ListItem.Label]</label>
+              <font>fj24</font>
+              <textcolor>E4FFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </itemlayout>
+          <focusedlayout width="350" height="258">
+            <control type="image">
+              <left>5</left>
+              <top>4</top>
+              <width>340</width>
+              <height>206</height>
+              <visible>Control.HasFocus(50)</visible>
+              <texture>fjord/outline318.png</texture>
+            </control>
+            <control type="image">
+              <left>12</left>
+              <top>11</top>
+              <width>326</width>
+              <height>192</height>
+              <texture border="30">fjord/soft.png</texture>
+            </control>
+            <control type="image">
+              <left>88</left>
+              <top>20</top>
+              <width>174</width>
+              <height>174</height>
+              <texture background="true" fallback="DefaultFolder.png">$VAR[FJAppIcon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>12</left>
+              <top>209</top>
+              <width>326</width>
+              <height>42</height>
+              <label>$INFO[ListItem.Label]</label>
+              <font>fj25</font>
+              <textcolor>FFFFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>55</scrollspeed>
+            </control>
+          </focusedlayout>
+        </control>
+      </control>
+      <control type="group">
+        <left>0</left>
+        <top>0</top>
+        <width>1920</width>
+        <height>1080</height>
+        <control type="group">
+          <left>0</left>
+          <top>0</top>
+          <width>1920</width>
+          <height>1080</height>
+          <visible>Control.IsVisible(55)</visible>
+          <control type="image">
+            <left>430</left>
+            <top>0</top>
+            <width>1490</width>
+            <height>780</height>
+            <visible>!ListItem.IsFolder + !ListItem.IsParentFolder</visible>
+            <texture background="true">$VAR[FJFan]</texture>
+            <aspectratio>scale</aspectratio>
+            <fadetime>280</fadetime>
+          </control>
+          <control type="image">
+            <left>0</left>
+            <top>0</top>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>fjord/shadow.png</texture>
+          </control>
+          <control type="image">
+            <left>0</left>
+            <top>0</top>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>fjord/shelfshade.png</texture>
+          </control>
+          <control type="label">
+            <left>82</left>
+            <top>136</top>
+            <width>1570</width>
+            <height>99</height>
+            <label>$VAR[FJSectionMyGames]</label>
+            <font>fj66</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>left</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <scrollspeed>55</scrollspeed>
+          </control>
+          <control type="label">
+            <left>87</left>
+            <top>246</top>
+            <width>1600</width>
+            <height>55</height>
+            <visible>false</visible>
+            <label>$INFO[ListItem.Property(Fjord.Time),,    ]$INFO[ListItem.Property(Fjord.Now)]</label>
+            <font>fj36</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>left</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <scrollspeed>55</scrollspeed>
+          </control>
+          <control type="label">
+            <left>88</left>
+            <top>307</top>
+            <width>1220</width>
+            <height>50</height>
+            <visible>false</visible>
+            <label>$INFO[ListItem.Property(Fjord.Next),Następnie     ]</label>
+            <font>fj28</font>
+            <textcolor>DBE6EFFF</textcolor>
+            <align>left</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <scrollspeed>55</scrollspeed>
+          </control>
+          <control type="label">
+            <left>1350</left>
+            <top>316</top>
+            <width>480</width>
+            <height>42</height>
+            <visible>false</visible>
+            <label>$INFO[ListItem.Property(Fjord.Guide)]</label>
+            <font>fj24</font>
+            <textcolor>C8FFFFFF</textcolor>
+            <align>right</align>
+            <aligny>center</aligny>
+          </control>
+          <control type="textbox">
+            <left>88</left>
+            <top>252</top>
+            <width>1160</width>
+            <height>112</height>
+            <visible>!false + !ListItem.IsParentFolder</visible>
+            <label>$VAR[FJBlurb]</label>
+            <font>fj28</font>
+            <textcolor>DBE6EFFF</textcolor>
+            <align>left</align>
+            <aligny>top</aligny>
+          </control>
+          <control type="label">
+            <left>87</left>
+            <top>389</top>
+            <width>1530</width>
+            <height>55</height>
+            <label>$VAR[FJSubMyGames]</label>
+            <font>fj32</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>left</align>
+            <aligny>center</aligny>
+          </control>
+        </control>
+        <control type="panel" id="55">
+          <left>76</left>
+          <top>449</top>
+          <width>1760</width>
+          <height>522</height>
+          <onleft>9000</onleft>
+          <onright>9000</onright>
+          <viewtype label="Lista">icon</viewtype>
+          <onup>55</onup>
+          <ondown>55</ondown>
+          <orientation>vertical</orientation>
+          <preloaditems>2</preloaditems>
+          <scrolltime tween="cubic" easing="out">210</scrolltime>
+          <itemlayout width="352" height="261">
+            <control type="image">
+              <left>9</left>
+              <top>9</top>
+              <width>334</width>
+              <height>178</height>
+              <texture border="30">fjord/pane.png</texture>
+            </control>
+            <control type="image">
+              <left>9</left>
+              <top>9</top>
+              <width>334</width>
+              <height>178</height>
+              <visible>!ListItem.IsParentFolder</visible>
+              <texture diffuse="fjord/mask318.png" colordiffuse="9CFFFFFF">special://skin/media/fjord/card6.jpg</texture>
+              <aspectratio>scale</aspectratio>
+            </control>
+            <control type="image">
+              <left>40</left>
+              <top>27</top>
+              <width>272</width>
+              <height>142</height>
+              <visible>!ListItem.IsParentFolder + String.IsEmpty(ListItem.Property(Fjord.Station))</visible>
+              <texture background="true" fallback="DefaultVideo.png">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="image">
+              <left>24</left>
+              <top>18</top>
+              <width>304</width>
+              <height>160</height>
+              <visible>!String.IsEmpty(ListItem.Property(Fjord.Station))</visible>
+              <texture background="true">$INFO[ListItem.Art(thumb)]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>15</left>
+              <top>9</top>
+              <width>322</width>
+              <height>178</height>
+              <visible>ListItem.IsParentFolder</visible>
+              <label>‹</label>
+              <font>fj74</font>
+              <textcolor>FFFFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+            <control type="label">
+              <left>14</left>
+              <top>196</top>
+              <width>324</width>
+              <height>38</height>
+              <label>$VAR[FJTileName]</label>
+              <font>fj25</font>
+              <textcolor>E4FFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+            <control type="label">
+              <left>12</left>
+              <top>232</top>
+              <width>328</width>
+              <height>28</height>
+              <label>$INFO[ListItem.Property(Fjord.Now)]</label>
+              <font>fj22</font>
+              <textcolor>CDDAE1EE</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </itemlayout>
+          <focusedlayout width="352" height="261">
+            <control type="image">
+              <left>3</left>
+              <top>3</top>
+              <width>346</width>
+              <height>192</height>
+              <visible>Control.HasFocus(55)</visible>
+              <texture border="30">fjord/solid.png</texture>
+            </control>
+            <control type="image">
+              <left>9</left>
+              <top>9</top>
+              <width>334</width>
+              <height>178</height>
+              <texture border="30">fjord/pane.png</texture>
+            </control>
+            <control type="image">
+              <left>9</left>
+              <top>9</top>
+              <width>334</width>
+              <height>178</height>
+              <visible>!ListItem.IsParentFolder</visible>
+              <texture diffuse="fjord/mask318.png" colordiffuse="9CFFFFFF">special://skin/media/fjord/card6.jpg</texture>
+              <aspectratio>scale</aspectratio>
+            </control>
+            <control type="image">
+              <left>40</left>
+              <top>27</top>
+              <width>272</width>
+              <height>142</height>
+              <visible>!ListItem.IsParentFolder + String.IsEmpty(ListItem.Property(Fjord.Station))</visible>
+              <texture background="true" fallback="DefaultVideo.png">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="image">
+              <left>24</left>
+              <top>18</top>
+              <width>304</width>
+              <height>160</height>
+              <visible>!String.IsEmpty(ListItem.Property(Fjord.Station))</visible>
+              <texture background="true">$INFO[ListItem.Art(thumb)]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>15</left>
+              <top>9</top>
+              <width>322</width>
+              <height>178</height>
+              <visible>ListItem.IsParentFolder</visible>
+              <label>‹</label>
+              <font>fj74</font>
+              <textcolor>FFFFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+            <control type="label">
+              <left>14</left>
+              <top>196</top>
+              <width>324</width>
+              <height>38</height>
+              <label>$VAR[FJTileName]</label>
+              <font>fj25</font>
+              <textcolor>FFFFFFFF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>55</scrollspeed>
+            </control>
+            <control type="label">
+              <left>12</left>
+              <top>232</top>
+              <width>328</width>
+              <height>28</height>
+              <label>$INFO[ListItem.Property(Fjord.Now)]</label>
+              <font>fj22</font>
+              <textcolor>CDDAE1EE</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>55</scrollspeed>
+            </control>
+          </focusedlayout>
+        </control>
+      </control>
+      <control type="label">
+        <left>80</left>
+        <top>33</top>
+        <width>1450</width>
+        <height>64</height>
+        <label>Gry</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>1640</left>
+        <top>40</top>
+        <width>190</width>
+        <height>52</height>
+        <visible>!Skin.HasSetting(FjordNoClock)</visible>
+        <label>$INFO[System.Time(HH:mm)]</label>
+        <font>fj28</font>
+        <textcolor>F2FFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>1480</left>
+        <top>989</top>
+        <width>348</width>
+        <height>48</height>
+        <label>$INFO[Container.CurrentItem]   /   $INFO[Container.NumItems]</label>
+        <font>fj25</font>
+        <textcolor>BFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <visible>Integer.IsGreater(Container.NumItems,0) + !ListItem.IsParentFolder</visible>
+      </control>
+      <control type="label">
+        <left>84</left>
+        <top>989</top>
+        <width>220</width>
+        <height>48</height>
+        <label>Opcje   ‹</label>
+        <font>fj25</font>
+        <textcolor>BDFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>355</left>
+        <top>989</top>
+        <width>1060</width>
+        <height>48</height>
+        <visible>Player.HasMedia</visible>
+        <label>$INFO[Player.Title,Teraz odtwarzane     ]</label>
+        <font>fj25</font>
+        <textcolor>CAFFFFFF</textcolor>
+        <align>center</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+    </control>
+    <include>MediaMenuMouseOverlay</include>
+    <control type="group">
+      <include>MediaMenuCommon</include>
+      <control type="grouplist" id="9000">
+        <top>50</top>
+        <include>MediaMenuListCommon</include>
+        <control type="label" id="203">
+          <description>Actions</description>
+          <include>MediaMenuLabelCommon</include>
+          <label>$LOCALIZE[31020]</label>
+          <visible>Control.IsVisible(621) | Control.IsVisible(624)</visible>
+        </control>
+        <control type="button" id="621">
+          <description>Get more</description>
+          <include>MediaMenuItemsCommon</include>
+          <label>$LOCALIZE[21452]</label>
+          <onclick>ActivateWindow(addonbrowser,addons://more/game/,return)</onclick>
+          <visible>Container.Content(addons)</visible>
+        </control>
+        <control type="button" id="624">
+          <include>MediaMenuItemsCommon</include>
+          <label>$LOCALIZE[10140]</label>
+          <onclick>Addon.OpenSettings($INFO[Container.PluginName])</onclick>
+          <visible>!String.IsEmpty(Container.PluginName)</visible>
+        </control>
+        <include>MediaMenuNowPlaying</include>
+      </control>
+    </control>
+    <control type="group">
+      <left>535</left>
+      <top>426</top>
+      <width>850</width>
+      <height>220</height>
+      <visible>!Integer.IsGreater(Container.NumItems,0) + !Container.IsUpdating + !ListItem.IsParentFolder + !ControlGroup(9000).HasFocus</visible>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>850</width>
+        <height>220</height>
+        <texture border="30">fjord/pane.png</texture>
+      </control>
+      <control type="label">
+        <left>36</left>
+        <top>24</top>
+        <width>778</width>
+        <height>77</height>
+        <label>Brak pozycji</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>center</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>36</left>
+        <top>104</top>
+        <width>778</width>
+        <height>72</height>
+        <label>Wróć do poprzedniego widoku</label>
+        <font>font27</font>
+        <textcolor>CDFFFFFF</textcolor>
+        <align>center</align>
+        <aligny>center</aligny>
+      </control>
+      <animation effect="fade" start="0" end="100" time="200" delay="550">Visible</animation>
+    </control>
+  </controls>
+  <views>50,55</views>
+  <menucontrol>9000</menucontrol>
+</window>

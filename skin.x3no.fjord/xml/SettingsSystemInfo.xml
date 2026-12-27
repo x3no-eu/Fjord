@@ -1,0 +1,439 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <defaultcontrol always="true">95</defaultcontrol>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>special://skin/media/fjord/night.jpg</texture>
+    </control>
+    <control type="label">
+      <left>1640</left>
+      <top>40</top>
+      <width>190</width>
+      <height>52</height>
+      <visible>!Skin.HasSetting(FjordNoClock)</visible>
+      <label>$INFO[System.Time(HH:mm)]</label>
+      <font>fj28</font>
+      <textcolor>F2FFFFFF</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>74</left>
+      <top>42</top>
+      <width>1480</width>
+      <height>85</height>
+      <label>Informacje o systemie</label>
+      <font>fj52</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="image">
+      <left>53</left>
+      <top>157</top>
+      <width>472</width>
+      <height>848</height>
+      <texture border="30">fjord/glass.png</texture>
+    </control>
+    <control type="image">
+      <left>548</left>
+      <top>157</top>
+      <width>1313</width>
+      <height>848</height>
+      <texture border="30">fjord/soft.png</texture>
+    </control>
+    <control type="grouplist" id="9000">
+      <left>74</left>
+      <top>182</top>
+      <width>430</width>
+      <height>800</height>
+      <onup>9000</onup>
+      <ondown>9000</ondown>
+      <onright>60</onright>
+      <control type="button" id="95">
+        <description>Button Summary Values</description>
+        <width>430</width>
+        <label>$LOCALIZE[20037]</label>
+        <height>89</height>
+        <font>fj25</font>
+        <aligny>center</aligny>
+        <align>left</align>
+        <textoffsetx>19</textoffsetx>
+        <focusedcolor>FF090A11</focusedcolor>
+        <textcolor>FFFFFFFF</textcolor>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="button" id="94">
+        <description>Button Storage</description>
+        <width>430</width>
+        <label>$LOCALIZE[13277]</label>
+        <height>89</height>
+        <font>fj25</font>
+        <aligny>center</aligny>
+        <align>left</align>
+        <textoffsetx>19</textoffsetx>
+        <focusedcolor>FF090A11</focusedcolor>
+        <textcolor>FFFFFFFF</textcolor>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="button" id="96">
+        <description>Button Network</description>
+        <width>430</width>
+        <label>$LOCALIZE[13279]</label>
+        <height>89</height>
+        <font>fj25</font>
+        <aligny>center</aligny>
+        <align>left</align>
+        <textoffsetx>19</textoffsetx>
+        <focusedcolor>FF090A11</focusedcolor>
+        <textcolor>FFFFFFFF</textcolor>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="button" id="97">
+        <description>Button Video</description>
+        <width>430</width>
+        <label>$LOCALIZE[13280]</label>
+        <height>89</height>
+        <font>fj25</font>
+        <aligny>center</aligny>
+        <align>left</align>
+        <textoffsetx>19</textoffsetx>
+        <focusedcolor>FF090A11</focusedcolor>
+        <textcolor>FFFFFFFF</textcolor>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="button" id="98">
+        <description>Button Hardware</description>
+        <width>430</width>
+        <label>$LOCALIZE[13281]</label>
+        <height>89</height>
+        <font>fj25</font>
+        <aligny>center</aligny>
+        <align>left</align>
+        <textoffsetx>19</textoffsetx>
+        <focusedcolor>FF090A11</focusedcolor>
+        <textcolor>FFFFFFFF</textcolor>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="button" id="99">
+        <description>Button PVR</description>
+        <width>430</width>
+        <label>$LOCALIZE[19191]</label>
+        <height>89</height>
+        <font>fj25</font>
+        <aligny>center</aligny>
+        <align>left</align>
+        <textoffsetx>19</textoffsetx>
+        <focusedcolor>FF090A11</focusedcolor>
+        <textcolor>FFFFFFFF</textcolor>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="button" id="100">
+        <description>Button Privacy policy</description>
+        <width>430</width>
+        <label>$LOCALIZE[12389]</label>
+        <height>89</height>
+        <font>fj25</font>
+        <aligny>center</aligny>
+        <align>left</align>
+        <textoffsetx>19</textoffsetx>
+        <focusedcolor>FF090A11</focusedcolor>
+        <textcolor>FFFFFFFF</textcolor>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="button" id="101">
+        <description>Button "Thank you!"</description>
+        <width>430</width>
+        <label>$LOCALIZE[12396]</label>
+        <height>89</height>
+        <font>fj25</font>
+        <aligny>center</aligny>
+        <align>left</align>
+        <textoffsetx>19</textoffsetx>
+        <focusedcolor>FF090A11</focusedcolor>
+        <textcolor>FFFFFFFF</textcolor>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <itemgap>7</itemgap>
+    </control>
+    <control type="grouplist">
+      <left>580</left>
+      <top>184</top>
+      <height>536</height>
+      <orientation>vertical</orientation>
+      <control type="label" id="2">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="3">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="4">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="5">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="6">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="7">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="8">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="9">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="10">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="11">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="12">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <control type="label" id="13">
+        <height>44</height>
+        <width>1230</width>
+        <font>font27</font>
+        <scroll>true</scroll>
+      </control>
+      <width>1240</width>
+    </control>
+    <control type="textbox" id="30">
+      <left>588</left>
+      <top>191</top>
+      <pagecontrol>60</pagecontrol>
+      <autoscroll delay="5000" repeat="7500" time="5000">!Control.HasFocus(60)</autoscroll>
+      <width>1200</width>
+      <height>491</height>
+    </control>
+    <control type="scrollbar" id="60">
+      <top>192</top>
+      <width>10</width>
+      <orientation>vertical</orientation>
+      <texturesliderbackground />
+      <animation effect="slide" end="6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(60)">conditional</animation>
+      <onleft>9000</onleft>
+      <onright>9000</onright>
+      <visible>Control.IsVisible(30)</visible>
+      <animation effect="fade" start="0" end="100" time="200" delay="300">Visible</animation>
+      <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+      <animation effect="fade" start="0" end="100" delay="300" time="320">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
+      <left>1815</left>
+      <height>492</height>
+    </control>
+    <control type="group" id="102">
+      <description>System Info page that shows a QR code linking to https://kodi.tv/donate/</description>
+      <left>584</left>
+      <top>184</top>
+      <control type="textbox">
+        <height>110</height>
+        <label>$LOCALIZE[12397]</label>
+      </control>
+      <control type="multiimage" id="103">
+        <top>110</top>
+        <height>620</height>
+        <imagepath>special://xbmc/media/qr/kodilove/</imagepath>
+        <aspectratio>keep</aspectratio>
+        <timeperimage>5000</timeperimage>
+        <fadetime>1000</fadetime>
+        <randomize>false</randomize>
+      </control>
+      <control type="label">
+        <top>748</top>
+        <align>center</align>
+        <label>$LOCALIZE[12398]</label>
+      </control>
+      <width>1237</width>
+      <height>796</height>
+    </control>
+    <control type="group" id="104">
+      <left>160</left>
+      <height>279</height>
+      <include>OpenClose_Right</include>
+      <control type="image">
+        <left>380</left>
+        <top>24</top>
+        <right>0</right>
+        <height>3</height>
+        <texture colordiffuse="button_focus" border="2">dialogs/separator-grey.png</texture>
+      </control>
+      <control type="grouplist">
+        <left>420</left>
+        <orientation>vertical</orientation>
+        <control type="label">
+          <description>Memory Text</description>
+          <width>auto</width>
+          <height>80</height>
+          <label>$LOCALIZE[31030]: $INFO[system.memory(used)] [B]/[/B] $INFO[system.memory(total)] [B]-[/B] $INFO[system.memory(used.percent)]</label>
+          <aligny>top</aligny>
+          <textoffsety>40</textoffsety>
+          <shadowcolor>black</shadowcolor>
+          <font>font12</font>
+        </control>
+        <control type="progress">
+          <description>Memory BAR</description>
+          <width>730</width>
+          <height>16</height>
+          <info>system.memory(used)</info>
+        </control>
+        <control type="label">
+          <description>CPU Text</description>
+          <width>auto</width>
+          <height>40</height>
+          <label>$LOCALIZE[13271] $INFO[System.CPUUsage]</label>
+          <aligny>center</aligny>
+          <shadowcolor>black</shadowcolor>
+          <font>font12</font>
+          <visible>System.SupportsCPUUsage</visible>
+        </control>
+        <control type="progress">
+          <description>CPU BAR</description>
+          <width>730</width>
+          <height>16</height>
+          <info>System.CPUUsage</info>
+          <visible>System.SupportsCPUUsage</visible>
+        </control>
+      </control>
+      <control type="group">
+        <animation effect="slide" end="0,-55" time="0" condition="!System.SupportsCPUUsage">Conditional</animation>
+        <control type="label">
+          <top>136</top>
+          <left>420</left>
+          <width>auto</width>
+          <height>50</height>
+          <aligny>bottom</aligny>
+          <textoffsety>10</textoffsety>
+          <label>$LOCALIZE[31031]:</label>
+          <shadowcolor>black</shadowcolor>
+          <font>font25_title</font>
+        </control>
+        <control type="grouplist">
+          <description>Kodi build version</description>
+          <itemgap>10</itemgap>
+          <top>181</top>
+          <left>420</left>
+          <width>820</width>
+          <orientation>horizontal</orientation>
+          <control type="label">
+            <description>Build label</description>
+            <width>auto</width>
+            <height>40</height>
+            <font>font12</font>
+            <label>$LOCALIZE[144]</label>
+            <shadowcolor>black</shadowcolor>
+          </control>
+          <control type="label">
+            <description>Kodi Build Version</description>
+            <width>auto</width>
+            <height>40</height>
+            <font>font12</font>
+            <label>$INFO[System.BuildVersionShort]$INFO[System.BuildVersionCode, (,)]</label>
+            <textcolor>button_focus</textcolor>
+            <shadowcolor>black</shadowcolor>
+          </control>
+        </control>
+        <control type="grouplist">
+          <description>Git version</description>
+          <itemgap>10</itemgap>
+          <top>216</top>
+          <left>420</left>
+          <width>820</width>
+          <orientation>horizontal</orientation>
+          <control type="label">
+            <description>Git label</description>
+            <width>auto</width>
+            <height>40</height>
+            <font>font12</font>
+            <label>Git:</label>
+            <shadowcolor>black</shadowcolor>
+          </control>
+          <control type="label">
+            <description>Git version</description>
+            <width>auto</width>
+            <height>40</height>
+            <font>font12</font>
+            <label>$INFO[System.BuildVersionGit]</label>
+            <textcolor>button_focus</textcolor>
+            <shadowcolor>black</shadowcolor>
+          </control>
+        </control>
+        <control type="grouplist">
+          <description>Build date</description>
+          <itemgap>10</itemgap>
+          <top>251</top>
+          <left>420</left>
+          <width>820</width>
+          <orientation>horizontal</orientation>
+          <control type="label">
+            <description>kodi Compiled Text</description>
+            <width>auto</width>
+            <height>40</height>
+            <font>font12</font>
+            <label>$LOCALIZE[174]</label>
+            <shadowcolor>black</shadowcolor>
+          </control>
+          <control type="label" id="53">
+            <description>Kodi Build Date</description>
+            <width>auto</width>
+            <height>40</height>
+            <font>font12</font>
+            <textcolor>button_focus</textcolor>
+            <shadowcolor>black</shadowcolor>
+          </control>
+        </control>
+      </control>
+      <top>710</top>
+      <width>1640</width>
+    </control>
+  </controls>
+</window>

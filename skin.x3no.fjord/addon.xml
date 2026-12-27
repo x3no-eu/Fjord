@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="skin.x3no.fjord" version="0.6.1" name="X3nO Fjord" provider-name="X3nO / Estuary by Team Kodi">
+  <requires>
+    <import addon="xbmc.gui" version="5.17.0" />
+  </requires>
+  <extension point="xbmc.gui.skin" debugging="false">
+    <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
+    <summary lang="pl_PL">TV, VOD, ustawienia i aktualizacje dla Polish Team Wizard</summary>
+    <description lang="pl_PL">TV, kanały TVP, źródła, biblioteka i aplikacje. Integracja FanFilm i EPG wymaga rozszerzeń Fjord dla macOS. Oparte na Estuary.</description>
+    <summary lang="en_GB">TV, playback and Control Centre for Polish Team Wizard</summary>
+    <description lang="en_GB">TV hub, discovery, playback history, navigation, controls and settings for Kodi Omega. Polish interface. Uses the existing FanFilm add-on for recommendations and history. Based on Estuary 4.0.0.</description>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fjord.jpg</fanart>
+      <screenshot>resources/Home.jpg</screenshot>
+      <screenshot>resources/TV.jpg</screenshot>
+      <screenshot>resources/Settings.jpg</screenshot>
+      <screenshot>resources/Updates.jpg</screenshot>
+      <screenshot>resources/Program.jpg</screenshot>
+    </assets>
+    <source>https://github.com/x3no-eu/Fjord</source>
+    <website>https://github.com/x3no-eu/Fjord</website>
+    <news>0.6.1 • Aktualizacje skórki przez repozytorium X3nO. Nowe podglądy, widok TV i bezpieczne otwieranie usług.</news>
+  </extension>
+</addon>

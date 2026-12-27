@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <zorder>4</zorder>
+  <controls>
+    <control type="group">
+      <visible>!Window.IsActive(startup) + !Window.IsActive(GameVolume)</visible>
+      <width>580</width>
+      <top>58</top>
+      <animation effect="fade" start="100" end="0" time="200" delay="1000" condition="Player.Muted">Conditional</animation>
+      <animation effect="fade" start="0" end="100" time="150">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
+      <left>670</left>
+      <height>80</height>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>580</width>
+        <height>80</height>
+        <texture border="30">fjord/pane.png</texture>
+      </control>
+      <control type="image">
+        <left>21</left>
+        <top>15</top>
+        <width>50</width>
+        <height>50</height>
+        <texture background="true">$VAR[VolumeIconVar]</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="progress" id="29999">
+        <left>94</left>
+        <top>36</top>
+        <width>450</width>
+        <height>9</height>
+        <visible>!Player.Muted</visible>
+        <info>Player.Volume</info>
+        <lefttexture>-</lefttexture>
+        <righttexture>-</righttexture>
+        <overlaytexture>-</overlaytexture>
+        <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+        <midtexture>colors/white.png</midtexture>
+      </control>
+      <control type="label">
+        <left>94</left>
+        <top>0</top>
+        <width>430</width>
+        <height>80</height>
+        <visible>Player.Muted</visible>
+        <label>Wyciszono</label>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+    </control>
+  </controls>
+</window>

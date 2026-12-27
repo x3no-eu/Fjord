@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <defaultcontrol>5</defaultcontrol>
+  <controls>
+    <control type="group">
+      <top>48</top>
+      <width>1014</width>
+      <visible>!Window.IsVisible(sliderdialog)</visible>
+      <left>857</left>
+      <height>984</height>
+      <animation effect="slide" start="120,0" end="0,0" time="240" tween="cubic" easing="out">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="120,0" time="170" tween="cubic" easing="in">WindowClose</animation>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>1014</width>
+        <height>984</height>
+        <texture border="30">fjord/pane.png</texture>
+      </control>
+      <control type="label" id="2">
+        <left>40</left>
+        <top>32</top>
+        <width>938</width>
+        <height>94</height>
+        <label />
+        <font>fj42</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="image">
+        <left>20</left>
+        <top>145</top>
+        <width>974</width>
+        <height>694</height>
+        <texture border="30">fjord/soft.png</texture>
+      </control>
+      <control type="grouplist" id="5">
+        <description>control area</description>
+        <left>31</left>
+        <top>157</top>
+        <width>934</width>
+        <height>670</height>
+        <pagecontrol>60</pagecontrol>
+        <onleft>9000</onleft>
+        <onright>60</onright>
+        <onup>5</onup>
+        <ondown>5</ondown>
+        <itemgap>5</itemgap>
+      </control>
+      <control type="button" id="7">
+        <description>Default Button</description>
+        <include>DefaultSettingButton</include>
+        <width>934</width>
+      </control>
+      <control type="radiobutton" id="8">
+        <description>Default RadioButton</description>
+        <include>DefaultSettingButton</include>
+        <width>934</width>
+      </control>
+      <control type="spincontrolex" id="9">
+        <description>Default SpinControlex</description>
+        <include>DefaultSettingButton</include>
+        <width>934</width>
+      </control>
+      <control type="image" id="11">
+        <description>separator image</description>
+        <height>3</height>
+        <texture colordiffuse="AAAAAAAA" border="3">dialogs/separator-grey.png</texture>
+        <width>934</width>
+      </control>
+      <control type="edit" id="12">
+        <include>DefaultSettingButton</include>
+        <width>934</width>
+      </control>
+      <control type="sliderex" id="13">
+        <description>Default Slider</description>
+        <include>DefaultSettingButton</include>
+        <textwidth>510</textwidth>
+        <width>934</width>
+      </control>
+      <control type="label" id="14">
+        <description>Default Label</description>
+        <include>DefaultSettingLabel</include>
+        <width>934</width>
+      </control>
+      <control type="grouplist" id="9000">
+        <left>26</left>
+        <top>861</top>
+        <orientation>horizontal</orientation>
+        <width>962</width>
+        <height>90</height>
+        <itemgap>12</itemgap>
+        <onleft>9000</onleft>
+        <onright>9000</onright>
+        <include content="DefaultDialogButton">
+          <param name="id" value="28" />
+          <param name="label" value="" />
+          <param name="width" value="311" />
+          <param name="height" value="78" />
+        </include>
+        <include content="DefaultDialogButton">
+          <param name="id" value="29" />
+          <param name="label" value="" />
+          <param name="width" value="311" />
+          <param name="height" value="78" />
+        </include>
+        <include content="DefaultDialogButton">
+          <param name="id" value="30" />
+          <param name="label" value="" />
+          <param name="width" value="311" />
+          <param name="height" value="78" />
+        </include>
+        <align>center</align>
+        <onup>5</onup>
+        <ondown>5</ondown>
+      </control>
+      <control type="scrollbar" id="60">
+        <left>973</left>
+        <top>166</top>
+        <width>9</width>
+        <height>654</height>
+        <orientation>vertical</orientation>
+        <onleft>5</onleft>
+        <onright>9000</onright>
+        <animation effect="fade" start="0" end="100" delay="300" time="320">WindowOpen</animation>
+        <animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
+      </control>
+    </control>
+  </controls>
+</window>

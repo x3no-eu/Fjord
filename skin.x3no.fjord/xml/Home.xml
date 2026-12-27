@@ -1,0 +1,1684 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <defaultcontrol>7100</defaultcontrol>
+  <backgroundcolor>FF070913</backgroundcolor>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>special://skin/resources/fjord.jpg</texture>
+      <aspectratio>scale</aspectratio>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture fallback="special://skin/resources/fjord.jpg">$INFO[Skin.String(FjordWallpaper)]</texture>
+      <visible>!String.IsEmpty(Skin.String(FjordWallpaper))</visible>
+      <aspectratio>scale</aspectratio>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="4A187C92">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7101) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>-185</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture background="true">special://home/addons/plugin.video.youtube/resources/media/fanart.jpg</texture>
+      <visible>Control.HasFocus(7102) + Skin.HasSetting(FjordFanartOn)</visible>
+      <aspectratio>scale</aspectratio>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="78DC384B">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7102) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>-185</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture background="true">special://home/addons/plugin.video.TVP_VOD/resources/images/fanart.jpg</texture>
+      <visible>Control.HasFocus(7103) + Skin.HasSetting(FjordFanartOn)</visible>
+      <aspectratio>scale</aspectratio>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="A01F5ABC">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7103) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>-185</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture background="true">special://home/addons/plugin.video.playermb/fanart.jpg</texture>
+      <visible>Control.HasFocus(7104) + Skin.HasSetting(FjordFanartOn)</visible>
+      <aspectratio>scale</aspectratio>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="9812A3DA">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7104) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="87FF942D">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7105) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>-185</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture background="true">special://home/addons/plugin.video.amazon-test/fanart.png</texture>
+      <visible>Control.HasFocus(7106) + Skin.HasSetting(FjordFanartOn)</visible>
+      <aspectratio>scale</aspectratio>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="900654AB">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7106) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="83B51138">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7107) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="8C1D9662">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7108) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="8FEE8C28">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7109) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>-185</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture background="true">special://home/addons/plugin.audio.mp3streams/resources/fanart.jpg</texture>
+      <visible>Control.HasFocus(7110) + Skin.HasSetting(FjordFanartOn)</visible>
+      <aspectratio>scale</aspectratio>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="94DA2054">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7110) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="A8832ED4">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7111) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="86E0297B">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7112) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="722779F4">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7113) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="6E7867D8">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7114) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="65C33756">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7115) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="707390B2">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7116) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="64322F50">fjord/tint.png</texture>
+      <visible>Control.HasFocus(7117) + !Skin.HasSetting(FjordNoTint)</visible>
+      <animation effect="fade" time="350">VisibleChange</animation>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>fjord/veil.png</texture>
+    </control>
+    <control type="group">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <visible>[Control.HasFocus(7100) | Control.HasFocus(7200)] + Integer.IsGreater(Container(7200).NumItems,0) + !Skin.HasSetting(FjordNoTop) + System.AddonIsEnabled(plugin.video.fanfilm) + !Player.HasMedia</visible>
+      <animation effect="fade" time="320">VisibleChange</animation>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>1920</width>
+        <height>1080</height>
+        <texture background="true" fallback="special://skin/resources/fjord.jpg">$VAR[FJShelfCover]</texture>
+        <aspectratio>scale</aspectratio>
+        <fadetime>360</fadetime>
+      </control>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>1920</width>
+        <height>1080</height>
+        <texture>fjord/sky.png</texture>
+      </control>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>1920</width>
+        <height>1080</height>
+        <texture>fjord/shelfshade.png</texture>
+      </control>
+      <control type="label">
+        <left>119</left>
+        <top>349</top>
+        <width>1060</width>
+        <height>46</height>
+        <label>TV     /     Dla Ciebie</label>
+        <font>fj28</font>
+        <textcolor>DCFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>115</left>
+        <top>388</top>
+        <width>1550</width>
+        <height>103</height>
+        <label>$VAR[FJShelfTitle]</label>
+        <font>fj74</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>119</left>
+        <top>489</top>
+        <width>1000</width>
+        <height>42</height>
+        <label>$INFO[Container(7200).ListItem.Label2]</label>
+        <font>fj25</font>
+        <textcolor>E2E9F0FF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>118</left>
+        <top>545</top>
+        <width>350</width>
+        <height>60</height>
+        <visible>Control.HasFocus(7200)</visible>
+        <texture border="29">fjord/solid.png</texture>
+      </control>
+      <control type="label">
+        <left>118</left>
+        <top>545</top>
+        <width>350</width>
+        <height>60</height>
+        <visible>Control.HasFocus(7200)</visible>
+        <label>Otwórz     $INFO[Container(7200).CurrentItem]  /  $INFO[Container(7200).NumItems]</label>
+        <font>fj25</font>
+        <textcolor>FF141822</textcolor>
+        <align>center</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>119</left>
+        <top>539</top>
+        <width>800</width>
+        <height>55</height>
+        <visible>Control.HasFocus(7100)</visible>
+        <label>↑   Otwórz półkę TV</label>
+        <font>fj25</font>
+        <textcolor>E4FFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+    </control>
+    <control type="group">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <visible>Control.HasFocus(7101) + !Player.HasMedia</visible>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>1920</width>
+        <height>1080</height>
+        <texture>fjord/shelfshade.png</texture>
+      </control>
+      <control type="label">
+        <left>117</left>
+        <top>380</top>
+        <width>1150</width>
+        <height>53</height>
+        <label>TV NA ŻYWO</label>
+        <font>fj25</font>
+        <textcolor>DCFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>114</left>
+        <top>439</top>
+        <width>1550</width>
+        <height>112</height>
+        <label>$VAR[FJOnAir]</label>
+        <font>fj74</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>117</left>
+        <top>567</top>
+        <width>1240</width>
+        <height>56</height>
+        <label>$INFO[Window(Home).Property(Fjord.guide)]</label>
+        <font>fj28</font>
+        <textcolor>DCFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+    </control>
+    <control type="group">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <animation effect="fade" start="0" end="100" time="220">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="130">WindowClose</animation>
+      <control type="image">
+        <left>88</left>
+        <top>728</top>
+        <width>1744</width>
+        <height>182</height>
+        <texture>fjord/dock.png</texture>
+        <visible>!Skin.HasSetting(FjordNoShelf)</visible>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="image">
+        <left>1581</left>
+        <top>48</top>
+        <width>138</width>
+        <height>63</height>
+        <texture>fjord/clock.png</texture>
+        <visible>!Skin.HasSetting(FjordNoClock)</visible>
+      </control>
+      <control type="label">
+        <left>1581</left>
+        <top>48</top>
+        <width>138</width>
+        <height>63</height>
+        <font>font14</font>
+        <label>$INFO[System.Time(HH:mm)]</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>!Skin.HasSetting(FjordNoClock)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+      </control>
+      <control type="image">
+        <left>1737</left>
+        <top>47</top>
+        <width>64</width>
+        <height>64</height>
+        <texture>fjord/avatar.png</texture>
+      </control>
+      <control type="image">
+        <left>1730</left>
+        <top>40</top>
+        <width>78</width>
+        <height>78</height>
+        <texture>fjord/profile-ring.png</texture>
+        <visible>Control.HasFocus(7199)</visible>
+        <animation effect="fade" time="120">VisibleChange</animation>
+      </control>
+      <control type="label">
+        <left>1555</left>
+        <top>116</top>
+        <width>272</width>
+        <height>46</height>
+        <font>font12</font>
+        <label>Centrum sterowania</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7199) + !Player.HasMedia</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+      </control>
+      <control type="label">
+        <left>1555</left>
+        <top>116</top>
+        <width>272</width>
+        <height>46</height>
+        <font>font12</font>
+        <label>Centrum sterowania</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7199) + Player.HasMedia</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+      </control>
+      <control type="button" id="7199">
+        <left>1732</left>
+        <top>42</top>
+        <width>74</width>
+        <height>74</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Centrum sterowania</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7199</onup>
+        <ondown>7100</ondown>
+        <onleft>7100</onleft>
+        <onright>7105</onright>
+        <onback>7100</onback>
+        <onclick>ActivateWindow(ShutdownMenu)</onclick>
+      </control>
+      <control type="label">
+        <left>115</left>
+        <top>44</top>
+        <width>1100</width>
+        <height>70</height>
+        <font>font14</font>
+        <label>$INFO[Player.Title,▶  ,]</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Player.HasMedia</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+      </control>
+      <control type="group">
+        <left>119</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7100) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/tv.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7100)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>101</left>
+        <top>901</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>TV</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7100)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7100">
+        <left>119</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>TV</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <ondown>7106</ondown>
+        <onleft>7105</onleft>
+        <onright>7101</onright>
+        <onup condition="Integer.IsGreater(Container(7200).NumItems,0) + !Skin.HasSetting(FjordNoTop) + System.AddonIsEnabled(plugin.video.fanfilm) + !Player.HasMedia">7200</onup>
+        <onup condition="![Integer.IsGreater(Container(7200).NumItems,0) + !Skin.HasSetting(FjordNoTop) + System.AddonIsEnabled(plugin.video.fanfilm) + !Player.HasMedia]">7199</onup>
+        <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(1150)</onclick>
+        <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,root)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>405</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7101) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t1.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7101)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>387</left>
+        <top>901</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>TV na żywo</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7101)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7101">
+        <left>405</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>TV na żywo</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7199</onup>
+        <ondown>7107</ondown>
+        <onleft>7100</onleft>
+        <onright>7102</onright>
+        <onback>7100</onback>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+        <onclick condition="!String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=fjord",return)</onclick>
+        <onclick condition="String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=lives",return)</onclick>
+      </control>
+      <control type="group">
+        <left>691</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7102) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t2.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7102)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>673</left>
+        <top>901</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>YouTube</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7102)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7102">
+        <left>691</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>YouTube</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7199</onup>
+        <ondown>7108</ondown>
+        <onleft>7101</onleft>
+        <onright>7103</onright>
+        <onback>7100</onback>
+        <onclick>ActivateWindow(1159)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>977</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7103) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t3.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7103)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>959</left>
+        <top>901</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>TVP VOD</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7103)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7103">
+        <left>977</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>TVP VOD</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7199</onup>
+        <ondown>7109</ondown>
+        <onleft>7102</onleft>
+        <onright>7104</onright>
+        <onback>7100</onback>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+        <onclick>ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/",return)</onclick>
+      </control>
+      <control type="group">
+        <left>1263</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7104) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>$VAR[FJAppArt7104]</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7104)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>1245</left>
+        <top>901</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>$VAR[FJAppName7104]</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7104)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7104">
+        <left>1263</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>$VAR[FJAppName7104]</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7199</onup>
+        <ondown>7110</ondown>
+        <onleft>7103</onleft>
+        <onright>7105</onright>
+        <onback>7100</onback>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [System.AddonIsEnabled(plugin.video.playermb)]">ActivateWindow(Videos,"plugin://plugin.video.playermb/",return)</onclick>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [!System.AddonIsEnabled(plugin.video.playermb)]">ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+        <onclick condition="!Skin.HasSetting(FjordAllowPremium)">ActivateWindow(1151)</onclick>
+      </control>
+      <control type="group">
+        <left>1549</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7105) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>$VAR[FJAppArt7105]</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7105)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>1531</left>
+        <top>901</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>$VAR[FJAppName7105]</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7105)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7105">
+        <left>1549</left>
+        <top>747</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>$VAR[FJAppName7105]</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7199</onup>
+        <ondown>7111</ondown>
+        <onleft>7104</onleft>
+        <onright>7100</onright>
+        <onback>7100</onback>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [System.AddonIsEnabled(plugin.video.polsatbox_go)]">ActivateWindow(Videos,"plugin://plugin.video.polsatbox_go/",return)</onclick>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [!System.AddonIsEnabled(plugin.video.polsatbox_go)]">ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+        <onclick condition="!Skin.HasSetting(FjordAllowPremium)">ActivateWindow(1152)</onclick>
+      </control>
+      <control type="group">
+        <left>119</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7106) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>$VAR[FJAppArt7106]</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7106)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>101</left>
+        <top>1101</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>$VAR[FJAppName7106]</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7106)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7106">
+        <left>119</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>$VAR[FJAppName7106]</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7100</onup>
+        <ondown>7112</ondown>
+        <onleft>7111</onleft>
+        <onright>7107</onright>
+        <onback>7100</onback>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [System.AddonIsEnabled(plugin.video.amazon-test)]">ActivateWindow(Videos,"plugin://plugin.video.amazon-test/",return)</onclick>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [!System.AddonIsEnabled(plugin.video.amazon-test)]">ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+        <onclick condition="!Skin.HasSetting(FjordAllowPremium)">ActivateWindow(1153)</onclick>
+      </control>
+      <control type="group">
+        <left>405</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7107) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>$VAR[FJAppArt7107]</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7107)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>387</left>
+        <top>1101</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>$VAR[FJAppName7107]</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7107)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7107">
+        <left>405</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>$VAR[FJAppName7107]</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7101</onup>
+        <ondown>7113</ondown>
+        <onleft>7106</onleft>
+        <onright>7108</onright>
+        <onback>7100</onback>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [System.AddonIsEnabled(plugin.video.cda_premium)]">ActivateWindow(Videos,"plugin://plugin.video.cda_premium/",return)</onclick>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [!System.AddonIsEnabled(plugin.video.cda_premium)]">ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+        <onclick condition="!Skin.HasSetting(FjordAllowPremium)">ActivateWindow(1160)</onclick>
+      </control>
+      <control type="group">
+        <left>691</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7108) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t8.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7108)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>673</left>
+        <top>1101</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>Sport</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7108)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7108">
+        <left>691</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Sport</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7102</onup>
+        <ondown>7114</ondown>
+        <onleft>7107</onleft>
+        <onright>7109</onright>
+        <onback>7100</onback>
+        <onclick>ActivateWindow(1157)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>977</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7109) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>$VAR[FJAppArt7109]</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7109)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>959</left>
+        <top>1101</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>$VAR[FJAppName7109]</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7109)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7109">
+        <left>977</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>$VAR[FJAppName7109]</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7103</onup>
+        <ondown>7115</ondown>
+        <onleft>7108</onleft>
+        <onright>7110</onright>
+        <onback>7100</onback>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [System.AddonIsEnabled(plugin.program.super.favourites)]">ActivateWindow(Videos,"plugin://plugin.program.super.favourites/?mode=400&amp;label=Bajki&amp;path=special%3A%2F%2Fprofile%2Faddon_data%2Fplugin.program.super.favourites%2FSuper+Favourites%2FBajki",return)</onclick>
+        <onclick condition="Skin.HasSetting(FjordAllowPremium) + [!System.AddonIsEnabled(plugin.program.super.favourites)]">ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+        <onclick condition="!Skin.HasSetting(FjordAllowPremium)">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=mainPage&amp;mainCateg=dla-dzieci",return)</onclick>
+      </control>
+      <control type="group">
+        <left>1263</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7110) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t10.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7110)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>1245</left>
+        <top>1101</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>Muzyka</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7110)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7110">
+        <left>1263</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Muzyka</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7104</onup>
+        <ondown>7116</ondown>
+        <onleft>7109</onleft>
+        <onright>7111</onright>
+        <onback>7100</onback>
+        <onclick condition="System.AddonIsEnabled(plugin.audio.mp3streams)">ActivateWindow(Music,"plugin://plugin.audio.mp3streams/",return)</onclick>
+        <onclick condition="!System.AddonIsEnabled(plugin.audio.mp3streams)">ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>1549</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7111) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t11.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7111)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>1531</left>
+        <top>1101</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>RMF ON</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7111)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7111">
+        <left>1549</left>
+        <top>947</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>RMF ON</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7105</onup>
+        <ondown>7117</ondown>
+        <onleft>7110</onleft>
+        <onright>7106</onright>
+        <onback>7100</onback>
+        <onclick condition="System.AddonIsEnabled(plugin.audio.rmfon)">ActivateWindow(Music,"plugin://plugin.audio.rmfon/",return)</onclick>
+        <onclick condition="!System.AddonIsEnabled(plugin.audio.rmfon)">ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>119</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7112) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t12.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7112)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>101</left>
+        <top>1301</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>Ulubione</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7112)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7112">
+        <left>119</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Ulubione</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7106</onup>
+        <ondown>7112</ondown>
+        <onleft>7117</onleft>
+        <onright>7113</onright>
+        <onback>7100</onback>
+        <onclick>ActivateWindow(FavouritesBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>405</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7113) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t13.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7113)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>387</left>
+        <top>1301</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>Wideo i pliki</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7113)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7113">
+        <left>405</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Wideo i pliki</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7107</onup>
+        <ondown>7113</ondown>
+        <onleft>7112</onleft>
+        <onright>7114</onright>
+        <onback>7100</onback>
+        <onclick>ActivateWindow(Videos,root)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>691</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7114) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t14.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7114)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>673</left>
+        <top>1301</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>Dodatki</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7114)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7114">
+        <left>691</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Dodatki</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7108</onup>
+        <ondown>7114</ondown>
+        <onleft>7113</onleft>
+        <onright>7115</onright>
+        <onback>7100</onback>
+        <onclick>ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>977</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7115) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t15.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7115)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>959</left>
+        <top>1301</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>Polish Team Wizard</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7115)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7115">
+        <left>977</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Polish Team Wizard</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7109</onup>
+        <ondown>7115</ondown>
+        <onleft>7114</onleft>
+        <onright>7116</onright>
+        <onback>7100</onback>
+        <onclick condition="System.AddonIsEnabled(plugin.program.PLTW_K20)">ActivateWindow(Programs,"plugin://plugin.program.PLTW_K20/",return)</onclick>
+        <onclick condition="!System.AddonIsEnabled(plugin.program.PLTW_K20)">ActivateWindow(AddonBrowser)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>1263</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7116) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t16.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7116)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>1245</left>
+        <top>1301</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>Ustawienia</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7116)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7116">
+        <left>1263</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Ustawienia</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7110</onup>
+        <ondown>7116</ondown>
+        <onleft>7115</onleft>
+        <onright>7117</onright>
+        <onback>7100</onback>
+        <onclick>ActivateWindow(Settings)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="group">
+        <left>1549</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <animation effect="zoom" start="100,100" end="111,111" center="auto" time="165" tween="cubic" easing="out" reversible="true" condition="Control.HasFocus(7117) + !Skin.HasSetting(FjordNoZoom)">Conditional</animation>
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>252</width>
+          <height>144</height>
+          <texture>fjord/t17.png</texture>
+        </control>
+        <control type="image">
+          <left>-6</left>
+          <top>-6</top>
+          <width>264</width>
+          <height>156</height>
+          <texture colordiffuse="80FFFFFF">fjord/ring.png</texture>
+          <visible>Control.HasFocus(7117)</visible>
+          <animation effect="fade" time="100">VisibleChange</animation>
+        </control>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>1531</left>
+        <top>1301</top>
+        <width>288</width>
+        <height>44</height>
+        <font>font27</font>
+        <label>Centrum sterowania</label>
+        <align>center</align>
+        <aligny>center</aligny>
+        <textcolor>FFFFFFFF</textcolor>
+        <shadowcolor>99000000</shadowcolor>
+        <visible>Control.HasFocus(7117)</visible>
+        <animation effect="fade" time="115">VisibleChange</animation>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="button" id="7117">
+        <left>1549</left>
+        <top>1147</top>
+        <width>252</width>
+        <height>144</height>
+        <texturefocus>-</texturefocus>
+        <texturenofocus>-</texturenofocus>
+        <label>Centrum sterowania</label>
+        <textcolor>00000000</textcolor>
+        <focusedcolor>00000000</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <onup>7111</onup>
+        <ondown>7117</ondown>
+        <onleft>7116</onleft>
+        <onright>7112</onright>
+        <onback>7100</onback>
+        <onclick>ActivateWindow(ShutdownMenu)</onclick>
+        <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+      </control>
+      <control type="list" id="7200">
+        <left>119</left>
+        <top>543</top>
+        <width>350</width>
+        <height>64</height>
+        <orientation>horizontal</orientation>
+        <preloaditems>2</preloaditems>
+        <scrolltime tween="cubic" easing="out">210</scrolltime>
+        <visible>!Skin.HasSetting(FjordNoTop) + System.AddonIsEnabled(plugin.video.fanfilm) + [Control.HasFocus(7100) | Control.HasFocus(7200)] + !Player.HasMedia</visible>
+        <onup>7199</onup>
+        <ondown>7100</ondown>
+        <onleft>7200</onleft>
+        <onright>7200</onright>
+        <onback>7100</onback>
+        <itemlayout width="350" height="64">
+          <control type="label">
+            <left>0</left>
+            <top>0</top>
+            <width>350</width>
+            <height>64</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>font13</font>
+            <textcolor>00FFFFFF</textcolor>
+            <align>left</align>
+            <aligny>center</aligny>
+          </control>
+        </itemlayout>
+        <focusedlayout width="350" height="64">
+          <control type="label">
+            <left>0</left>
+            <top>0</top>
+            <width>350</width>
+            <height>64</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>font13</font>
+            <textcolor>00FFFFFF</textcolor>
+            <align>left</align>
+            <aligny>center</aligny>
+          </control>
+        </focusedlayout>
+        <content>
+          <item id="91">
+            <label>$INFO[Window(Home).Property(Fjord.Next.Title)]</label>
+            <label2>$INFO[Window(Home).Property(Fjord.Next.Hint)]</label2>
+            <icon>$INFO[Window(Home).Property(Fjord.Next.Art)]</icon>
+            <property name="fjcover">$INFO[Window(Home).Property(Fjord.Next.Art)]</property>
+            <property name="fjtitle">1</property>
+            <visible>System.AddonIsEnabled(plugin.video.fanfilm) + !Skin.HasSetting(FjordPrivate) + !String.IsEmpty(Window(Home).Property(Fjord.Next.Path))</visible>
+            <onclick>PlayMedia("plugin://plugin.video.fanfilm/play/$INFO[Window(Home).Property(Fjord.Next.Path)]")</onclick>
+          </item>
+          <item id="92">
+            <label>$INFO[Window(Home).Property(Fjord.Last.Title)]</label>
+            <label2>$INFO[Window(Home).Property(Fjord.Last.Hint)]</label2>
+            <icon>$INFO[Window(Home).Property(Fjord.Last.Art)]</icon>
+            <property name="fjcover">$INFO[Window(Home).Property(Fjord.Last.Art)]</property>
+            <property name="fjtitle">1</property>
+            <visible>System.AddonIsEnabled(plugin.video.fanfilm) + !Skin.HasSetting(FjordPrivate) + !String.IsEmpty(Window(Home).Property(Fjord.Last.Path))</visible>
+            <onclick>PlayMedia("plugin://plugin.video.fanfilm/play/$INFO[Window(Home).Property(Fjord.Last.Path)]")</onclick>
+          </item>
+          <item id="93">
+            <label>$INFO[Window(Home).Property(Fjord.Film1.Title)]</label>
+            <label2>$INFO[Window(Home).Property(Fjord.Film1.Hint)]</label2>
+            <icon>$INFO[Window(Home).Property(Fjord.Film1.Art)]</icon>
+            <property name="fjcover">$INFO[Window(Home).Property(Fjord.Film1.Art)]</property>
+            <property name="fjtitle">1</property>
+            <visible>System.AddonIsEnabled(plugin.video.fanfilm) + !Skin.HasSetting(FjordPrivate) + !String.IsEmpty(Window(Home).Property(Fjord.Film1.Path))</visible>
+            <onclick>PlayMedia("plugin://plugin.video.fanfilm/play/$INFO[Window(Home).Property(Fjord.Film1.Path)]")</onclick>
+          </item>
+          <item id="94">
+            <label>$INFO[Window(Home).Property(Fjord.Film2.Title)]</label>
+            <label2>$INFO[Window(Home).Property(Fjord.Film2.Hint)]</label2>
+            <icon>$INFO[Window(Home).Property(Fjord.Film2.Art)]</icon>
+            <property name="fjcover">$INFO[Window(Home).Property(Fjord.Film2.Art)]</property>
+            <property name="fjtitle">1</property>
+            <visible>System.AddonIsEnabled(plugin.video.fanfilm) + !Skin.HasSetting(FjordPrivate) + !String.IsEmpty(Window(Home).Property(Fjord.Film2.Path))</visible>
+            <onclick>PlayMedia("plugin://plugin.video.fanfilm/play/$INFO[Window(Home).Property(Fjord.Film2.Path)]")</onclick>
+          </item>
+          <item id="1">
+            <label>Filmy na czasie</label>
+            <label2>Filmy, o których teraz jest głośno.</label2>
+            <icon>fjord/card0.jpg</icon>
+            <property name="fjordicon">fjord/nav2.png</property>
+            <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/movie/trending",return)</onclick>
+            <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
+            <visible>!Skin.HasSetting(FjordShelfResume)</visible>
+          </item>
+          <item id="2">
+            <label>Oglądaj dalej</label>
+            <label2>Wróć do rozpoczętych filmów i seriali.</label2>
+            <icon>fjord/card1.jpg</icon>
+            <property name="fjordicon">fjord/nav4.png</property>
+            <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/progress",return)</onclick>
+            <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
+            <visible>Skin.HasSetting(FjordShelfResume)</visible>
+          </item>
+          <item id="3">
+            <label>Seriale na czasie</label>
+            <label2>Seriale, o których teraz jest głośno.</label2>
+            <icon>fjord/card2.jpg</icon>
+            <property name="fjordicon">fjord/nav3.png</property>
+            <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/trending",return)</onclick>
+            <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
+          </item>
+          <item id="4">
+            <label>Kolejne odcinki</label>
+            <label2>Sprawdź, który odcinek jest następny.</label2>
+            <icon>fjord/card3.jpg</icon>
+            <property name="fjordicon">fjord/nav3.png</property>
+            <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/next_up",return)</onclick>
+            <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
+          </item>
+          <item id="5">
+            <label>Historia filmów</label>
+            <label2>Ostatnio oglądane filmy.</label2>
+            <icon>fjord/card4.jpg</icon>
+            <property name="fjordicon">fjord/nav5.png</property>
+            <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/history/movie",return)</onclick>
+            <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
+          </item>
+          <item id="6">
+            <label>Historia seriali</label>
+            <label2>Ostatnio oglądane odcinki seriali.</label2>
+            <icon>fjord/card5.jpg</icon>
+            <property name="fjordicon">fjord/nav5.png</property>
+            <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/history/show",return)</onclick>
+            <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
+          </item>
+        </content>
+      </control>
+    </control>
+  </controls>
+</window>

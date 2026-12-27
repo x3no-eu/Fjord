@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <controls />
+  <onload condition="Skin.HasSetting(FjordStartTV) + System.AddonIsEnabled(plugin.video.fanfilm)">ReplaceWindow(1150)</onload>
+  <onload condition="![Skin.HasSetting(FjordStartTV) + System.AddonIsEnabled(plugin.video.fanfilm)]">ReplaceWindow($INFO[System.StartupWindow])</onload>
+</window>

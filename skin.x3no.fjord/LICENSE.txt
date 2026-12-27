@@ -1,0 +1,16 @@
+Estuary by phil65 (Team Kodi)
+
+Estuary Artwork is licensed under a
+Creative Commons Attribution-ShareAlike 4.0 Unported License.
+You can find the license details here: <http://creativecommons.org/licenses/by-sa/4.0/>.
+
+Estuary code work is licensed under
+GNU General Public License (GPL), Version 2.0
+You can find the license details here: <https://www.gnu.org/licenses/gpl-2.0>.
+
+
+X3nO Fjord 0.1.0 is a modified version of Estuary 4.0.0. Home.xml, new artwork, settings, colours and manifest changed. Same licenses as above. Original: https://github.com/xbmc/skin.estuary/ . Product names and trademarks belong to their owners. No affiliation with Apple or listed services.
+
+Fjord 0.2.0 changes the home screen, TV hub, media views, dialogs, player and settings.
+
+X3nO Fjord 0.6.1 (2026) modifies Estuary navigation, dialogs, player controls, launcher, media views, settings and artwork. Same GPL-2.0 and CC BY-SA 4.0 terms as above. See fonts/ for font licenses. Service names and third-party trademarks are the property of their respective owners.

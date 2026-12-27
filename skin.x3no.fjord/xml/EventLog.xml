@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <defaultcontrol always="true">50</defaultcontrol>
+  <backgroundcolor>background</backgroundcolor>
+  <views>50</views>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>special://skin/media/fjord/night.jpg</texture>
+    </control>
+    <control type="label">
+      <left>1640</left>
+      <top>40</top>
+      <width>190</width>
+      <height>52</height>
+      <visible>!Skin.HasSetting(FjordNoClock)</visible>
+      <label>$INFO[System.Time(HH:mm)]</label>
+      <font>fj28</font>
+      <textcolor>F2FFFFFF</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>74</left>
+      <top>42</top>
+      <width>1480</width>
+      <height>85</height>
+      <label>Dziennik zdarzeń</label>
+      <font>fj52</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="image">
+      <left>53</left>
+      <top>157</top>
+      <width>486</width>
+      <height>848</height>
+      <texture border="30">fjord/glass.png</texture>
+    </control>
+    <control type="image">
+      <left>563</left>
+      <top>157</top>
+      <width>1304</width>
+      <height>848</height>
+      <texture border="30">fjord/soft.png</texture>
+    </control>
+    <control type="grouplist" id="9000">
+      <orientation>vertical</orientation>
+      <itemgap>8</itemgap>
+      <left>70</left>
+      <top>181</top>
+      <onup>9000</onup>
+      <ondown>9000</ondown>
+      <onleft>50</onleft>
+      <onright>50</onright>
+      <usecontrolcoords>false</usecontrolcoords>
+      <width>450</width>
+      <control type="togglebutton" id="4">
+        <height>86</height>
+        <aligny>center</aligny>
+        <textoffsetx>22</textoffsetx>
+        <texturenofocus />
+        <texturefocus border="22">fjord/blue.png</texturefocus>
+        <alttexturenofocus />
+        <alttexturefocus border="22">fjord/blue.png</alttexturefocus>
+        <textoffsety>0</textoffsety>
+        <label>$LOCALIZE[31032]: $LOCALIZE[584]</label>
+        <altlabel>$LOCALIZE[31032]: $LOCALIZE[585]</altlabel>
+        <align>left</align>
+        <width>450</width>
+        <font>fj25</font>
+      </control>
+      <control type="button" id="21">
+        <left>0</left>
+        <top>0</top>
+        <width>450</width>
+        <height>86</height>
+        <label />
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>22</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="radiobutton" id="22">
+        <height>86</height>
+        <aligny>center</aligny>
+        <texturenofocus />
+        <texturefocus border="22">fjord/blue.png</texturefocus>
+        <textoffsetx>22</textoffsetx>
+        <textoffsety>0</textoffsety>
+        <align>left</align>
+        <width>450</width>
+        <font>fj25</font>
+      </control>
+      <control type="button" id="20">
+        <left>0</left>
+        <top>0</top>
+        <width>450</width>
+        <height>86</height>
+        <label>$LOCALIZE[192]</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>22</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+      </control>
+      <control type="button" id="501">
+        <left>0</left>
+        <top>0</top>
+        <width>450</width>
+        <height>86</height>
+        <label>$LOCALIZE[5]</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>22</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+        <onclick>ActivateWindow(systemsettings,logging)</onclick>
+      </control>
+      <height>801</height>
+    </control>
+    <control type="list" id="50">
+      <left>584</left>
+      <top>180</top>
+      <width>1235</width>
+      <height>798</height>
+      <onleft>9000</onleft>
+      <onright>60</onright>
+      <onup>50</onup>
+      <ondown>50</ondown>
+      <pagecontrol>60</pagecontrol>
+      <scrolltime>170</scrolltime>
+      <viewtype label="535">list</viewtype>
+      <itemlayout height="133" width="1235">
+        <control type="image">
+          <left>25</left>
+          <top>21</top>
+          <width>91</width>
+          <height>91</height>
+          <texture background="true" fallback="DefaultAddon.png">$INFO[ListItem.Icon]</texture>
+          <aspectratio>keep</aspectratio>
+        </control>
+        <control type="label">
+          <left>145</left>
+          <top>15</top>
+          <width>710</width>
+          <height>48</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj28</font>
+          <textcolor>FFF4F6FF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>858</left>
+          <top>15</top>
+          <width>345</width>
+          <height>48</height>
+          <label>$INFO[ListItem.Label2]</label>
+          <font>font12</font>
+          <textcolor>FFF4F6FF</textcolor>
+          <align>right</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>145</left>
+          <top>64</top>
+          <width>1057</width>
+          <height>50</height>
+          <label>$INFO[ListItem.Property(Event.Description)]</label>
+          <font>font27</font>
+          <textcolor>FFF4F6FF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+      </itemlayout>
+      <focusedlayout height="133" width="1235">
+        <control type="image">
+          <left>0</left>
+          <top>4</top>
+          <width>1235</width>
+          <height>125</height>
+          <texture border="30">fjord/solid.png</texture>
+        </control>
+        <control type="image">
+          <left>25</left>
+          <top>21</top>
+          <width>91</width>
+          <height>91</height>
+          <texture background="true" fallback="DefaultAddon.png">$INFO[ListItem.Icon]</texture>
+          <aspectratio>keep</aspectratio>
+        </control>
+        <control type="label">
+          <left>145</left>
+          <top>15</top>
+          <width>710</width>
+          <height>48</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj28</font>
+          <textcolor>FF141722</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+          <scroll>true</scroll>
+          <scrollspeed>55</scrollspeed>
+        </control>
+        <control type="label">
+          <left>858</left>
+          <top>15</top>
+          <width>345</width>
+          <height>48</height>
+          <label>$INFO[ListItem.Label2]</label>
+          <font>font12</font>
+          <textcolor>FF141722</textcolor>
+          <align>right</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>145</left>
+          <top>64</top>
+          <width>1057</width>
+          <height>50</height>
+          <label>$INFO[ListItem.Property(Event.Description)]</label>
+          <font>font27</font>
+          <textcolor>FF141722</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+          <scroll>true</scroll>
+          <scrollspeed>55</scrollspeed>
+        </control>
+      </focusedlayout>
+    </control>
+    <control type="scrollbar" id="60">
+      <top>199</top>
+      <width>8</width>
+      <onleft>50</onleft>
+      <onright>9000</onright>
+      <orientation>vertical</orientation>
+      <visible>Control.IsVisible(50)</visible>
+      <left>1841</left>
+      <height>760</height>
+    </control>
+    <control type="label">
+      <left>624</left>
+      <top>497</top>
+      <width>1125</width>
+      <height>70</height>
+      <visible>!Integer.IsGreater(Container(50).NumItems,0)</visible>
+      <label>Brak zdarzeń</label>
+      <font>fj32</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>center</align>
+      <aligny>center</aligny>
+    </control>
+  </controls>
+</window>

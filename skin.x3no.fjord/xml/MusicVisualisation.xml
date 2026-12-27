@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <defaultcontrol />
+  <backgroundcolor>background</backgroundcolor>
+  <onload condition="System.AddonIsEnabled(script.artistslideshow) + !Skin.HasSetting(hide_background_fanart)">RunScript(script.artistslideshow)</onload>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>special://skin/media/fjord/night.jpg</texture>
+    </control>
+    <control type="visualisation" id="2">
+      <include>FullScreenDimensions</include>
+      <visible>Player.HasAudio</visible>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <visible>!Skin.HasSetting(hide_background_fanart) + !Visualisation.Enabled</visible>
+      <texture colordiffuse="55FFFFFF" background="true">$INFO[Player.Art(fanart)]</texture>
+      <aspectratio>scale</aspectratio>
+      <fadetime>500</fadetime>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <visible>!Skin.HasSetting(hide_background_fanart) + !String.IsEmpty(Window(Visualisation).Property(ArtistSlideshow.Image))</visible>
+      <texture colordiffuse="60FFFFFF" background="true">$INFO[Window(Visualisation).Property(ArtistSlideshow.Image)]</texture>
+      <aspectratio>scale</aspectratio>
+      <fadetime>500</fadetime>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>fjord/foot.png</texture>
+    </control>
+    <control type="label">
+      <left>1640</left>
+      <top>40</top>
+      <width>190</width>
+      <height>52</height>
+      <visible>!Skin.HasSetting(FjordNoClock)</visible>
+      <label>$INFO[System.Time(HH:mm)]</label>
+      <font>fj28</font>
+      <textcolor>F2FFFFFF</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="group">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <animation effect="slide" end="0,-104" time="260" condition="Window.IsVisible(seekbar) | Window.IsVisible(musicosd)">Conditional</animation>
+      <control type="image">
+        <left>151</left>
+        <top>192</top>
+        <width>646</width>
+        <height>646</height>
+        <texture border="30">fjord/soft.png</texture>
+      </control>
+      <control type="image">
+        <left>164</left>
+        <top>205</top>
+        <width>620</width>
+        <height>620</height>
+        <texture diffuse="fjord/mask256.png" background="true" fallback="DefaultAlbumCover.png">$INFO[MusicPlayer.Cover]</texture>
+        <aspectratio>keep</aspectratio>
+        <fadetime>370</fadetime>
+      </control>
+      <control type="label">
+        <left>912</left>
+        <top>275</top>
+        <width>752</width>
+        <height>62</height>
+        <label>Teraz odtwarzane</label>
+        <font>fj28</font>
+        <textcolor>D0FFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>904</left>
+        <top>354</top>
+        <width>895</width>
+        <height>115</height>
+        <label>$INFO[MusicPlayer.Title]</label>
+        <font>fj66</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>910</left>
+        <top>480</top>
+        <width>855</width>
+        <height>86</height>
+        <label>$INFO[MusicPlayer.Artist]</label>
+        <font>fj42</font>
+        <textcolor>EDFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>912</left>
+        <top>578</top>
+        <width>854</width>
+        <height>57</height>
+        <label>$INFO[MusicPlayer.Album]</label>
+        <font>font13</font>
+        <textcolor>CDFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="group">
+        <left>0</left>
+        <top>0</top>
+        <width>1920</width>
+        <height>1080</height>
+        <visible>!Window.IsVisible(seekbar) + !Window.IsVisible(musicosd)</visible>
+        <control type="progress">
+          <left>914</left>
+          <top>719</top>
+          <width>848</width>
+          <height>7</height>
+          <info>Player.Progress</info>
+          <lefttexture>-</lefttexture>
+          <righttexture>-</righttexture>
+          <overlaytexture>-</overlaytexture>
+          <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+          <midtexture>colors/white.png</midtexture>
+        </control>
+        <control type="label">
+          <left>914</left>
+          <top>748</top>
+          <width>400</width>
+          <height>52</height>
+          <label>$INFO[Player.Time]</label>
+          <font>font27</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>1362</left>
+          <top>748</top>
+          <width>400</width>
+          <height>52</height>
+          <label>$INFO[Player.Duration]</label>
+          <font>font27</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <align>right</align>
+          <aligny>center</aligny>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

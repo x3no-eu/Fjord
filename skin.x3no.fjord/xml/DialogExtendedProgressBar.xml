@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <zorder>3</zorder>
+  <animation effect="fade" start="0" end="100" time="300">WindowOpen</animation>
+  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+  <controls>
+    <control type="group">
+      <left>1198</left>
+      <top>31</top>
+      <width>660</width>
+      <height>143</height>
+      <visible>!Window.IsVisible(FullscreenVideo) + !Window.IsVisible(FullscreenGame) + !Window.IsActive(volumebar)</visible>
+      <depth>DepthBars</depth>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>660</width>
+        <height>143</height>
+        <texture border="30">fjord/pane.png</texture>
+      </control>
+      <control type="label" id="30">
+        <left>26</left>
+        <top>10</top>
+        <width>488</width>
+        <height>53</height>
+        <label />
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>520</left>
+        <top>10</top>
+        <width>109</width>
+        <height>53</height>
+        <label>$INFO[Control.GetLabel(32),,%]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label" id="31">
+        <left>26</left>
+        <top>56</top>
+        <width>608</width>
+        <height>43</height>
+        <label />
+        <font>font12</font>
+        <textcolor>D4FFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="progress" id="32">
+        <left>28</left>
+        <top>114</top>
+        <width>604</width>
+        <height>7</height>
+        <lefttexture>-</lefttexture>
+        <righttexture>-</righttexture>
+        <overlaytexture>-</overlaytexture>
+        <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+        <midtexture>colors/white.png</midtexture>
+      </control>
+    </control>
+  </controls>
+</window>

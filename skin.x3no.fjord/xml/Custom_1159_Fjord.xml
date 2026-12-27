@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window id="1159">
+  <defaultcontrol>8500</defaultcontrol>
+  <backgroundcolor>FF090B11</backgroundcolor>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>special://skin/media/fjord/night.jpg</texture>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="77B31932">fjord/tint.png</texture>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>fjord/sky.png</texture>
+    </control>
+    <control type="label">
+      <left>1640</left>
+      <top>40</top>
+      <width>190</width>
+      <height>52</height>
+      <visible>!Skin.HasSetting(FjordNoClock)</visible>
+      <label>$INFO[System.Time(HH:mm)]</label>
+      <font>fj28</font>
+      <textcolor>F2FFFFFF</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+    </control>
+    <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+    <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+    <control type="label">
+      <left>95</left>
+      <top>58</top>
+      <width>900</width>
+      <height>80</height>
+      <label>YouTube</label>
+      <font>fj38</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="image">
+      <left>740</left>
+      <top>151</top>
+      <width>440</width>
+      <height>250</height>
+      <texture>fjord/t2.png</texture>
+      <aspectratio>keep</aspectratio>
+    </control>
+    <control type="label">
+      <left>160</left>
+      <top>444</top>
+      <width>1600</width>
+      <height>94</height>
+      <label>$INFO[Container(8500).ListItem.Label]</label>
+      <font>fj66</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>center</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>100</left>
+      <top>563</top>
+      <width>1720</width>
+      <height>69</height>
+      <label>$INFO[Container(8500).ListItem.Label2]</label>
+      <font>fj32</font>
+      <textcolor>DEFFFFFF</textcolor>
+      <align>center</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="image">
+      <left>81</left>
+      <top>727</top>
+      <width>1758</width>
+      <height>237</height>
+      <texture border="30">fjord/glass.png</texture>
+    </control>
+    <control type="list" id="8500">
+      <left>95</left>
+      <top>741</top>
+      <width>1730</width>
+      <height>214</height>
+      <orientation>horizontal</orientation>
+      <onup>8500</onup>
+      <ondown>8500</ondown>
+      <onleft>8500</onleft>
+      <onright>8500</onright>
+      <itemlayout width="346" height="214">
+        <control type="image">
+          <left>6</left>
+          <top>6</top>
+          <width>334</width>
+          <height>202</height>
+          <texture border="30">fjord/soft.png</texture>
+        </control>
+        <control type="image">
+          <left>137</left>
+          <top>35</top>
+          <width>72</width>
+          <height>72</height>
+          <texture colordiffuse="FFFFFFFF" background="true">$INFO[ListItem.Icon]</texture>
+          <aspectratio>keep</aspectratio>
+        </control>
+        <control type="label">
+          <left>16</left>
+          <top>121</top>
+          <width>314</width>
+          <height>63</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj28</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <align>center</align>
+          <aligny>center</aligny>
+        </control>
+      </itemlayout>
+      <focusedlayout width="346" height="214">
+        <control type="image">
+          <left>6</left>
+          <top>6</top>
+          <width>334</width>
+          <height>202</height>
+          <texture border="30">fjord/solid.png</texture>
+        </control>
+        <control type="image">
+          <left>137</left>
+          <top>35</top>
+          <width>72</width>
+          <height>72</height>
+          <texture colordiffuse="FF101522" background="true">$INFO[ListItem.Icon]</texture>
+          <aspectratio>keep</aspectratio>
+        </control>
+        <control type="label">
+          <left>16</left>
+          <top>121</top>
+          <width>314</width>
+          <height>63</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj28</font>
+          <textcolor>FF101522</textcolor>
+          <align>center</align>
+          <aligny>center</aligny>
+        </control>
+      </focusedlayout>
+      <content>
+        <item>
+          <label>Szukaj</label>
+          <label2>Znajdź film lub kanał.</label2>
+          <icon>fjord/nav0.png</icon>
+          <onclick>ActivateWindow(Videos,"plugin://plugin.video.youtube/kodion/search/list/",return)</onclick>
+        </item>
+        <item>
+          <label>Przeglądaj</label>
+          <label2>Otwórz katalog YouTube.</label2>
+          <icon>fjord/nav1.png</icon>
+          <onclick>ActivateWindow(Videos,"plugin://plugin.video.youtube/",return)</onclick>
+        </item>
+        <item>
+          <label>W Brave</label>
+          <label2>Otwórz stronę YouTube w Brave.</label2>
+          <icon>fjord/nav4.png</icon>
+          <onclick>System.Exec(/usr/bin/open -b com.brave.Browser https://www.youtube.com/)</onclick>
+        </item>
+        <item>
+          <label>Ustawienia</label>
+          <label2>Konto i odtwarzanie.</label2>
+          <icon>fjord/nav9.png</icon>
+          <onclick>Addon.OpenSettings(plugin.video.youtube)</onclick>
+        </item>
+        <item>
+          <label>Aktualizacje</label>
+          <label2>Dodatki i aktualizacje.</label2>
+          <icon>fjord/nav8.png</icon>
+          <onclick>ActivateWindow(1158)</onclick>
+        </item>
+      </content>
+    </control>
+  </controls>
+</window>

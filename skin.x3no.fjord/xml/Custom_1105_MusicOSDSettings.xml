@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window type="dialog" id="1105">
+  <defaultcontrol always="true">5000</defaultcontrol>
+  <controls>
+    <control type="group">
+      <left>1070</left>
+      <top>60</top>
+      <width>798</width>
+      <height>960</height>
+      <animation effect="slide" start="120,0" end="0,0" time="240" tween="cubic" easing="out">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="120,0" time="170" tween="cubic" easing="in">WindowClose</animation>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>798</width>
+        <height>960</height>
+        <texture border="30">fjord/pane.png</texture>
+      </control>
+      <control type="label">
+        <left>45</left>
+        <top>37</top>
+        <width>700</width>
+        <height>89</height>
+        <label>Odtwarzanie muzyki</label>
+        <font>fj42</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>46</left>
+        <top>128</top>
+        <width>699</width>
+        <height>53</height>
+        <label>$INFO[MusicPlayer.Title]</label>
+        <font>font27</font>
+        <textcolor>CFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="grouplist" id="5000">
+        <width>748</width>
+        <height>708</height>
+        <itemgap>7</itemgap>
+        <onup>5000</onup>
+        <ondown>5000</ondown>
+        <orientation>vertical</orientation>
+        <control type="radiobutton" id="5001">
+          <width>748</width>
+          <label>$LOCALIZE[31163]</label>
+          <onclick>Skin.ToggleSetting(hide_background_fanart)</onclick>
+          <selected>!Skin.HasSetting(hide_background_fanart)</selected>
+          <height>78</height>
+          <font>fj28</font>
+          <aligny>center</aligny>
+          <textoffsetx>24</textoffsetx>
+          <focusedcolor>FF090A11</focusedcolor>
+          <textcolor>FFFFFFFF</textcolor>
+          <texturefocus border="28">fjord/solid.png</texturefocus>
+          <texturenofocus border="28">fjord/soft.png</texturenofocus>
+          <radioposx>680</radioposx>
+        </control>
+        <control type="radiobutton" id="5002">
+          <label>$LOCALIZE[31167]</label>
+          <onclick>Skin.ToggleSetting(animate_background_fanart)</onclick>
+          <selected>Skin.HasSetting(animate_background_fanart)</selected>
+          <width>748</width>
+          <height>78</height>
+          <font>fj28</font>
+          <aligny>center</aligny>
+          <textoffsetx>24</textoffsetx>
+          <focusedcolor>FF090A11</focusedcolor>
+          <textcolor>FFFFFFFF</textcolor>
+          <texturefocus border="28">fjord/solid.png</texturefocus>
+          <texturenofocus border="28">fjord/soft.png</texturenofocus>
+          <radioposx>680</radioposx>
+        </control>
+        <control type="button" id="5004">
+          <width>748</width>
+          <label>$LOCALIZE[250]</label>
+          <label2>[B]$INFO[Visualisation.Name][/B]</label2>
+          <onclick>Dialog.Close(all)</onclick>
+          <onclick>SendClick(500)</onclick>
+          <height>78</height>
+          <font>fj28</font>
+          <aligny>center</aligny>
+          <textoffsetx>24</textoffsetx>
+          <focusedcolor>FF090A11</focusedcolor>
+          <textcolor>FFFFFFFF</textcolor>
+          <texturefocus border="28">fjord/solid.png</texturefocus>
+          <texturenofocus border="28">fjord/soft.png</texturenofocus>
+        </control>
+        <control type="button" id="5005">
+          <width>748</width>
+          <label>$LOCALIZE[31084]</label>
+          <onclick>Addon.Default.OpenSettings(xbmc.player.musicviz)</onclick>
+          <height>78</height>
+          <font>fj28</font>
+          <aligny>center</aligny>
+          <textoffsetx>24</textoffsetx>
+          <focusedcolor>FF090A11</focusedcolor>
+          <textcolor>FFFFFFFF</textcolor>
+          <texturefocus border="28">fjord/solid.png</texturefocus>
+          <texturenofocus border="28">fjord/soft.png</texturenofocus>
+        </control>
+        <control type="button" id="5006">
+          <width>748</width>
+          <label>$LOCALIZE[31068]</label>
+          <onclick>ActivateWindow(visualisationpresetlist)</onclick>
+          <visible>Visualisation.HasPresets</visible>
+          <height>78</height>
+          <font>fj28</font>
+          <aligny>center</aligny>
+          <textoffsetx>24</textoffsetx>
+          <focusedcolor>FF090A11</focusedcolor>
+          <textcolor>FFFFFFFF</textcolor>
+          <texturefocus border="28">fjord/solid.png</texturefocus>
+          <texturenofocus border="28">fjord/soft.png</texturenofocus>
+        </control>
+        <control type="button" id="5007">
+          <width>748</width>
+          <label>$LOCALIZE[31082]</label>
+          <label2>[B]$INFO[Skin.String(LyricScript_Path)][/B]</label2>
+          <onclick>Skin.SetAddon(LyricScript_Path,xbmc.python.lyrics)</onclick>
+          <height>78</height>
+          <font>fj28</font>
+          <aligny>center</aligny>
+          <textoffsetx>24</textoffsetx>
+          <focusedcolor>FF090A11</focusedcolor>
+          <textcolor>FFFFFFFF</textcolor>
+          <texturefocus border="28">fjord/solid.png</texturefocus>
+          <texturenofocus border="28">fjord/soft.png</texturenofocus>
+        </control>
+        <control type="button" id="5008">
+          <width>748</width>
+          <label>$LOCALIZE[31083]</label>
+          <onclick>Addon.OpenSettings($INFO[Skin.String(LyricScript_Path)])</onclick>
+          <visible>!String.IsEmpty(Skin.String(LyricScript_Path))</visible>
+          <height>78</height>
+          <font>fj28</font>
+          <aligny>center</aligny>
+          <textoffsetx>24</textoffsetx>
+          <focusedcolor>FF090A11</focusedcolor>
+          <textcolor>FFFFFFFF</textcolor>
+          <texturefocus border="28">fjord/solid.png</texturefocus>
+          <texturenofocus border="28">fjord/soft.png</texturenofocus>
+        </control>
+        <left>25</left>
+        <top>210</top>
+      </control>
+    </control>
+  </controls>
+</window>

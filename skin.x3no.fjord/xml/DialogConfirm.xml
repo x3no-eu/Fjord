@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <include>Animation_DialogPopupOpenClose</include>
+  <depth>DepthDialog+</depth>
+  <controls>
+    <control type="group">
+      <height>446</height>
+      <centertop>50%</centertop>
+      <centerleft>50%</centerleft>
+      <width>1060</width>
+      <include content="DialogBackgroundCommons">
+        <param name="width" value="1060" />
+        <param name="height" value="446" />
+        <param name="header_label" value="" />
+        <param name="header_id" value="1" />
+      </include>
+      <control type="textbox" id="9">
+        <left>44</left>
+        <top>98</top>
+        <width>972</width>
+        <height>186</height>
+        <label />
+        <autoscroll time="3000" delay="4000" repeat="5000">true</autoscroll>
+        <font>font27</font>
+        <align>center</align>
+      </control>
+      <control type="progress" id="20">
+        <left>46</left>
+        <top>303</top>
+        <width>968</width>
+        <height>9</height>
+        <info>System.Progressbar</info>
+      </control>
+      <control type="grouplist" id="9000">
+        <orientation>horizontal</orientation>
+        <left>15</left>
+        <top>335</top>
+        <width>1030</width>
+        <align>center</align>
+        <include content="DefaultDialogButton">
+          <param name="id" value="11" />
+          <param name="label" value="" />
+          <param name="width" value="319" />
+          <param name="height" value="86" />
+        </include>
+        <include content="DefaultDialogButton">
+          <param name="id" value="10" />
+          <param name="label" value="" />
+          <param name="width" value="319" />
+          <param name="height" value="86" />
+        </include>
+        <include content="DefaultDialogButton">
+          <param name="id" value="12" />
+          <param name="label" value="" />
+          <param name="width" value="319" />
+          <param name="height" value="86" />
+        </include>
+        <height>94</height>
+        <itemgap>12</itemgap>
+      </control>
+    </control>
+  </controls>
+</window>

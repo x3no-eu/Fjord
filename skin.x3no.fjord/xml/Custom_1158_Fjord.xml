@@ -1,0 +1,635 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window id="1158">
+  <defaultcontrol>8400</defaultcontrol>
+  <backgroundcolor>FF090B11</backgroundcolor>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>special://skin/media/fjord/night.jpg</texture>
+    </control>
+    <control type="label">
+      <left>1640</left>
+      <top>40</top>
+      <width>190</width>
+      <height>52</height>
+      <visible>!Skin.HasSetting(FjordNoClock)</visible>
+      <label>$INFO[System.Time(HH:mm)]</label>
+      <font>fj28</font>
+      <textcolor>F2FFFFFF</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>74</left>
+      <top>42</top>
+      <width>1480</width>
+      <height>85</height>
+      <label>Dodatki i aktualizacje</label>
+      <font>fj52</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="group">
+      <left>56</left>
+      <top>159</top>
+      <width>779</width>
+      <height>852</height>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>779</width>
+        <height>852</height>
+        <texture border="30">fjord/glass.png</texture>
+      </control>
+      <control type="list" id="8400">
+        <left>24</left>
+        <top>26</top>
+        <width>731</width>
+        <height>800</height>
+        <onup>8400</onup>
+        <ondown>8400</ondown>
+        <onleft>8400</onleft>
+        <onright>8400</onright>
+        <scrolltime tween="cubic" easing="out">190</scrolltime>
+        <itemlayout width="731" height="80">
+          <control type="image">
+            <left>25</left>
+            <top>19</top>
+            <width>42</width>
+            <height>42</height>
+            <texture colordiffuse="FFF7F9FF" background="true">$INFO[ListItem.Icon]</texture>
+            <aspectratio>keep</aspectratio>
+          </control>
+          <control type="label">
+            <left>92</left>
+            <top>0</top>
+            <width>575</width>
+            <height>80</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj28</font>
+            <textcolor>FFF7F9FF</textcolor>
+            <align>left</align>
+            <aligny>center</aligny>
+          </control>
+          <control type="label">
+            <left>672</left>
+            <top>-1</top>
+            <width>50</width>
+            <height>80</height>
+            <label>›</label>
+            <font>fj38</font>
+            <textcolor>FFF7F9FF</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </itemlayout>
+        <focusedlayout width="731" height="80">
+          <control type="image">
+            <left>0</left>
+            <top>3</top>
+            <width>731</width>
+            <height>74</height>
+            <texture border="30">fjord/solid.png</texture>
+          </control>
+          <control type="image">
+            <left>25</left>
+            <top>19</top>
+            <width>42</width>
+            <height>42</height>
+            <texture colordiffuse="FF141722" background="true">$INFO[ListItem.Icon]</texture>
+            <aspectratio>keep</aspectratio>
+          </control>
+          <control type="label">
+            <left>92</left>
+            <top>0</top>
+            <width>575</width>
+            <height>80</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj28</font>
+            <textcolor>FF141722</textcolor>
+            <align>left</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <scrollspeed>55</scrollspeed>
+          </control>
+          <control type="label">
+            <left>672</left>
+            <top>-1</top>
+            <width>50</width>
+            <height>80</height>
+            <label>›</label>
+            <font>fj38</font>
+            <textcolor>FF141722</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </focusedlayout>
+        <content>
+          <item id="1">
+            <label>Dostępne aktualizacje</label>
+            <icon>fjord/nav8.png</icon>
+            <onclick>ActivateWindow(AddonBrowser,addons://outdated/,return)</onclick>
+            <label2>Sprawdź, dla których dodatków Kodi znalazło nową wersję.</label2>
+          </item>
+          <item id="2">
+            <label>Aktualizacje w tle</label>
+            <icon>fjord/nav10.png</icon>
+            <onclick>ActivateWindow(SystemSettings,addons)</onclick>
+            <label2>Wybierz instalację automatyczną, powiadomienia lub wyłącz sprawdzanie.</label2>
+          </item>
+          <item id="3">
+            <label>Sprawdź teraz</label>
+            <icon>fjord/nav5.png</icon>
+            <onclick>UpdateAddonRepos</onclick>
+            <label2>Odśwież repozytoria. Kodi zastosuje wybrany tryb aktualizacji.</label2>
+            <onclick>Notification(Fjord,Poproszono Kodi o odświeżenie repozytoriów,3000)</onclick>
+          </item>
+          <item id="4">
+            <label>Pobieranie</label>
+            <icon>fjord/nav4.png</icon>
+            <onclick>ActivateWindow(AddonBrowser,addons://downloading/,return)</onclick>
+            <label2>Zobacz, które pakiety są teraz pobierane.</label2>
+          </item>
+          <item id="5">
+            <label>Ostatnio zaktualizowane</label>
+            <icon>fjord/nav5.png</icon>
+            <onclick>ActivateWindow(AddonBrowser,addons://recently_updated/,return)</onclick>
+            <label2>Zobacz dodatki zaktualizowane w ostatnim czasie.</label2>
+          </item>
+          <item id="6">
+            <label>Moje dodatki</label>
+            <icon>fjord/nav8.png</icon>
+            <onclick>ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
+            <label2>Sprawdź wszystkie zainstalowane dodatki i ustawienia poszczególnych pozycji.</label2>
+          </item>
+          <item id="7">
+            <label>Działające usługi</label>
+            <icon>fjord/nav9.png</icon>
+            <onclick>ActivateWindow(AddonBrowser,addons://running/,return)</onclick>
+            <label2>Zobacz dodatki uruchomione w tle.</label2>
+          </item>
+          <item id="8">
+            <label>Repozytoria</label>
+            <icon>fjord/nav6.png</icon>
+            <onclick>ActivateWindow(AddonBrowser,addons://repos/,return)</onclick>
+            <label2>Przeglądaj źródła dodatków dostępne w Kodi.</label2>
+          </item>
+          <item id="9">
+            <label>Dziennik zdarzeń</label>
+            <icon>fjord/nav6.png</icon>
+            <onclick>ActivateWindow(EventLog)</onclick>
+            <label2>Sprawdź komunikaty o instalacjach, aktualizacjach i błędach.</label2>
+          </item>
+          <item id="10">
+            <label>Zainstaluj z pliku ZIP</label>
+            <icon>fjord/nav2.png</icon>
+            <onclick>InstallFromZip</onclick>
+            <label2>Wybierz lokalną paczkę. Tu zainstalujesz kolejną wersję Fjord.</label2>
+          </item>
+          <item>
+            <label>Program TV i kanały</label>
+            <label2>Polish Team EPG, TVP i IPTV Simple</label2>
+            <icon>fjord/nav4.png</icon>
+            <onclick>ActivateWindow(1160)</onclick>
+          </item>
+          <item>
+            <label>TMDb Helper</label>
+            <label2>Ustawienia dodatku TMDb Helper</label2>
+            <icon>fjord/nav8.png</icon>
+            <onclick>Addon.OpenSettings(plugin.video.themoviedb.helper)</onclick>
+          </item>
+          <item>
+            <label>Przewodnik PVR</label>
+            <label2>Program telewizyjny klienta PVR</label2>
+            <icon>fjord/nav1.png</icon>
+            <onclick>ActivateWindow(TVGuide)</onclick>
+            <visible>System.AddonIsEnabled(pvr.iptvsimple)</visible>
+          </item>
+        </content>
+      </control>
+    </control>
+    <control type="group">
+      <left>863</left>
+      <top>159</top>
+      <width>1000</width>
+      <height>852</height>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>1000</width>
+        <height>171</height>
+        <texture border="30">fjord/glass.png</texture>
+      </control>
+      <control type="label">
+        <left>38</left>
+        <top>20</top>
+        <width>775</width>
+        <height>62</height>
+        <label>Dostępne aktualizacje</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="textbox">
+        <left>40</left>
+        <top>86</top>
+        <width>795</width>
+        <height>79</height>
+        <label>$INFO[Container(8400).ListItem.Label2]</label>
+        <font>font27</font>
+        <textcolor>D0E9F0FF</textcolor>
+        <align>left</align>
+        <aligny>top</aligny>
+      </control>
+      <control type="image">
+        <left>854</left>
+        <top>30</top>
+        <width>113</width>
+        <height>109</height>
+        <texture border="30">fjord/soft.png</texture>
+      </control>
+      <control type="label">
+        <left>854</left>
+        <top>30</top>
+        <width>113</width>
+        <height>109</height>
+        <label>$VAR[FJUpdates]</label>
+        <font>fj46</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>center</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>0</left>
+        <top>193</top>
+        <width>1000</width>
+        <height>659</height>
+        <texture border="30">fjord/soft.png</texture>
+      </control>
+      <control type="label">
+        <left>38</left>
+        <top>211</top>
+        <width>800</width>
+        <height>66</height>
+        <label>Usługi i wersje</label>
+        <font>fj32</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>37</left>
+        <top>294</top>
+        <width>39</width>
+        <height>39</height>
+        <texture>fjord/nav3.png</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="label">
+        <left>95</left>
+        <top>282</top>
+        <width>420</width>
+        <height>64</height>
+        <label>TV  ·  Filmy i seriale</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>517</left>
+        <top>282</top>
+        <width>212</width>
+        <height>64</height>
+        <label>$INFO[System.AddonVersion(plugin.video.fanfilm)]</label>
+        <font>font12</font>
+        <textcolor>C0EBEFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>739</left>
+        <top>282</top>
+        <width>220</width>
+        <height>64</height>
+        <label>$VAR[FJService0]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>37</left>
+        <top>362</top>
+        <width>39</width>
+        <height>39</height>
+        <texture>fjord/nav4.png</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="label">
+        <left>95</left>
+        <top>350</top>
+        <width>420</width>
+        <height>64</height>
+        <label>YouTube</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>517</left>
+        <top>350</top>
+        <width>212</width>
+        <height>64</height>
+        <label>$INFO[System.AddonVersion(plugin.video.youtube)]</label>
+        <font>font12</font>
+        <textcolor>C0EBEFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>739</left>
+        <top>350</top>
+        <width>220</width>
+        <height>64</height>
+        <label>$VAR[FJService1]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>37</left>
+        <top>430</top>
+        <width>39</width>
+        <height>39</height>
+        <texture>fjord/nav3.png</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="label">
+        <left>95</left>
+        <top>418</top>
+        <width>420</width>
+        <height>64</height>
+        <label>TVP VOD</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>517</left>
+        <top>418</top>
+        <width>212</width>
+        <height>64</height>
+        <label>$INFO[System.AddonVersion(plugin.video.TVP_VOD)]</label>
+        <font>font12</font>
+        <textcolor>C0EBEFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>739</left>
+        <top>418</top>
+        <width>220</width>
+        <height>64</height>
+        <label>$VAR[FJService2]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>37</left>
+        <top>498</top>
+        <width>39</width>
+        <height>39</height>
+        <texture>fjord/nav4.png</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="label">
+        <left>95</left>
+        <top>486</top>
+        <width>420</width>
+        <height>64</height>
+        <label>Player</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>517</left>
+        <top>486</top>
+        <width>212</width>
+        <height>64</height>
+        <label>$INFO[System.AddonVersion(plugin.video.playermb)]</label>
+        <font>font12</font>
+        <textcolor>C0EBEFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>739</left>
+        <top>486</top>
+        <width>220</width>
+        <height>64</height>
+        <label>$VAR[FJService3]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>37</left>
+        <top>566</top>
+        <width>39</width>
+        <height>39</height>
+        <texture>fjord/nav3.png</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="label">
+        <left>95</left>
+        <top>554</top>
+        <width>420</width>
+        <height>64</height>
+        <label>Polsat Box Go</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>517</left>
+        <top>554</top>
+        <width>212</width>
+        <height>64</height>
+        <label>$INFO[System.AddonVersion(plugin.video.polsatbox_go)]</label>
+        <font>font12</font>
+        <textcolor>C0EBEFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>739</left>
+        <top>554</top>
+        <width>220</width>
+        <height>64</height>
+        <label>$VAR[FJService4]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>37</left>
+        <top>634</top>
+        <width>39</width>
+        <height>39</height>
+        <texture>fjord/nav4.png</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="label">
+        <left>95</left>
+        <top>622</top>
+        <width>420</width>
+        <height>64</height>
+        <label>Prime Video</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>517</left>
+        <top>622</top>
+        <width>212</width>
+        <height>64</height>
+        <label>$INFO[System.AddonVersion(plugin.video.amazon-test)]</label>
+        <font>font12</font>
+        <textcolor>C0EBEFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>739</left>
+        <top>622</top>
+        <width>220</width>
+        <height>64</height>
+        <label>$VAR[FJService5]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>37</left>
+        <top>702</top>
+        <width>39</width>
+        <height>39</height>
+        <texture>fjord/nav8.png</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="label">
+        <left>95</left>
+        <top>690</top>
+        <width>420</width>
+        <height>64</height>
+        <label>Polish Team Wizard</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>517</left>
+        <top>690</top>
+        <width>212</width>
+        <height>64</height>
+        <label>$INFO[System.AddonVersion(plugin.program.PLTW_K20)]</label>
+        <font>font12</font>
+        <textcolor>C0EBEFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>739</left>
+        <top>690</top>
+        <width>220</width>
+        <height>64</height>
+        <label>$VAR[FJService6]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>37</left>
+        <top>770</top>
+        <width>39</width>
+        <height>39</height>
+        <texture>fjord/nav1.png</texture>
+        <aspectratio>keep</aspectratio>
+      </control>
+      <control type="label">
+        <left>95</left>
+        <top>758</top>
+        <width>420</width>
+        <height>64</height>
+        <label>X3nO Fjord</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>517</left>
+        <top>758</top>
+        <width>212</width>
+        <height>64</height>
+        <label>$INFO[System.AddonVersion(skin.x3no.fjord)]</label>
+        <font>font12</font>
+        <textcolor>C0EBEFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>739</left>
+        <top>758</top>
+        <width>220</width>
+        <height>64</height>
+        <label>$VAR[FJService7]</label>
+        <font>fj25</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+    </control>
+  </controls>
+</window>

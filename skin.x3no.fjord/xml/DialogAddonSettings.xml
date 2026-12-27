@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <defaultcontrol>5</defaultcontrol>
+  <include>Animation_DialogPopupOpenClose</include>
+  <controls>
+    <control type="group">
+      <top>50</top>
+      <width>1788</width>
+      <left>66</left>
+      <height>980</height>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>1788</width>
+        <height>980</height>
+        <texture border="30">fjord/pane.png</texture>
+      </control>
+      <control type="label" id="2">
+        <left>48</left>
+        <top>22</top>
+        <width>1666</width>
+        <height>92</height>
+        <label />
+        <font>fj38</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="image">
+        <left>31</left>
+        <top>133</top>
+        <width>440</width>
+        <height>701</height>
+        <texture border="30">fjord/soft.png</texture>
+      </control>
+      <control type="image">
+        <left>499</left>
+        <top>133</top>
+        <width>1259</width>
+        <height>701</height>
+        <texture border="30">fjord/soft.png</texture>
+      </control>
+      <control type="grouplist" id="3">
+        <description>Categories Area</description>
+        <left>45</left>
+        <top>147</top>
+        <width>412</width>
+        <height>569</height>
+        <itemgap>5</itemgap>
+        <orientation>vertical</orientation>
+        <onleft>9000</onleft>
+        <onright>5</onright>
+        <onup>20</onup>
+        <ondown>20</ondown>
+      </control>
+      <control type="button" id="10">
+        <description>Default Category Button</description>
+        <height>77</height>
+        <width>412</width>
+        <textoffsetx>20</textoffsetx>
+        <align>left</align>
+        <aligny>center</aligny>
+        <font>fj25</font>
+        <texturenofocus border="22">fjord/soft.png</texturenofocus>
+        <focusedcolor>FF0A0B11</focusedcolor>
+        <texturefocus border="24">fjord/solid.png</texturefocus>
+      </control>
+      <control type="grouplist" id="5">
+        <description>control area</description>
+        <left>511</left>
+        <top>147</top>
+        <width>1216</width>
+        <height>673</height>
+        <pagecontrol>60</pagecontrol>
+        <onleft>3</onleft>
+        <onright>60</onright>
+        <onup>5</onup>
+        <ondown>5</ondown>
+        <itemgap>6</itemgap>
+      </control>
+      <control type="textbox" id="6">
+        <description>description area</description>
+        <left>49</left>
+        <top>855</top>
+        <height>94</height>
+        <font>font12</font>
+        <align>left</align>
+        <textcolor>DBFFFFFF</textcolor>
+        <autoscroll time="3000" delay="5000" repeat="5000">true</autoscroll>
+        <width>995</width>
+      </control>
+      <control type="button" id="7">
+        <description>Default Button</description>
+        <include>DefaultSettingButton</include>
+      </control>
+      <control type="radiobutton" id="8">
+        <description>Default RadioButton</description>
+        <include>DefaultSettingButton</include>
+        <textwidth>880</textwidth>
+      </control>
+      <control type="spincontrolex" id="9">
+        <description>Default SpinControlex</description>
+        <include>DefaultSettingButton</include>
+      </control>
+      <control type="image" id="11">
+        <description>separator image</description>
+        <height>3</height>
+        <texture colordiffuse="AAAAAAAA" border="3">dialogs/separator-grey.png</texture>
+      </control>
+      <control type="edit" id="12">
+        <include>DefaultSettingButton</include>
+      </control>
+      <control type="sliderex" id="13">
+        <description>Default Slider</description>
+        <include>DefaultSettingButton</include>
+        <textwidth>700</textwidth>
+      </control>
+      <control type="label" id="14">
+        <description>Default Label</description>
+        <include>DefaultSettingLabel</include>
+      </control>
+      <control type="colorbutton" id="15">
+        <description>Default ColorButton</description>
+        <include>DefaultSettingButton</include>
+      </control>
+      <control type="grouplist" id="9000">
+        <left>1090</left>
+        <top>860</top>
+        <orientation>horizontal</orientation>
+        <width>648</width>
+        <height>90</height>
+        <itemgap>12</itemgap>
+        <onleft>5</onleft>
+        <onright>3</onright>
+        <include content="DefaultDialogButton">
+          <param name="id" value="28" />
+          <param name="label" value="" />
+          <param name="width" value="206" />
+          <param name="height" value="78" />
+        </include>
+        <include content="DefaultDialogButton">
+          <param name="id" value="29" />
+          <param name="label" value="" />
+          <param name="width" value="206" />
+          <param name="height" value="78" />
+        </include>
+        <include content="DefaultDialogButton">
+          <param name="id" value="30" />
+          <param name="label" value="" />
+          <param name="width" value="206" />
+          <param name="height" value="78" />
+        </include>
+        <align>center</align>
+        <onup>5</onup>
+        <ondown>3</ondown>
+      </control>
+      <control type="radiobutton" id="20">
+        <left>46</left>
+        <top>737</top>
+        <width>410</width>
+        <height>80</height>
+        <font>font25_title</font>
+        <aligny>center</aligny>
+        <onclick>SettingsLevelChange</onclick>
+        <textoffsetx>100</textoffsetx>
+        <textoffsety>0</textoffsety>
+        <texturenofocus />
+        <radioposx>40</radioposx>
+        <radioposy>0</radioposy>
+        <radiowidth>40</radiowidth>
+        <radioheight>40</radioheight>
+        <onleft>9000</onleft>
+        <onright>5</onright>
+        <onup>3</onup>
+        <ondown>3</ondown>
+        <textureradioonfocus>icons/settings.png</textureradioonfocus>
+        <textureradioonnofocus>icons/settings.png</textureradioonnofocus>
+        <textureradioofffocus>icons/settings.png</textureradioofffocus>
+        <textureradiooffnofocus>icons/settings.png</textureradiooffnofocus>
+      </control>
+      <control type="scrollbar" id="60">
+        <left>1736</left>
+        <top>161</top>
+        <width>9</width>
+        <height>640</height>
+        <orientation>vertical</orientation>
+        <onleft>5</onleft>
+        <onright>9000</onright>
+        <animation effect="fade" start="0" end="100" delay="300" time="320">WindowOpen</animation>
+        <animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
+      </control>
+    </control>
+  </controls>
+</window>

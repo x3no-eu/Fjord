@@ -1,0 +1,663 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <defaultcontrol always="true">9100</defaultcontrol>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture colordiffuse="54000000">colors/black.png</texture>
+    </control>
+    <control type="group">
+      <left>1108</left>
+      <top>45</top>
+      <width>768</width>
+      <height>990</height>
+      <animation effect="slide" start="120,0" end="0,0" time="240" tween="cubic" easing="out">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="120,0" time="170" tween="cubic" easing="in">WindowClose</animation>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>768</width>
+        <height>990</height>
+        <texture border="30">fjord/pane.png</texture>
+      </control>
+      <control type="image">
+        <left>42</left>
+        <top>45</top>
+        <width>80</width>
+        <height>80</height>
+        <texture>fjord/avatar.png</texture>
+      </control>
+      <control type="label">
+        <left>145</left>
+        <top>42</top>
+        <width>570</width>
+        <height>80</height>
+        <label>Centrum sterowania</label>
+        <font>fj42</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>44</left>
+        <top>146</top>
+        <width>265</width>
+        <height>90</height>
+        <label>$INFO[System.Time(HH:mm)]</label>
+        <font>fj58</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>285</left>
+        <top>165</top>
+        <width>435</width>
+        <height>60</height>
+        <label>$INFO[System.Date(DDDD D MMMM)]</label>
+        <font>font27</font>
+        <textcolor>CDFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="image">
+        <left>34</left>
+        <top>270</top>
+        <width>700</width>
+        <height>90</height>
+        <texture border="30">fjord/soft.png</texture>
+      </control>
+      <control type="list" id="9100">
+        <left>42</left>
+        <top>277</top>
+        <width>684</width>
+        <height>76</height>
+        <orientation>horizontal</orientation>
+        <scrolltime>120</scrolltime>
+        <onup>9100</onup>
+        <onleft>9100</onleft>
+        <onright>9100</onright>
+        <ondown condition="Container(9100).HasFocus(1)">9201</ondown>
+        <ondown condition="Container(9100).HasFocus(2)">9202</ondown>
+        <ondown condition="Container(9100).HasFocus(3)">9000</ondown>
+        <itemlayout width="228" height="76">
+          <control type="label">
+            <left>0</left>
+            <top>0</top>
+            <width>228</width>
+            <height>76</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj25</font>
+            <textcolor>CFFFFFFF</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </itemlayout>
+        <focusedlayout width="228" height="76">
+          <control type="image">
+            <left>2</left>
+            <top>2</top>
+            <width>224</width>
+            <height>72</height>
+            <visible>Control.HasFocus(9100)</visible>
+            <texture border="30">fjord/solid.png</texture>
+          </control>
+          <control type="image">
+            <left>2</left>
+            <top>2</top>
+            <width>224</width>
+            <height>72</height>
+            <visible>!Control.HasFocus(9100)</visible>
+            <texture border="30">fjord/glass.png</texture>
+          </control>
+          <control type="label">
+            <left>0</left>
+            <top>0</top>
+            <width>228</width>
+            <height>76</height>
+            <visible>Control.HasFocus(9100)</visible>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj25</font>
+            <textcolor>FF11121B</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+          <control type="label">
+            <left>0</left>
+            <top>0</top>
+            <width>228</width>
+            <height>76</height>
+            <visible>!Control.HasFocus(9100)</visible>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj25</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </focusedlayout>
+        <content>
+          <item id="1">
+            <label>Ogólne</label>
+            <onclick>SetFocus(9201)</onclick>
+          </item>
+          <item id="2">
+            <label>Odtwarzanie</label>
+            <onclick>SetFocus(9202)</onclick>
+          </item>
+          <item id="3">
+            <label>Zasilanie</label>
+            <onclick>SetFocus(9000)</onclick>
+          </item>
+        </content>
+      </control>
+      <control type="group">
+        <left>34</left>
+        <top>390</top>
+        <width>700</width>
+        <height>570</height>
+        <visible>Container(9100).HasFocus(1)</visible>
+        <animation effect="fade" time="140">VisibleChange</animation>
+        <control type="list" id="9201">
+          <left>0</left>
+          <top>0</top>
+          <width>700</width>
+          <height>553</height>
+          <onup>9100</onup>
+          <ondown>9100</ondown>
+          <onleft>9100</onleft>
+          <onright>9100</onright>
+          <scrolltime tween="cubic" easing="out">190</scrolltime>
+          <itemlayout width="700" height="79">
+            <control type="image">
+              <left>25</left>
+              <top>18</top>
+              <width>42</width>
+              <height>42</height>
+              <texture colordiffuse="FFF7F9FF" background="true">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>92</left>
+              <top>0</top>
+              <width>544</width>
+              <height>79</height>
+              <label>$INFO[ListItem.Label]</label>
+              <font>fj28</font>
+              <textcolor>FFF7F9FF</textcolor>
+              <align>left</align>
+              <aligny>center</aligny>
+            </control>
+            <control type="label">
+              <left>641</left>
+              <top>-1</top>
+              <width>50</width>
+              <height>79</height>
+              <label>›</label>
+              <font>fj38</font>
+              <textcolor>FFF7F9FF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </itemlayout>
+          <focusedlayout width="700" height="79">
+            <control type="image">
+              <left>0</left>
+              <top>3</top>
+              <width>700</width>
+              <height>73</height>
+              <texture border="30">fjord/solid.png</texture>
+            </control>
+            <control type="image">
+              <left>25</left>
+              <top>18</top>
+              <width>42</width>
+              <height>42</height>
+              <texture colordiffuse="FF141722" background="true">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>92</left>
+              <top>0</top>
+              <width>544</width>
+              <height>79</height>
+              <label>$INFO[ListItem.Label]</label>
+              <font>fj28</font>
+              <textcolor>FF141722</textcolor>
+              <align>left</align>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>55</scrollspeed>
+            </control>
+            <control type="label">
+              <left>641</left>
+              <top>-1</top>
+              <width>50</width>
+              <height>79</height>
+              <label>›</label>
+              <font>fj38</font>
+              <textcolor>FF141722</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </focusedlayout>
+          <content>
+            <item>
+              <label>Profile</label>
+              <icon>fjord/nav11.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(Profiles)</onclick>
+            </item>
+            <item>
+              <label>Ustawienia</label>
+              <icon>fjord/nav10.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(Settings)</onclick>
+            </item>
+            <item>
+              <label>Wygląd</label>
+              <icon>fjord/nav1.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(SkinSettings)</onclick>
+            </item>
+            <item>
+              <label>Dodatki i aktualizacje</label>
+              <icon>fjord/nav5.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(1158)</onclick>
+            </item>
+            <item>
+              <label>Dodatki</label>
+              <icon>fjord/nav8.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(AddonBrowser)</onclick>
+            </item>
+            <item>
+              <label>Sieć i system</label>
+              <icon>fjord/nav6.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(SystemInfo)</onclick>
+            </item>
+            <item>
+              <label>Wygaszacz ekranu</label>
+              <icon>fjord/nav3.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateScreensaver</onclick>
+            </item>
+          </content>
+          <onback>9100</onback>
+        </control>
+      </control>
+      <control type="group">
+        <left>34</left>
+        <top>390</top>
+        <width>700</width>
+        <height>570</height>
+        <visible>Container(9100).HasFocus(2)</visible>
+        <animation effect="fade" time="140">VisibleChange</animation>
+        <control type="label">
+          <left>20</left>
+          <top>0</top>
+          <width>660</width>
+          <height>65</height>
+          <visible>Player.HasMedia</visible>
+          <label>$INFO[Player.Title]</label>
+          <font>fj32</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+          <scroll>true</scroll>
+          <scrollspeed>55</scrollspeed>
+        </control>
+        <control type="label">
+          <left>20</left>
+          <top>0</top>
+          <width>660</width>
+          <height>65</height>
+          <visible>!Player.HasMedia</visible>
+          <label>Nic nie jest odtwarzane</label>
+          <font>fj32</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="progress">
+          <left>23</left>
+          <top>79</top>
+          <width>654</width>
+          <height>7</height>
+          <visible>Player.HasMedia</visible>
+          <info>Player.Progress</info>
+          <lefttexture>-</lefttexture>
+          <righttexture>-</righttexture>
+          <overlaytexture>-</overlaytexture>
+          <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+          <midtexture>colors/white.png</midtexture>
+        </control>
+        <control type="label">
+          <left>22</left>
+          <top>97</top>
+          <width>654</width>
+          <height>38</height>
+          <visible>Player.HasMedia</visible>
+          <label>$INFO[Player.Time]     /     $INFO[Player.Duration]</label>
+          <font>fj24</font>
+          <textcolor>CFFFFFFF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>20</left>
+          <top>81</top>
+          <width>660</width>
+          <height>54</height>
+          <visible>!Player.HasMedia</visible>
+          <label>Wybierz film, serial lub muzykę</label>
+          <font>font27</font>
+          <textcolor>CFFFFFFF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="list" id="9202">
+          <left>0</left>
+          <top>160</top>
+          <width>700</width>
+          <height>395</height>
+          <onup>9100</onup>
+          <ondown>9100</ondown>
+          <onleft>9100</onleft>
+          <onright>9100</onright>
+          <scrolltime tween="cubic" easing="out">190</scrolltime>
+          <itemlayout width="700" height="79">
+            <control type="image">
+              <left>25</left>
+              <top>18</top>
+              <width>42</width>
+              <height>42</height>
+              <texture colordiffuse="FFF7F9FF" background="true">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>92</left>
+              <top>0</top>
+              <width>544</width>
+              <height>79</height>
+              <label>$INFO[ListItem.Label]</label>
+              <font>fj28</font>
+              <textcolor>FFF7F9FF</textcolor>
+              <align>left</align>
+              <aligny>center</aligny>
+            </control>
+            <control type="label">
+              <left>641</left>
+              <top>-1</top>
+              <width>50</width>
+              <height>79</height>
+              <label>›</label>
+              <font>fj38</font>
+              <textcolor>FFF7F9FF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </itemlayout>
+          <focusedlayout width="700" height="79">
+            <control type="image">
+              <left>0</left>
+              <top>3</top>
+              <width>700</width>
+              <height>73</height>
+              <texture border="30">fjord/solid.png</texture>
+            </control>
+            <control type="image">
+              <left>25</left>
+              <top>18</top>
+              <width>42</width>
+              <height>42</height>
+              <texture colordiffuse="FF141722" background="true">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>92</left>
+              <top>0</top>
+              <width>544</width>
+              <height>79</height>
+              <label>$INFO[ListItem.Label]</label>
+              <font>fj28</font>
+              <textcolor>FF141722</textcolor>
+              <align>left</align>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>55</scrollspeed>
+            </control>
+            <control type="label">
+              <left>641</left>
+              <top>-1</top>
+              <width>50</width>
+              <height>79</height>
+              <label>›</label>
+              <font>fj38</font>
+              <textcolor>FF141722</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </focusedlayout>
+          <content>
+            <item>
+              <label>Wróć do odtwarzania</label>
+              <icon>fjord/nav4.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>Action(FullScreen)</onclick>
+              <visible>Player.HasMedia</visible>
+            </item>
+            <item>
+              <label>Wstrzymaj</label>
+              <icon>fjord/nav9.png</icon>
+              <onclick>PlayerControl(Play)</onclick>
+              <visible>Player.HasMedia + !Player.Paused + Player.PauseEnabled</visible>
+            </item>
+            <item>
+              <label>Wznów</label>
+              <icon>fjord/nav4.png</icon>
+              <onclick>PlayerControl(Play)</onclick>
+              <visible>Player.Paused</visible>
+            </item>
+            <item>
+              <label>Kolejka wideo</label>
+              <icon>fjord/nav6.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(VideoPlaylist)</onclick>
+              <visible>Player.HasVideo</visible>
+            </item>
+            <item>
+              <label>Kolejka muzyki</label>
+              <icon>fjord/nav9.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(MusicPlaylist)</onclick>
+              <visible>Player.HasAudio + !Player.HasVideo</visible>
+            </item>
+            <item>
+              <label>Oglądaj dalej</label>
+              <icon>fjord/nav4.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(1153)</onclick>
+              <visible>!Player.HasMedia</visible>
+            </item>
+            <item>
+              <label>Historia</label>
+              <icon>fjord/nav5.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(1154)</onclick>
+              <visible>!Player.HasMedia</visible>
+            </item>
+            <item>
+              <label>Muzyka</label>
+              <icon>fjord/nav9.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(Music,root)</onclick>
+              <visible>!Player.HasMedia</visible>
+            </item>
+            <item>
+              <label>Ustawienia odtwarzacza</label>
+              <icon>fjord/nav10.png</icon>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>ActivateWindow(PlayerSettings)</onclick>
+            </item>
+          </content>
+          <onback>9100</onback>
+        </control>
+      </control>
+      <control type="group">
+        <left>34</left>
+        <top>390</top>
+        <width>700</width>
+        <height>570</height>
+        <visible>Container(9100).HasFocus(3)</visible>
+        <animation effect="fade" time="140">VisibleChange</animation>
+        <control type="list" id="9000">
+          <left>0</left>
+          <top>0</top>
+          <width>700</width>
+          <height>553</height>
+          <onup>9100</onup>
+          <ondown>9100</ondown>
+          <onleft>9100</onleft>
+          <onright>9100</onright>
+          <scrolltime tween="cubic" easing="out">190</scrolltime>
+          <itemlayout width="700" height="79">
+            <control type="image">
+              <left>25</left>
+              <top>18</top>
+              <width>42</width>
+              <height>42</height>
+              <texture colordiffuse="FFF7F9FF" background="true">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>92</left>
+              <top>0</top>
+              <width>544</width>
+              <height>79</height>
+              <label>$INFO[ListItem.Label]</label>
+              <font>fj28</font>
+              <textcolor>FFF7F9FF</textcolor>
+              <align>left</align>
+              <aligny>center</aligny>
+            </control>
+            <control type="label">
+              <left>641</left>
+              <top>-1</top>
+              <width>50</width>
+              <height>79</height>
+              <label>›</label>
+              <font>fj38</font>
+              <textcolor>FFF7F9FF</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </itemlayout>
+          <focusedlayout width="700" height="79">
+            <control type="image">
+              <left>0</left>
+              <top>3</top>
+              <width>700</width>
+              <height>73</height>
+              <texture border="30">fjord/solid.png</texture>
+            </control>
+            <control type="image">
+              <left>25</left>
+              <top>18</top>
+              <width>42</width>
+              <height>42</height>
+              <texture colordiffuse="FF141722" background="true">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>92</left>
+              <top>0</top>
+              <width>544</width>
+              <height>79</height>
+              <label>$INFO[ListItem.Label]</label>
+              <font>fj28</font>
+              <textcolor>FF141722</textcolor>
+              <align>left</align>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>55</scrollspeed>
+            </control>
+            <control type="label">
+              <left>641</left>
+              <top>-1</top>
+              <width>50</width>
+              <height>79</height>
+              <label>›</label>
+              <font>fj38</font>
+              <textcolor>FF141722</textcolor>
+              <align>center</align>
+              <aligny>center</aligny>
+            </control>
+          </focusedlayout>
+          <content>
+            <item>
+              <label>Zakończ Kodi</label>
+              <icon>icons/settings/system.png</icon>
+              <onclick>Dialog.Close(shutdownmenu,true)</onclick>
+              <onclick condition="Player.HasMedia">PlayerControl(Stop)</onclick>
+              <onclick>Quit()</onclick>
+            </item>
+            <item>
+              <label>$LOCALIZE[20151] $INFO[System.AlarmPos,(,)]</label>
+              <onclick>CancelAlarm(shutdowntimer)</onclick>
+              <visible>System.HasAlarm(shutdowntimer)</visible>
+              <icon>icons/settings/system.png</icon>
+            </item>
+            <item>
+              <label>$LOCALIZE[13011]</label>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>Suspend()</onclick>
+              <visible>System.CanSuspend</visible>
+              <icon>icons/settings/system.png</icon>
+            </item>
+            <item>
+              <label>$LOCALIZE[13010]</label>
+              <onclick>Dialog.Close(shutdownmenu)</onclick>
+              <onclick>Hibernate()</onclick>
+              <visible>System.CanHibernate</visible>
+              <icon>icons/settings/system.png</icon>
+            </item>
+            <item>
+              <label>$LOCALIZE[20126] $INFO[system.profilename]</label>
+              <onclick>dialog.close(all,true)</onclick>
+              <onclick>System.LogOff</onclick>
+              <visible>System.HasLoginScreen | Integer.IsGreater(System.ProfileCount,1)</visible>
+              <visible>System.Loggedon</visible>
+              <icon>icons/settings/system.png</icon>
+            </item>
+            <item>
+              <label>$VAR[MasterModeLabel]</label>
+              <onclick>mastermode</onclick>
+              <visible>System.HasLocks</visible>
+              <icon>icons/settings/system.png</icon>
+            </item>
+            <item>
+              <label>$LOCALIZE[13017]</label>
+              <onclick>InhibitIdleShutdown(true)</onclick>
+              <visible>System.HasShutdown +!System.IdleShutdownInhibited</visible>
+              <icon>icons/settings/system.png</icon>
+            </item>
+            <item>
+              <label>$LOCALIZE[13018]</label>
+              <onclick>InhibitIdleShutdown(false)</onclick>
+              <visible>System.HasShutdown + System.IdleShutdownInhibited</visible>
+              <icon>icons/settings/system.png</icon>
+            </item>
+          </content>
+          <onback>9100</onback>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,574 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window id="1155">
+  <defaultcontrol>8600</defaultcontrol>
+  <backgroundcolor>FF090B11</backgroundcolor>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>special://skin/media/fjord/night.jpg</texture>
+    </control>
+    <control type="group">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <animation effect="fade" time="210" start="0" end="100">WindowOpen</animation>
+      <animation effect="fade" time="120" start="100" end="0">WindowClose</animation>
+      <control type="image">
+        <left>38</left>
+        <top>40</top>
+        <width>344</width>
+        <height>1000</height>
+        <texture border="30">fjord/glass.png</texture>
+      </control>
+      <control type="image">
+        <left>69</left>
+        <top>70</top>
+        <width>62</width>
+        <height>62</height>
+        <texture>fjord/avatar.png</texture>
+      </control>
+      <control type="label">
+        <left>151</left>
+        <top>65</top>
+        <width>194</width>
+        <height>71</height>
+        <label>TV</label>
+        <font>fj42</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="button" id="8000">
+        <left>52</left>
+        <top>165</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Szukaj</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">fjord/soft.png</texturenofocus>
+        <onclick>SetFocus(8600)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8008</onup>
+        <ondown>8001</ondown>
+        <onleft>8000</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>182</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8000)</visible>
+        <texture colordiffuse="FF101115">fjord/nav0.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>182</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8000)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav0.png</texture>
+      </control>
+      <control type="button" id="8001">
+        <left>52</left>
+        <top>247</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Start</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">-</texturenofocus>
+        <onclick>ReplaceWindow(1150)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8000</onup>
+        <ondown>8002</ondown>
+        <onleft>8001</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>264</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8001)</visible>
+        <texture colordiffuse="FF101115">fjord/nav1.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>264</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8001)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav1.png</texture>
+      </control>
+      <control type="button" id="8002">
+        <left>52</left>
+        <top>329</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Filmy</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">-</texturenofocus>
+        <onclick>ReplaceWindow(1151)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8001</onup>
+        <ondown>8003</ondown>
+        <onleft>8002</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>346</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8002)</visible>
+        <texture colordiffuse="FF101115">fjord/nav2.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>346</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8002)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav2.png</texture>
+      </control>
+      <control type="button" id="8003">
+        <left>52</left>
+        <top>411</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Seriale</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">-</texturenofocus>
+        <onclick>ReplaceWindow(1152)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8002</onup>
+        <ondown>8004</ondown>
+        <onleft>8003</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>428</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8003)</visible>
+        <texture colordiffuse="FF101115">fjord/nav3.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>428</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8003)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav3.png</texture>
+      </control>
+      <control type="button" id="8004">
+        <left>52</left>
+        <top>493</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Oglądaj dalej</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">-</texturenofocus>
+        <onclick>ReplaceWindow(1153)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8003</onup>
+        <ondown>8005</ondown>
+        <onleft>8004</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>510</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8004)</visible>
+        <texture colordiffuse="FF101115">fjord/nav4.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>510</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8004)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav4.png</texture>
+      </control>
+      <control type="button" id="8005">
+        <left>52</left>
+        <top>575</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Historia</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">-</texturenofocus>
+        <onclick>ReplaceWindow(1154)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8004</onup>
+        <ondown>8006</ondown>
+        <onleft>8005</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>592</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8005)</visible>
+        <texture colordiffuse="FF101115">fjord/nav5.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>592</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8005)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav5.png</texture>
+      </control>
+      <control type="button" id="8006">
+        <left>52</left>
+        <top>657</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Biblioteka</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">-</texturenofocus>
+        <onclick>ReplaceWindow(1156)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8005</onup>
+        <ondown>8007</ondown>
+        <onleft>8006</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>674</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8006)</visible>
+        <texture colordiffuse="FF101115">fjord/nav6.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>674</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8006)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav6.png</texture>
+      </control>
+      <control type="button" id="8007">
+        <left>52</left>
+        <top>739</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Sport</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">-</texturenofocus>
+        <onclick>ReplaceWindow(1157)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8006</onup>
+        <ondown>8008</ondown>
+        <onleft>8007</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>756</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8007)</visible>
+        <texture colordiffuse="FF101115">fjord/nav7.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>756</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8007)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav7.png</texture>
+      </control>
+      <control type="button" id="8008">
+        <left>52</left>
+        <top>863</top>
+        <width>316</width>
+        <height>72</height>
+        <label>Aplikacje</label>
+        <align>left</align>
+        <aligny>center</aligny>
+        <textoffsetx>74</textoffsetx>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF080910</focusedcolor>
+        <pulseonselect>false</pulseonselect>
+        <texturefocus border="28">fjord/solid.png</texturefocus>
+        <texturenofocus border="28">-</texturenofocus>
+        <onclick>ActivateWindow(Home)</onclick>
+        <onback>ActivateWindow(Home)</onback>
+        <onup>8007</onup>
+        <ondown>8000</ondown>
+        <onleft>8008</onleft>
+        <onright>8600</onright>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>880</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>Control.HasFocus(8008)</visible>
+        <texture colordiffuse="FF101115">fjord/nav8.png</texture>
+      </control>
+      <control type="image">
+        <left>71</left>
+        <top>880</top>
+        <width>38</width>
+        <height>38</height>
+        <visible>!Control.HasFocus(8008)</visible>
+        <texture colordiffuse="FFF4F6FE">fjord/nav8.png</texture>
+      </control>
+    </control>
+    <control type="label">
+      <left>1640</left>
+      <top>40</top>
+      <width>190</width>
+      <height>52</height>
+      <visible>!Skin.HasSetting(FjordNoClock)</visible>
+      <label>$INFO[System.Time(HH:mm)]</label>
+      <font>fj28</font>
+      <textcolor>F2FFFFFF</textcolor>
+      <align>right</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>459</left>
+      <top>88</top>
+      <width>1080</width>
+      <height>99</height>
+      <label>Szukaj</label>
+      <font>fj66</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>464</left>
+      <top>198</top>
+      <width>1150</width>
+      <height>52</height>
+      <label>Wybierz, czego szukasz.</label>
+      <font>font13</font>
+      <textcolor>D0FFFFFF</textcolor>
+      <align>left</align>
+      <aligny>center</aligny>
+    </control>
+    <control type="image">
+      <left>458</left>
+      <top>297</top>
+      <width>824</width>
+      <height>690</height>
+      <texture border="30">fjord/glass.png</texture>
+    </control>
+    <control type="list" id="8600">
+      <left>480</left>
+      <top>328</top>
+      <width>780</width>
+      <height>630</height>
+      <onup>8600</onup>
+      <ondown>8600</ondown>
+      <onleft>8000</onleft>
+      <onright>8600</onright>
+      <scrolltime tween="cubic" easing="out">190</scrolltime>
+      <itemlayout width="780" height="90">
+        <control type="image">
+          <left>25</left>
+          <top>24</top>
+          <width>42</width>
+          <height>42</height>
+          <texture colordiffuse="FFF7F9FF" background="true">$INFO[ListItem.Icon]</texture>
+          <aspectratio>keep</aspectratio>
+        </control>
+        <control type="label">
+          <left>92</left>
+          <top>0</top>
+          <width>624</width>
+          <height>90</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj28</font>
+          <textcolor>FFF7F9FF</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+        </control>
+        <control type="label">
+          <left>721</left>
+          <top>-1</top>
+          <width>50</width>
+          <height>90</height>
+          <label>›</label>
+          <font>fj38</font>
+          <textcolor>FFF7F9FF</textcolor>
+          <align>center</align>
+          <aligny>center</aligny>
+        </control>
+      </itemlayout>
+      <focusedlayout width="780" height="90">
+        <control type="image">
+          <left>0</left>
+          <top>3</top>
+          <width>780</width>
+          <height>84</height>
+          <texture border="30">fjord/solid.png</texture>
+        </control>
+        <control type="image">
+          <left>25</left>
+          <top>24</top>
+          <width>42</width>
+          <height>42</height>
+          <texture colordiffuse="FF141722" background="true">$INFO[ListItem.Icon]</texture>
+          <aspectratio>keep</aspectratio>
+        </control>
+        <control type="label">
+          <left>92</left>
+          <top>0</top>
+          <width>624</width>
+          <height>90</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj28</font>
+          <textcolor>FF141722</textcolor>
+          <align>left</align>
+          <aligny>center</aligny>
+          <scroll>true</scroll>
+          <scrollspeed>55</scrollspeed>
+        </control>
+        <control type="label">
+          <left>721</left>
+          <top>-1</top>
+          <width>50</width>
+          <height>90</height>
+          <label>›</label>
+          <font>fj38</font>
+          <textcolor>FF141722</textcolor>
+          <align>center</align>
+          <aligny>center</aligny>
+        </control>
+      </focusedlayout>
+      <content>
+        <item>
+          <label>Filmy</label>
+          <icon>fjord/nav2.png</icon>
+          <onclick>ActivateWindow(Videos,"plugin://plugin.video.fanfilm/movie/search",return)</onclick>
+          <label2>Tytuły filmów i ostatnie wyszukiwania</label2>
+        </item>
+        <item>
+          <label>Seriale</label>
+          <icon>fjord/nav3.png</icon>
+          <onclick>ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/search",return)</onclick>
+          <label2>Tytuły seriali i ostatnie wyszukiwania</label2>
+        </item>
+        <item>
+          <label>Osoby</label>
+          <icon>fjord/nav11.png</icon>
+          <onclick>ActivateWindow(Videos,"plugin://plugin.video.fanfilm/person/search",return)</onclick>
+          <label2>Obsada i twórcy</label2>
+        </item>
+        <item>
+          <label>Więcej wyszukiwań</label>
+          <icon>fjord/nav0.png</icon>
+          <onclick>ActivateWindow(Videos,"plugin://plugin.video.fanfilm/search",return)</onclick>
+          <label2>Słowa kluczowe, wytwórnie i kolekcje</label2>
+        </item>
+      </content>
+      <onback>8000</onback>
+    </control>
+    <control type="image">
+      <left>1466</left>
+      <top>416</top>
+      <width>196</width>
+      <height>196</height>
+      <texture background="true">$INFO[Container(8600).ListItem.Icon]</texture>
+      <aspectratio>keep</aspectratio>
+      <fadetime>140</fadetime>
+    </control>
+    <control type="label">
+      <left>1306</left>
+      <top>651</top>
+      <width>518</width>
+      <height>72</height>
+      <label>$INFO[Container(8600).ListItem.Label]</label>
+      <font>fj36</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>center</align>
+      <aligny>center</aligny>
+      <scroll>true</scroll>
+      <scrollspeed>55</scrollspeed>
+    </control>
+    <control type="textbox">
+      <left>1340</left>
+      <top>753</top>
+      <width>450</width>
+      <height>150</height>
+      <label>$INFO[Container(8600).ListItem.Label2]</label>
+      <font>font27</font>
+      <textcolor>CCFFFFFF</textcolor>
+      <align>center</align>
+      <aligny>top</aligny>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window>
+  <visible>Window.IsActive(fullscreenvideo) | Window.IsActive(visualisation)</visible>
+  <visible>![Window.IsActive(sliderdialog) | Window.IsActive(pvrosdchannels) | Window.IsActive(pvrchannelguide) | Window.IsActive(pvrguideinfo) | Window.IsActive(1110)]</visible>
+  <visible>Player.Seeking | Player.HasPerformedSeek(3) | [Player.Paused + !Player.Caching] | Player.Forwarding | Player.Rewinding | Player.ShowInfo | Window.IsActive(fullscreeninfo) | Player.ShowTime | Window.IsActive(videoosd) | Window.IsActive(musicosd) | Window.IsActive(playerprocessinfo) | !String.IsEmpty(Player.SeekNumeric) | !String.IsEmpty(PVR.ChannelNumberInput)</visible>
+  <include>Animation_BottomSlide</include>
+  <depth>DepthOSD</depth>
+  <zorder>0</zorder>
+  <controls>
+    <include>PVRChannelNumberInput</include>
+    <control type="group">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <visible>!Player.HasGame + !Window.IsVisible(playerprocessinfo)</visible>
+      <control type="image">
+        <left>0</left>
+        <top>0</top>
+        <width>1920</width>
+        <height>1080</height>
+        <texture>fjord/foot.png</texture>
+      </control>
+      <control type="label">
+        <left>76</left>
+        <top>731</top>
+        <width>1550</width>
+        <height>89</height>
+        <visible>Player.HasVideo</visible>
+        <label>$INFO[VideoPlayer.TVShowTitle,,   ]$INFO[VideoPlayer.Title]</label>
+        <font>fj46</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>76</left>
+        <top>731</top>
+        <width>1550</width>
+        <height>89</height>
+        <visible>Player.HasAudio + !Player.HasVideo</visible>
+        <label>$INFO[MusicPlayer.Title]</label>
+        <font>fj46</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+        <scroll>true</scroll>
+        <scrollspeed>55</scrollspeed>
+      </control>
+      <control type="label">
+        <left>80</left>
+        <top>820</top>
+        <width>958</width>
+        <height>53</height>
+        <visible>Player.HasVideo</visible>
+        <label>$INFO[VideoPlayer.ChannelName,,    ]$INFO[VideoPlayer.Year,,    ]$INFO[VideoPlayer.Genre]</label>
+        <font>font27</font>
+        <textcolor>DDFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>80</left>
+        <top>820</top>
+        <width>958</width>
+        <height>53</height>
+        <visible>Player.HasAudio + !Player.HasVideo</visible>
+        <label>$INFO[MusicPlayer.Artist]</label>
+        <font>font27</font>
+        <textcolor>DDFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>1580</left>
+        <top>739</top>
+        <width>260</width>
+        <height>65</height>
+        <label>$INFO[System.Time(HH:mm)]</label>
+        <font>fj32</font>
+        <textcolor>DDFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>1210</left>
+        <top>817</top>
+        <width>630</width>
+        <height>56</height>
+        <label>$INFO[Player.Time]     /     $INFO[Player.Duration]</label>
+        <font>fj28</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="label">
+        <left>564</left>
+        <top>658</top>
+        <width>792</width>
+        <height>64</height>
+        <visible>Player.Seeking | Player.HasPerformedSeek(3) | Player.Forwarding | Player.Rewinding</visible>
+        <label>$VAR[SeekTimeLabelVar]</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>center</align>
+        <aligny>center</aligny>
+      </control>
+      <control type="progress">
+        <left>80</left>
+        <top>892</top>
+        <width>1760</width>
+        <height>8</height>
+        <visible>!VideoPlayer.Content(LiveTV)</visible>
+        <info>Player.Progress</info>
+        <lefttexture>-</lefttexture>
+        <righttexture>-</righttexture>
+        <overlaytexture>-</overlaytexture>
+        <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+        <midtexture>colors/white.png</midtexture>
+      </control>
+      <control type="progress">
+        <left>80</left>
+        <top>892</top>
+        <width>1760</width>
+        <height>8</height>
+        <visible>VideoPlayer.Content(LiveTV)</visible>
+        <info>PVR.TimeshiftProgressPlayPos</info>
+        <lefttexture>-</lefttexture>
+        <righttexture>-</righttexture>
+        <overlaytexture>-</overlaytexture>
+        <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
+        <midtexture>colors/white.png</midtexture>
+      </control>
+      <control type="label">
+        <left>80</left>
+        <top>924</top>
+        <width>896</width>
+        <height>80</height>
+        <visible>Player.Paused + !Window.IsVisible(videoosd) + !Window.IsVisible(musicosd)</visible>
+        <label>Wstrzymano</label>
+        <font>fj32</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <align>left</align>
+        <aligny>center</aligny>
+      </control>
+      <visible>![Window.IsVisible(1101) | Window.IsVisible(osdaudiosettings) | Window.IsVisible(osdsubtitlesettings) | Window.IsVisible(osdvideosettings) | Window.IsVisible(ShutdownMenu)]</visible>
+      <control type="label">
+        <left>1090</left>
+        <top>932</top>
+        <width>740</width>
+        <height>65</height>
+        <visible>Player.Paused + !Window.IsVisible(videoosd) + !Window.IsVisible(musicosd) + !VideoPlayer.Content(LiveTV)</visible>
+        <label>$INFO[Player.TimeRemaining,Pozostało   ]</label>
+        <font>fj28</font>
+        <textcolor>DCFFFFFF</textcolor>
+        <align>right</align>
+        <aligny>center</aligny>
+      </control>
+      <visible>!Window.IsVisible(1110)</visible>
+    </control>
+  </controls>
+</window>
