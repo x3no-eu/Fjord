@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+*.zip
+!repository.x3no.fjord-*.zip
+
+# Kodi userdata (never commit)
+userdata/

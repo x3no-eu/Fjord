@@ -1,15 +1,66 @@
 # Changelog
 
+Wszystkie istotne zmiany w projekcie Fjord są dokumentowane w tym pliku.
+Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
+
 ## [0.6.1] - 2026-12-27
 
 ### Added
-- Initial public pre-release
-- tvOS-inspired home screen
-- Movie/TV show hub
-- YouTube and TVP VOD integration
-- Control Center
-- Polish language interface
+- Repozytorium Kodi (`repository.x3no.fjord`)
+- Publiczne podglądy (screenshoty) w README
+- Kafle TV i skróty do przewodnika (warunkowe)
+- GitHub Actions: walidacja XML + budowa ZIP + Release
+- Szablony zgłoszeń błędów i propozycji funkcji
 
-### Known Issues
-- Cross-platform compatibility still being tested
-- Some features require additional add-ons
+### Changed
+- Nawigacja, dialogi, kontrolki odtwarzacza, launcher, widoki mediów, ustawienia i grafiki (na podstawie Estuary 4.0.0)
+
+## [0.6.0] - 2026-12-27
+
+### Added
+- Siatka aplikacji
+- Przewodnik TV
+- Preferencje odtwarzania
+- Półki medialne i stany puste
+
+## [0.5.0] - 2026-12-27
+
+### Added
+- Wsparcie macOS
+- Półki tytułów, YouTube, wyjście, napisy, szczegóły odtwarzania
+
+## [0.4.1] - 2026-12-27
+
+### Changed
+- Home i TV otwierają FanFilm dopiero po jawnej selekcji
+- Brak automatycznych dostawców treści wtyczek na tych ekranach
+
+## [0.4.0] - 2026-12-27
+
+### Added
+- Status dodatków, aktualizacje, dziennik zdarzeń, informacje systemowe, panel muzyczny, dialogi, opcjonalny start VOD
+
+## [0.3.0] - 2026-12-27
+
+### Added
+- Trzy zakładki Centrum sterowania
+- Opcjonalna półka „Kontynuuj oglądanie"
+- Panele odtwarzacza i prędkości
+- Nowe preferencje skórki i ustawienia dodatków
+
+### Changed
+- Udoskonalenia nawigacji medialnej
+
+## [0.2.0] - 2026-12-27
+
+### Added
+- TV, rekomendacje, kontynuowanie oglądania, historia, wyszukiwanie, sport i biblioteka
+
+### Changed
+- Przeprojektowane widoki mediów, odtwarzanie, dialogi, centrum sterowania i ustawienia
+
+## [0.1.0] - 2026-12-27
+
+### Added
+- X3nO Fjord: nowy ekran główny, ustawienia wyglądu i paleta
+- Bazuje na Estuary 4.0.0 z Kodi 21.3
