@@ -20,7 +20,7 @@ jobs:
         run: |
           mkdir -p zips
           SKIN_VERSION=$(grep -o 'version="[^"]*"' skin.x3no.fjord/addon.xml | head -1 | sed 's/version="//;s/"//')
-          REPO_VERSION=$(xmllint --xpath "string(/addon/@version)" repository.x3no.fjord/addon.xml)
+          REPO_VERSION=$(grep -o 'version="[^"]*"' repository.x3no.fjord/addon.xml | head -1 | sed 's/version="//;s/"//')
           echo "Skin version: $SKIN_VERSION"
           echo "Repo version: $REPO_VERSION"
           zip -r "zips/skin.x3no.fjord-${SKIN_VERSION}.zip" skin.x3no.fjord -x "*.git*" "*.DS_Store"
