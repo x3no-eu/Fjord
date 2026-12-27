@@ -1,0 +1,39 @@
+name: Validate and Release
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install xmllint
+        run: sudo apt-get update && sudo apt-get install -y libxml2-utils
+      - name: Validate XML files
+        run: find skin.x3no.fjord -name "*.xml" -exec xmllint --noout {} \;
+      - name: Check addon.xml version matches tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          TAG_VERSION=${GITHUB_REF#refs/tags/v}
+          ADDON_VERSION=$(grep -oP '(?<=<addon[^>]*version=")[^"]+' skin.x3no.fjord/addon.xml | head -1)
+          [ "$TAG_VERSION" = "$ADDON_VERSION" ] || exit 1
+  release:
+    needs: validate
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build skin ZIP
+        run: |
+          VERSION=${GITHUB_REF#refs/tags/v}
+          zip -r "skin.x3no.fjord-${VERSION}.zip" skin.x3no.fjord -x "*.git*" "*.DS_Store"
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: skin.x3no.fjord-*.zip
+          generate_release_notes: true

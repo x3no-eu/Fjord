@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="repository.x3no.fjord" name="X3nO Fjord Repository" version="1.0.0" provider-name="X3nO.eu">
+  <extension point="xbmc.addon.repository" name="X3nO Fjord Repository">
+    <info compressed="false">https://x3no-eu.github.io/Fjord/zips/addons.xml</info>
+    <checksum>https://x3no-eu.github.io/Fjord/zips/addons.xml.md5</checksum>
+    <datadir zip="true">https://x3no-eu.github.io/Fjord/zips/</datadir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="pl_PL">Oficjalne repozytorium skórki Fjord</summary>
+    <summary lang="en_GB">Official Fjord skin repository</summary>
+    <description lang="pl_PL">Automatyczne aktualizacje skórki Fjord dla Kodi 21.</description>
+    <description lang="en_GB">Automatic updates for Fjord skin on Kodi 21.</description>
+    <platform>all</platform>
+  </extension>
+</addon>
