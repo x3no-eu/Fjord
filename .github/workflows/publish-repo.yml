@@ -20,8 +20,8 @@ jobs:
         run: |
           set -e
           mkdir -p zips
-          SKIN_VERSION=$(grep -o 'version="[^"]*"' skin.x3no.fjord/addon.xml | head -1 | sed 's/version="//;s/"//')
-          REPO_VERSION=$(grep -o 'version="[^"]*"' repository.x3no.fjord/addon.xml | head -1 | sed 's/version="//;s/"//')
+          SKIN_VERSION=$(python3 -c "import xml.etree.ElementTree as ET; print(ET.parse('skin.x3no.fjord/addon.xml').getroot().attrib['version'])")
+          REPO_VERSION=$(python3 -c "import xml.etree.ElementTree as ET; print(ET.parse('repository.x3no.fjord/addon.xml').getroot().attrib['version'])")
           echo "Skin: [$SKIN_VERSION] Repo: [$REPO_VERSION]"
           test -n "$SKIN_VERSION"
           test -n "$REPO_VERSION"
