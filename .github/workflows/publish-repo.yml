@@ -19,19 +19,26 @@ jobs:
       - name: Prepare zips directory
         run: |
           mkdir -p zips
-          VERSION=${GITHUB_REF#refs/tags/v}
-          zip -r "zips/skin.x3no.fjord-${VERSION}.zip" skin.x3no.fjord -x "*.git*" "*.DS_Store"
-          zip -r "zips/repository.x3no.fjord-1.0.0.zip" repository.x3no.fjord
+          SKIN_VERSION=$(grep -o 'version="[^"]*"' skin.x3no.fjord/addon.xml | head -1 | sed 's/version="//;s/"//')
+          REPO_VERSION=$(grep -o 'version="[^"]*"' repository.x3no.fjord/addon.xml | head -1 | sed 's/version="//;s/"//')
+          echo "Skin version: $SKIN_VERSION"
+          echo "Repo version: $REPO_VERSION"
+          zip -r "zips/skin.x3no.fjord-${SKIN_VERSION}.zip" skin.x3no.fjord -x "*.git*" "*.DS_Store"
+          zip -r "zips/repository.x3no.fjord-${REPO_VERSION}.zip" repository.x3no.fjord
+          ls -la zips
 
       - name: Generate addons.xml
         run: |
-          echo '<?xml version="1.0" encoding="UTF-8"?>' > zips/addons.xml
-          echo '<addons>' >> zips/addons.xml
-          cat skin.x3no.fjord/addon.xml >> zips/addons.xml
-          echo '' >> zips/addons.xml
-          cat repository.x3no.fjord/addon.xml >> zips/addons.xml
-          echo '</addons>' >> zips/addons.xml
+          {
+            echo '<?xml version="1.0" encoding="UTF-8"?>'
+            echo '<addons>'
+            cat skin.x3no.fjord/addon.xml
+            echo ''
+            cat repository.x3no.fjord/addon.xml
+            echo '</addons>'
+          } > zips/addons.xml
           md5sum zips/addons.xml | awk '{print $1}' > zips/addons.xml.md5
+          ls -la zips
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
