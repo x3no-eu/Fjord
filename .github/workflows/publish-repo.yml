@@ -21,7 +21,7 @@ jobs:
           mkdir -p zips
           VERSION=${GITHUB_REF#refs/tags/v}
           zip -r "zips/skin.x3no.fjord-${VERSION}.zip" skin.x3no.fjord -x "*.git*" "*.DS_Store"
-          cp repository.x3no.fjord/addon.xml zips/repository.x3no.fjord-1.0.0.zip 2>/dev/null || true
+          zip -r "zips/repository.x3no.fjord-1.0.0.zip" repository.x3no.fjord
 
       - name: Generate addons.xml
         run: |
@@ -31,7 +31,7 @@ jobs:
           echo '' >> zips/addons.xml
           cat repository.x3no.fjord/addon.xml >> zips/addons.xml
           echo '</addons>' >> zips/addons.xml
-          md5 -q zips/addons.xml > zips/addons.xml.md5 2>/dev/null || md5sum zips/addons.xml | awk '{print $1}' > zips/addons.xml.md5
+          md5sum zips/addons.xml | awk '{print $1}' > zips/addons.xml.md5
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
