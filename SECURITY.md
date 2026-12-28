@@ -1,11 +1,7 @@
-# Security Policy
+# Zgłaszanie problemów z bezpieczeństwem
 
-## Supported Versions
+Dla linii 0.6.x sprawdź, czy problem występuje w najnowszym wydaniu testowym.
 
-| Version | Supported |
-|---------|-----------|
-| 0.6.x   | ✅        |
+Jeżeli w zakładce Security jest dostępna opcja **Report a vulnerability**, użyj jej do prywatnego zgłoszenia. W przeciwnym razie poproś opiekuna projektu o prywatny kanał kontaktu bez ujawniania szczegółów. Zwykłe zgłoszenia Issues są publiczne.
 
-## Reporting a Vulnerability
-
-Please report security issues to the repository maintainer via GitHub Issues (private) or email. Do not disclose publicly until a fix is available.
+Nie publikuj danych logowania, zawartości profilu Kodi ani adresów playlist z kluczami dostępu.

@@ -85,7 +85,7 @@
         <height>62</height>
         <label>Teraz odtwarzane</label>
         <font>fj28</font>
-        <textcolor>D0FFFFFF</textcolor>
+        <textcolor>FF86D9E7</textcolor>
         <align>left</align>
         <aligny>center</aligny>
       </control>
@@ -122,7 +122,7 @@
         <height>57</height>
         <label>$INFO[MusicPlayer.Album]</label>
         <font>font13</font>
-        <textcolor>CDFFFFFF</textcolor>
+        <textcolor>FFADC0D2</textcolor>
         <align>left</align>
         <aligny>center</aligny>
         <scroll>true</scroll>
@@ -144,7 +144,7 @@
           <righttexture>-</righttexture>
           <overlaytexture>-</overlaytexture>
           <texturebg colordiffuse="55FFFFFF">colors/white.png</texturebg>
-          <midtexture>colors/white.png</midtexture>
+          <midtexture colordiffuse="FF86D9E7">colors/white.png</midtexture>
         </control>
         <control type="label">
           <left>914</left>
@@ -168,6 +168,16 @@
           <align>right</align>
           <aligny>center</aligny>
         </control>
+      </control>
+      <control type="label">
+        <left>912</left>
+        <top>185</top>
+        <width>900</width>
+        <height>60</height>
+        <label>MUZYKA</label>
+        <font>fj28</font>
+        <textcolor>FF86D9E7</textcolor>
+        <aligny>center</aligny>
       </control>
     </control>
   </controls>

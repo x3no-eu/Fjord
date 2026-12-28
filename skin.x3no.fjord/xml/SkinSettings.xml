@@ -137,7 +137,7 @@
       <top>891</top>
       <width>394</width>
       <height>70</height>
-      <label>X3nO Fjord   0.6.1</label>
+      <label>X3nO Fjord   0.6.8</label>
       <font>fj25</font>
       <textcolor>ACFFFFFF</textcolor>
       <align>left</align>
@@ -169,6 +169,12 @@
           <include>DefaultSettingButton</include>
           <selected>!Skin.HasSetting(FjordNoTop)</selected>
           <onclick>Skin.ToggleSetting(FjordNoTop)</onclick>
+        </control>
+        <control type="radiobutton" id="8197">
+          <label>Dołącz kanały PVR do listy TV na żywo</label>
+          <include>DefaultSettingButton</include>
+          <selected>!Skin.HasSetting(FJHidePVR)</selected>
+          <onclick>Skin.ToggleSetting(FJHidePVR)</onclick>
         </control>
         <control type="radiobutton" id="8130">
           <label>Pokaż źródła premium i aplikacje abonamentowe</label>

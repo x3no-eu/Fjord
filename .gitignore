@@ -7,3 +7,6 @@
 
 # Kodi userdata (never commit)
 userdata/
+
+/site/
+__pycache__/

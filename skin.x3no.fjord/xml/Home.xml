@@ -606,7 +606,8 @@
         <onright>7102</onright>
         <onback>7100</onback>
         <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
-        <onclick>ActivateWindow(1160)</onclick>
+        <onclick condition="PVR.HasTVChannels">ActivateWindow(TVChannels)</onclick>
+        <onclick condition="!PVR.HasTVChannels">ActivateWindow(1160)</onclick>
       </control>
       <control type="group">
         <left>691</left>
@@ -1137,9 +1138,8 @@
         <onleft>7109</onleft>
         <onright>7111</onright>
         <onback>7100</onback>
-        <onclick condition="System.AddonIsEnabled(plugin.audio.mp3streams)">ActivateWindow(Music,"plugin://plugin.audio.mp3streams/",return)</onclick>
-        <onclick condition="!System.AddonIsEnabled(plugin.audio.mp3streams)">ActivateWindow(AddonBrowser)</onclick>
         <animation effect="slide" start="0,0" end="0,-303" time="265" condition="![Control.HasFocus(7100) | Control.HasFocus(7101) | Control.HasFocus(7102) | Control.HasFocus(7103) | Control.HasFocus(7104) | Control.HasFocus(7105) | Control.HasFocus(7199) | Control.HasFocus(7200)]" tween="cubic" easing="out" reversible="true">Conditional</animation>
+        <onclick>ActivateWindow(1162)</onclick>
       </control>
       <control type="group">
         <left>1549</left>

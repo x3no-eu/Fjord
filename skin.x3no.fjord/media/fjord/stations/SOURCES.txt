@@ -1,0 +1,18 @@
+Station logos via https://iptv-org.github.io/api/logos.json
+Channel names and logos belong to their respective owners.
+4FunKids https://i.imgur.com/2JO5Y8c.png
+4FunTV https://i.imgur.com/rI1wo2l.png
+BialogardzkaTelewizjaKablowa https://btk.bsmbialogard.pl/sites/default/files/inline-images/logo%20header2%282%29.png
+Echo24 https://i.imgur.com/KPogWAG.png
+Euronews https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg
+SferaTV https://i.imgur.com/aK7xfKi.png
+SuperExpressTV https://i.imgur.com/HuIsALV.png
+TBNPolska https://ocdn.eu/ptv2-images-transforms/1/4fPkrxsb2dvLW1pZ3JhdGVkL3Ribi1wb2xza2EucG5nkpUCZADCw5UCACjCww
+TVASTA https://i.imgur.com/5g7lq9N.png
+TVKStella https://www.tvkstella.pl/img/poster.png
+TVRegionalnaLubin https://i.imgur.com/2WVNt3f.png
+TVT https://i.imgur.com/oZyeUzG.png
+TelewizjaBiznesowa https://i.imgur.com/XC7i7ZL.png
+TelewizjaImperium https://i.ibb.co/k2jQkHq/Cropped-mperiumczarne-768x243-1-1.png
+TelewizjaJaslo https://i.imgur.com/nV2jQQP.png
+dlaCiebietv https://i.imgur.com/Tf32BJa.png

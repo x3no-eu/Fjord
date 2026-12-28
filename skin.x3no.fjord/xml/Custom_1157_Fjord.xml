@@ -519,8 +519,8 @@
         <item>
           <label>Na żywo</label>
           <icon>fjord/nav7.png</icon>
-          <onclick>ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=lives",return)</onclick>
-          <label2>Kanały telewizyjne TVP</label2>
+          <onclick>ActivateWindow(1161)</onclick>
+          <label2>Wszystkie kanały na żywo</label2>
         </item>
         <item>
           <label>Eleven Sports</label>

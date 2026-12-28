@@ -61,86 +61,159 @@
           <scrolltime tween="cubic" easing="out">210</scrolltime>
           <preloaditems>3</preloaditems>
           <itemlayout width="912" height="102">
-          <control type="image">
-            <left>0</left><top>4</top><width>912</width><height>94</height>
-            <texture border="30" colordiffuse="B311243F">fjord/solid.png</texture>
-          </control>
-          <control type="label">
-            <left>14</left><top>12</top><width>74</width><height>76</height>
-            <label>$INFO[ListItem.ChannelNumberLabel]</label><font>fj24</font><textcolor>FF88DEF5</textcolor>
-            <aligny>center</aligny><align>center</align>
-          </control>
-          <control type="image">
-            <left>96</left><top>14</top><width>92</width><height>72</height>
-            <texture background="true" fallback="fjord/tv.png">$INFO[ListItem.Icon]</texture>
-            <aspectratio>keep</aspectratio>
-          </control>
-          <control type="label">
-            <left>210</left><top>7</top><width>482</width><height>45</height>
-            <label>$INFO[ListItem.ChannelName]</label><font>fj28</font><textcolor>FFFFFFFF</textcolor>
-            <aligny>center</aligny>
-          </control>
-          <control type="label">
-            <left>704</left><top>10</top><width>182</width><height>40</height>
-            <label>$INFO[ListItem.StartTime,, – ]$INFO[ListItem.EndTime]</label><font>fj22</font><textcolor>FF88DEF5</textcolor>
-            <aligny>center</aligny><align>right</align>
-          </control>
-          <control type="label">
-            <left>210</left><top>49</top><width>674</width><height>36</height>
-            <label>$VAR[FJLiveTitle]</label><font>fj24</font><textcolor>FFB2C7E4</textcolor>
-            <aligny>center</aligny>
-          </control>
-          <control type="progress">
-            <left>211</left><top>88</top><width>663</width><height>4</height>
-            <visible>Integer.IsGreater(ListItem.Progress,0)</visible>
-            <info>ListItem.Progress</info>
-            <lefttexture>-</lefttexture><righttexture>-</righttexture><overlaytexture>-</overlaytexture>
-            <texturebg colordiffuse="455F819D">colors/white.png</texturebg>
-            <midtexture colordiffuse="FF88DEF5">colors/white.png</midtexture>
-          </control>
-        </itemlayout>
-        <focusedlayout width="912" height="102">
-          <control type="image">
-            <left>0</left><top>4</top><width>912</width><height>94</height>
-            <texture border="30" colordiffuse="FFFFFFFF">fjord/solid.png</texture>
-          </control>
-          <control type="label">
-            <left>14</left><top>12</top><width>74</width><height>76</height>
-            <label>$INFO[ListItem.ChannelNumberLabel]</label><font>fj24</font><textcolor>FF006081</textcolor>
-            <aligny>center</aligny><align>center</align>
-          </control>
-          <control type="image">
-            <left>96</left><top>14</top><width>92</width><height>72</height>
-            <texture background="true" fallback="fjord/tv.png">$INFO[ListItem.Icon]</texture>
-            <aspectratio>keep</aspectratio>
-          </control>
-          <control type="label">
-            <left>210</left><top>7</top><width>482</width><height>45</height>
-            <label>$INFO[ListItem.ChannelName]</label><font>fj28</font><textcolor>FF0B1C32</textcolor>
-            <aligny>center</aligny><scroll>true</scroll><scrollspeed>42</scrollspeed>
-          </control>
-          <control type="label">
-            <left>704</left><top>10</top><width>182</width><height>40</height>
-            <label>$INFO[ListItem.StartTime,, – ]$INFO[ListItem.EndTime]</label><font>fj22</font><textcolor>FF006081</textcolor>
-            <aligny>center</aligny><align>right</align>
-          </control>
-          <control type="label">
-            <left>210</left><top>49</top><width>674</width><height>36</height>
-            <label>$VAR[FJLiveTitle]</label><font>fj24</font><textcolor>FF314560</textcolor>
-            <aligny>center</aligny><scroll>true</scroll><scrollspeed>42</scrollspeed>
-          </control>
-          <control type="progress">
-            <left>211</left><top>88</top><width>663</width><height>4</height>
-            <visible>Integer.IsGreater(ListItem.Progress,0)</visible>
-            <info>ListItem.Progress</info>
-            <lefttexture>-</lefttexture><righttexture>-</righttexture><overlaytexture>-</overlaytexture>
-            <texturebg colordiffuse="455F819D">colors/white.png</texturebg>
-            <midtexture colordiffuse="FF006081">colors/white.png</midtexture>
-          </control>
-        </focusedlayout>
+            <control type="image">
+              <left>0</left>
+              <top>4</top>
+              <width>912</width>
+              <height>94</height>
+              <texture border="30" colordiffuse="B311243F">fjord/solid.png</texture>
+            </control>
+            <control type="label">
+              <left>14</left>
+              <top>12</top>
+              <width>74</width>
+              <height>76</height>
+              <label>$INFO[ListItem.ChannelNumberLabel,Nr ]</label>
+              <font>fj22</font>
+              <textcolor>FF88DEF5</textcolor>
+              <aligny>center</aligny>
+              <align>center</align>
+            </control>
+            <control type="image">
+              <left>96</left>
+              <top>14</top>
+              <width>92</width>
+              <height>72</height>
+              <texture background="true" fallback="fjord/tv.png">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>210</left>
+              <top>7</top>
+              <width>482</width>
+              <height>45</height>
+              <label>$INFO[ListItem.ChannelName]</label>
+              <font>fj28</font>
+              <textcolor>FFFFFFFF</textcolor>
+              <aligny>center</aligny>
+            </control>
+            <control type="label">
+              <left>704</left>
+              <top>10</top>
+              <width>182</width>
+              <height>40</height>
+              <label>$INFO[ListItem.StartTime,, – ]$INFO[ListItem.EndTime]</label>
+              <font>fj22</font>
+              <textcolor>FF88DEF5</textcolor>
+              <aligny>center</aligny>
+              <align>right</align>
+            </control>
+            <control type="label">
+              <left>210</left>
+              <top>49</top>
+              <width>674</width>
+              <height>36</height>
+              <label>$VAR[FJLiveTitle]</label>
+              <font>fj24</font>
+              <textcolor>FFB2C7E4</textcolor>
+              <aligny>center</aligny>
+            </control>
+            <control type="progress">
+              <left>211</left>
+              <top>88</top>
+              <width>663</width>
+              <height>4</height>
+              <visible>Integer.IsGreater(ListItem.Progress,0)</visible>
+              <info>ListItem.Progress</info>
+              <lefttexture>-</lefttexture>
+              <righttexture>-</righttexture>
+              <overlaytexture>-</overlaytexture>
+              <texturebg colordiffuse="455F819D">colors/white.png</texturebg>
+              <midtexture colordiffuse="FF88DEF5">colors/white.png</midtexture>
+            </control>
+          </itemlayout>
+          <focusedlayout width="912" height="102">
+            <control type="image">
+              <left>0</left>
+              <top>4</top>
+              <width>912</width>
+              <height>94</height>
+              <texture border="30" colordiffuse="FFFFFFFF">fjord/solid.png</texture>
+            </control>
+            <control type="label">
+              <left>14</left>
+              <top>12</top>
+              <width>74</width>
+              <height>76</height>
+              <label>$INFO[ListItem.ChannelNumberLabel,Nr ]</label>
+              <font>fj22</font>
+              <textcolor>FF006081</textcolor>
+              <aligny>center</aligny>
+              <align>center</align>
+            </control>
+            <control type="image">
+              <left>96</left>
+              <top>14</top>
+              <width>92</width>
+              <height>72</height>
+              <texture background="true" fallback="fjord/tv.png">$INFO[ListItem.Icon]</texture>
+              <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label">
+              <left>210</left>
+              <top>7</top>
+              <width>482</width>
+              <height>45</height>
+              <label>$INFO[ListItem.ChannelName]</label>
+              <font>fj28</font>
+              <textcolor>FF0B1C32</textcolor>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>42</scrollspeed>
+            </control>
+            <control type="label">
+              <left>704</left>
+              <top>10</top>
+              <width>182</width>
+              <height>40</height>
+              <label>$INFO[ListItem.StartTime,, – ]$INFO[ListItem.EndTime]</label>
+              <font>fj22</font>
+              <textcolor>FF006081</textcolor>
+              <aligny>center</aligny>
+              <align>right</align>
+            </control>
+            <control type="label">
+              <left>210</left>
+              <top>49</top>
+              <width>674</width>
+              <height>36</height>
+              <label>$VAR[FJLiveTitle]</label>
+              <font>fj24</font>
+              <textcolor>FF314560</textcolor>
+              <aligny>center</aligny>
+              <scroll>true</scroll>
+              <scrollspeed>42</scrollspeed>
+            </control>
+            <control type="progress">
+              <left>211</left>
+              <top>88</top>
+              <width>663</width>
+              <height>4</height>
+              <visible>Integer.IsGreater(ListItem.Progress,0)</visible>
+              <info>ListItem.Progress</info>
+              <lefttexture>-</lefttexture>
+              <righttexture>-</righttexture>
+              <overlaytexture>-</overlaytexture>
+              <texturebg colordiffuse="455F819D">colors/white.png</texturebg>
+              <midtexture colordiffuse="FF006081">colors/white.png</midtexture>
+            </control>
+          </focusedlayout>
         </control>
         <control type="image">
-          <left>1034</left><top>120</top><width>823</width><height>858</height>
+          <left>1034</left>
+          <top>120</top>
+          <width>823</width>
+          <height>858</height>
           <texture border="30" colordiffuse="DA0B192D">fjord/solid.png</texture>
           <visible>Control.IsVisible(50)</visible>
         </control>

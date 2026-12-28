@@ -11,15 +11,6 @@
       <texture>special://skin/media/fjord/night.jpg</texture>
     </control>
     <control type="image">
-      <left>350</left>
-      <top>0</top>
-      <width>1570</width>
-      <height>883</height>
-      <texture background="true" fallback="special://skin/resources/fjord.jpg">$VAR[FJCover2]</texture>
-      <aspectratio>scale</aspectratio>
-      <fadetime>290</fadetime>
-    </control>
-    <control type="image">
       <left>0</left>
       <top>0</top>
       <width>1920</width>
@@ -438,629 +429,279 @@
       <align>left</align>
       <aligny>center</aligny>
     </control>
-    <control type="group">
-      <left>0</left>
-      <top>0</top>
-      <width>1920</width>
-      <height>1080</height>
-      <visible>!Control.HasFocus(8202) + Integer.IsGreater(Container(8201).NumItems,0)</visible>
-      <animation effect="fade" time="140">VisibleChange</animation>
-      <control type="label">
-        <left>427</left>
-        <top>116</top>
-        <width>1100</width>
-        <height>92</height>
-        <label>$VAR[FJCardTitle28201]</label>
-        <font>fj58</font>
-        <textcolor>FFFFFFFF</textcolor>
-        <align>left</align>
-        <aligny>center</aligny>
-        <scroll>true</scroll>
-        <scrollspeed>55</scrollspeed>
-      </control>
-      <control type="label">
-        <left>431</left>
-        <top>211</top>
-        <width>990</width>
-        <height>42</height>
-        <label>TV     /     Seriale</label>
-        <font>fj25</font>
-        <textcolor>E2E9F0FF</textcolor>
-        <align>left</align>
-        <aligny>center</aligny>
-      </control>
-      <control type="textbox">
-        <left>431</left>
-        <top>263</top>
-        <width>910</width>
-        <height>85</height>
-        <label>$INFO[Container(8201).ListItem.Label2]</label>
-        <font>font27</font>
-        <textcolor>EDFFFFFF</textcolor>
-        <align>left</align>
-        <aligny>top</aligny>
-      </control>
-    </control>
-    <control type="group">
-      <left>0</left>
-      <top>0</top>
-      <width>1920</width>
-      <height>1080</height>
-      <visible>Control.HasFocus(8202) + Integer.IsGreater(Container(8202).NumItems,0)</visible>
-      <animation effect="fade" time="140">VisibleChange</animation>
-      <control type="label">
-        <left>427</left>
-        <top>116</top>
-        <width>1100</width>
-        <height>92</height>
-        <label>$VAR[FJCardTitle28202]</label>
-        <font>fj58</font>
-        <textcolor>FFFFFFFF</textcolor>
-        <align>left</align>
-        <aligny>center</aligny>
-        <scroll>true</scroll>
-        <scrollspeed>55</scrollspeed>
-      </control>
-      <control type="label">
-        <left>431</left>
-        <top>211</top>
-        <width>990</width>
-        <height>42</height>
-        <label>TV     /     Nowe odcinki</label>
-        <font>fj25</font>
-        <textcolor>E2E9F0FF</textcolor>
-        <align>left</align>
-        <aligny>center</aligny>
-      </control>
-      <control type="textbox">
-        <left>431</left>
-        <top>263</top>
-        <width>910</width>
-        <height>85</height>
-        <label>$INFO[Container(8202).ListItem.Label2]</label>
-        <font>font27</font>
-        <textcolor>EDFFFFFF</textcolor>
-        <align>left</align>
-        <aligny>top</aligny>
-      </control>
-    </control>
-    <control type="label">
-      <left>427</left>
-      <top>125</top>
-      <width>1120</width>
-      <height>87</height>
-      <visible>!Integer.IsGreater(Container(8201).NumItems,0) + !Control.HasFocus(8202)</visible>
-      <label>Seriale</label>
-      <font>fj58</font>
-      <textcolor>FFFFFFFF</textcolor>
-      <align>left</align>
-      <aligny>center</aligny>
-    </control>
-    <control type="label">
-      <left>430</left>
-      <top>227</top>
-      <width>940</width>
-      <height>80</height>
-      <visible>!Integer.IsGreater(Container(8201).NumItems,0) + !Control.HasFocus(8202)</visible>
-      <label>Wybierz kategorię lub otwórz katalog.</label>
-      <font>font13</font>
-      <textcolor>DEFFFFFF</textcolor>
-      <align>left</align>
-      <aligny>center</aligny>
-    </control>
     <control type="button" id="8100">
       <left>430</left>
-      <top>361</top>
+      <top>111</top>
       <width>342</width>
-      <height>65</height>
-      <label>Wszystkie seriale</label>
+      <height>58</height>
+      <label>Otwórz katalog</label>
+      <font>fj25</font>
       <align>center</align>
       <aligny>center</aligny>
-      <textoffsetx>0</textoffsetx>
-      <font>fj28</font>
       <textcolor>FFFFFFFF</textcolor>
       <focusedcolor>FF080910</focusedcolor>
-      <pulseonselect>false</pulseonselect>
-      <texturefocus border="28">fjord/solid.png</texturefocus>
-      <texturenofocus border="28">fjord/soft.png</texturenofocus>
-      <onclick>ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show",return)</onclick>
       <onup>8100</onup>
       <onleft>8003</onleft>
       <onright>8101</onright>
-      <onback>8003</onback>
+      <onclick>ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show",return)</onclick>
+      <pulseonselect>false</pulseonselect>
+      <texturefocus border="24">fjord/solid.png</texturefocus>
+      <texturenofocus border="24">fjord/soft.png</texturenofocus>
       <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
-      <ondown condition="!Integer.IsGreater(Container(8201).NumItems,0) + Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
-      <ondown condition="!Integer.IsGreater(Container(8201).NumItems,0) + !Integer.IsGreater(Container(8202).NumItems,0)">8003</ondown>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8003</ondown>
     </control>
     <control type="button" id="8101">
-      <left>790</left>
-      <top>361</top>
-      <width>266</width>
-      <height>65</height>
-      <label>Gatunki</label>
+      <left>792</left>
+      <top>111</top>
+      <width>298</width>
+      <height>58</height>
+      <label>Oglądaj dalej</label>
+      <font>fj25</font>
       <align>center</align>
       <aligny>center</aligny>
-      <textoffsetx>0</textoffsetx>
-      <font>fj28</font>
       <textcolor>FFFFFFFF</textcolor>
       <focusedcolor>FF080910</focusedcolor>
-      <pulseonselect>false</pulseonselect>
-      <texturefocus border="28">fjord/solid.png</texturefocus>
-      <texturenofocus border="28">fjord/soft.png</texturenofocus>
-      <onclick>ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/genre",return)</onclick>
       <onup>8101</onup>
       <onleft>8100</onleft>
-      <onright>8101</onright>
-      <onback>8003</onback>
+      <onright>8102</onright>
+      <onclick>ReplaceWindow(1153)</onclick>
+      <pulseonselect>false</pulseonselect>
+      <texturefocus border="24">fjord/solid.png</texturefocus>
+      <texturenofocus border="24">fjord/soft.png</texturenofocus>
       <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
-      <ondown condition="!Integer.IsGreater(Container(8201).NumItems,0) + Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
-      <ondown condition="!Integer.IsGreater(Container(8201).NumItems,0) + !Integer.IsGreater(Container(8202).NumItems,0)">8003</ondown>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8003</ondown>
+    </control>
+    <control type="button" id="8102">
+      <left>1110</left>
+      <top>111</top>
+      <width>250</width>
+      <height>58</height>
+      <label>Szukaj</label>
+      <font>fj25</font>
+      <align>center</align>
+      <aligny>center</aligny>
+      <textcolor>FFFFFFFF</textcolor>
+      <focusedcolor>FF080910</focusedcolor>
+      <onup>8102</onup>
+      <onleft>8101</onleft>
+      <onright>8102</onright>
+      <onclick>ReplaceWindow(1155)</onclick>
+      <pulseonselect>false</pulseonselect>
+      <texturefocus border="24">fjord/solid.png</texturefocus>
+      <texturenofocus border="24">fjord/soft.png</texturenofocus>
+      <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8003</ondown>
     </control>
     <control type="label">
       <left>430</left>
-      <top>457</top>
-      <width>1070</width>
-      <height>53</height>
-      <label>Seriale</label>
-      <font>fj32</font>
+      <top>200</top>
+      <width>1350</width>
+      <height>46</height>
+      <label>Popularne seriale</label>
+      <font>fj36</font>
       <textcolor>FFFFFFFF</textcolor>
-      <align>left</align>
-      <aligny>center</aligny>
-    </control>
-    <control type="label">
-      <left>1550</left>
-      <top>457</top>
-      <width>333</width>
-      <height>52</height>
-      <visible>Integer.IsGreater(Container(8201).NumItems,0)</visible>
-      <label>$INFO[Container(8201).CurrentItem]   /   $INFO[Container(8201).NumItems]</label>
-      <font>fj24</font>
-      <textcolor>AFFFFFFF</textcolor>
-      <align>right</align>
       <aligny>center</aligny>
     </control>
     <control type="list" id="8201">
-      <left>418</left>
-      <top>513</top>
-      <width>1480</width>
-      <height>219</height>
+      <left>423</left>
+      <top>253</top>
+      <width>1476</width>
+      <height>319</height>
       <orientation>horizontal</orientation>
-      <preloaditems>2</preloaditems>
-      <scrolltime tween="cubic" easing="out">210</scrolltime>
       <onup>8100</onup>
       <onleft>8003</onleft>
       <onright>8201</onright>
       <onback>8003</onback>
-      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
-      <ondown condition="!Integer.IsGreater(Container(8202).NumItems,0)">8003</ondown>
-      <itemlayout width="370" height="219">
+      <preloaditems>1</preloaditems>
+      <scrolltime>180</scrolltime>
+      <content target="videos" limit="10">plugin://plugin.video.fanfilm/show/popular</content>
+      <itemlayout width="246" height="319">
         <control type="image">
-          <left>9</left>
+          <left>35</left>
           <top>9</top>
-          <width>352</width>
-          <height>199</height>
-          <texture diffuse="fjord/mask318.png" background="true" fallback="fjord/card2.jpg">$INFO[ListItem.Icon]</texture>
-          <aspectratio>stretch</aspectratio>
-        </control>
-        <control type="image">
-          <left>33</left>
-          <top>32</top>
-          <width>63</width>
-          <height>63</height>
-          <texture background="true">$INFO[ListItem.Property(fjordicon)]</texture>
-          <aspectratio>keep</aspectratio>
-        </control>
-        <control type="image">
-          <left>9</left>
-          <top>9</top>
-          <width>352</width>
-          <height>199</height>
-          <visible>!String.IsEmpty(ListItem.Property(fjtitle))</visible>
-          <texture diffuse="fjord/mask318.png">fjord/shelfshade.png</texture>
-          <aspectratio>stretch</aspectratio>
+          <width>176</width>
+          <height>265</height>
+          <aspectratio>scale</aspectratio>
+          <texture diffuse="fjord/mask216.png" background="true" fallback="DefaultVideo.png">$VAR[FJPoster]</texture>
         </control>
         <control type="label">
-          <left>34</left>
-          <top>125</top>
-          <width>311</width>
-          <height>66</height>
+          <left>5</left>
+          <top>279</top>
+          <width>236</width>
+          <height>40</height>
           <label>$INFO[ListItem.Label]</label>
-          <font>fj25</font>
-          <textcolor>FFFFFFFF</textcolor>
-          <align>left</align>
-          <aligny>center</aligny>
-          <shadowcolor>FA000000</shadowcolor>
-        </control>
-        <control type="label">
-          <left>34</left>
-          <top>95</top>
-          <width>300</width>
-          <height>35</height>
-          <visible>!String.IsEmpty(ListItem.Property(fjtitle))</visible>
-          <label>$INFO[ListItem.Label2]</label>
           <font>fj22</font>
-          <textcolor>FFFFFFFF</textcolor>
-          <align>left</align>
+          <textcolor>FFD0D8E4</textcolor>
+          <align>center</align>
           <aligny>center</aligny>
+          <scroll>false</scroll>
         </control>
       </itemlayout>
-      <focusedlayout width="370" height="219">
+      <focusedlayout width="246" height="319">
         <control type="image">
-          <left>3</left>
+          <left>29</left>
           <top>3</top>
-          <width>364</width>
-          <height>211</height>
+          <width>188</width>
+          <height>277</height>
+          <texture>fjord/outline216.png</texture>
           <visible>Control.HasFocus(8201)</visible>
-          <texture border="30">fjord/solid.png</texture>
         </control>
         <control type="image">
-          <left>9</left>
+          <left>35</left>
           <top>9</top>
-          <width>352</width>
-          <height>199</height>
-          <texture diffuse="fjord/mask318.png" background="true" fallback="fjord/card2.jpg">$INFO[ListItem.Icon]</texture>
-          <aspectratio>stretch</aspectratio>
-        </control>
-        <control type="image">
-          <left>33</left>
-          <top>32</top>
-          <width>63</width>
-          <height>63</height>
-          <texture background="true">$INFO[ListItem.Property(fjordicon)]</texture>
-          <aspectratio>keep</aspectratio>
-        </control>
-        <control type="image">
-          <left>9</left>
-          <top>9</top>
-          <width>352</width>
-          <height>199</height>
-          <visible>!String.IsEmpty(ListItem.Property(fjtitle))</visible>
-          <texture diffuse="fjord/mask318.png">fjord/shelfshade.png</texture>
-          <aspectratio>stretch</aspectratio>
+          <width>176</width>
+          <height>265</height>
+          <aspectratio>scale</aspectratio>
+          <texture diffuse="fjord/mask216.png" background="true" fallback="DefaultVideo.png">$VAR[FJPoster]</texture>
         </control>
         <control type="label">
-          <left>34</left>
-          <top>125</top>
-          <width>311</width>
-          <height>66</height>
+          <left>5</left>
+          <top>279</top>
+          <width>236</width>
+          <height>40</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj22</font>
+          <textcolor>FFD0D8E4</textcolor>
+          <align>center</align>
+          <aligny>center</aligny>
+          <scroll>false</scroll>
+          <visible>!Control.HasFocus(8201)</visible>
+        </control>
+        <control type="label">
+          <left>5</left>
+          <top>279</top>
+          <width>236</width>
+          <height>40</height>
           <label>$INFO[ListItem.Label]</label>
           <font>fj25</font>
           <textcolor>FFFFFFFF</textcolor>
-          <align>left</align>
+          <align>center</align>
           <aligny>center</aligny>
           <scroll>true</scroll>
-          <scrollspeed>55</scrollspeed>
-          <shadowcolor>FA000000</shadowcolor>
-        </control>
-        <control type="label">
-          <left>34</left>
-          <top>95</top>
-          <width>300</width>
-          <height>35</height>
-          <visible>!String.IsEmpty(ListItem.Property(fjtitle))</visible>
-          <label>$INFO[ListItem.Label2]</label>
-          <font>fj22</font>
-          <textcolor>FFFFFFFF</textcolor>
-          <align>left</align>
-          <aligny>center</aligny>
-          <scroll>true</scroll>
-          <scrollspeed>55</scrollspeed>
+          <visible>Control.HasFocus(8201)</visible>
         </control>
       </focusedlayout>
-      <content>
-        <item id="91">
-          <label>$INFO[Window(Home).Property(Fjord.Next.Title)]</label>
-          <label2>$INFO[Window(Home).Property(Fjord.Next.Hint)]</label2>
-          <icon>$INFO[Window(Home).Property(Fjord.Next.Art)]</icon>
-          <property name="fjcover">$INFO[Window(Home).Property(Fjord.Next.Art)]</property>
-          <property name="fjtitle">1</property>
-          <visible>System.AddonIsEnabled(plugin.video.fanfilm) + !Skin.HasSetting(FjordPrivate) + !String.IsEmpty(Window(Home).Property(Fjord.Next.Path))</visible>
-          <onclick>PlayMedia("plugin://plugin.video.fanfilm/play/$INFO[Window(Home).Property(Fjord.Next.Path)]")</onclick>
-        </item>
-        <item id="92">
-          <label>$INFO[Window(Home).Property(Fjord.Last.Title)]</label>
-          <label2>$INFO[Window(Home).Property(Fjord.Last.Hint)]</label2>
-          <icon>$INFO[Window(Home).Property(Fjord.Last.Art)]</icon>
-          <property name="fjcover">$INFO[Window(Home).Property(Fjord.Last.Art)]</property>
-          <property name="fjtitle">1</property>
-          <visible>System.AddonIsEnabled(plugin.video.fanfilm) + !Skin.HasSetting(FjordPrivate) + !String.IsEmpty(Window(Home).Property(Fjord.Last.Path))</visible>
-          <onclick>PlayMedia("plugin://plugin.video.fanfilm/play/$INFO[Window(Home).Property(Fjord.Last.Path)]")</onclick>
-        </item>
-        <item id="1">
-          <label>Popularne seriale</label>
-          <label2>Najchętniej wybierane seriale.</label2>
-          <icon>fjord/card0.jpg</icon>
-          <property name="fjordicon">fjord/nav4.png</property>
-          <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/popular",return)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
-        </item>
-        <item id="2">
-          <label>Seriale na czasie</label>
-          <label2>Seriale, o których teraz jest głośno.</label2>
-          <icon>fjord/card1.jpg</icon>
-          <property name="fjordicon">fjord/nav3.png</property>
-          <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/trending",return)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
-        </item>
-        <item id="3">
-          <label>Najlepiej oceniane</label>
-          <label2>Seriale z najwyższymi ocenami widzów.</label2>
-          <icon>fjord/card2.jpg</icon>
-          <property name="fjordicon">fjord/nav3.png</property>
-          <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/top_rated",return)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
-        </item>
-        <item id="4">
-          <label>Gatunki seriali</label>
-          <label2>Znajdź serial według gatunku.</label2>
-          <icon>fjord/card3.jpg</icon>
-          <property name="fjordicon">fjord/nav8.png</property>
-          <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/genre",return)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
-        </item>
-      </content>
+      <visible>System.AddonIsEnabled(plugin.video.fanfilm)</visible>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8100</ondown>
     </control>
-    <control type="group">
-      <left>0</left>
-      <top>0</top>
-      <width>1920</width>
-      <height>1080</height>
+    <control type="label">
+      <left>444</left>
+      <top>290</top>
+      <width>1350</width>
+      <height>60</height>
+      <label>Brak pozycji. Otwórz katalog powyżej.</label>
+      <font>fj25</font>
+      <textcolor>FFA9BAC8</textcolor>
+      <aligny>center</aligny>
       <visible>!Integer.IsGreater(Container(8201).NumItems,0)</visible>
-      <control type="image">
-        <left>430</left>
-        <top>527</top>
-        <width>1456</width>
-        <height>149</height>
-        <texture border="30">fjord/soft.png</texture>
-      </control>
-      <control type="label">
-        <left>467</left>
-        <top>556</top>
-        <width>1240</width>
-        <height>86</height>
-        <visible>Container(8201).IsUpdating</visible>
-        <label>Wczytuję…</label>
-        <font>font13</font>
-        <textcolor>CEFFFFFF</textcolor>
-        <align>left</align>
-        <aligny>center</aligny>
-      </control>
-      <control type="label">
-        <left>467</left>
-        <top>556</top>
-        <width>1240</width>
-        <height>86</height>
-        <visible>!Container(8201).IsUpdating</visible>
-        <label>Brak wyników. Otwórz katalog u góry.</label>
-        <font>font13</font>
-        <textcolor>DEFFFFFF</textcolor>
-        <align>left</align>
-        <aligny>center</aligny>
-      </control>
     </control>
     <control type="label">
       <left>430</left>
-      <top>745</top>
-      <width>1070</width>
-      <height>53</height>
-      <label>Nowe odcinki</label>
-      <font>fj32</font>
+      <top>610</top>
+      <width>1350</width>
+      <height>46</height>
+      <label>Seriale na czasie</label>
+      <font>fj36</font>
       <textcolor>FFFFFFFF</textcolor>
-      <align>left</align>
-      <aligny>center</aligny>
-    </control>
-    <control type="label">
-      <left>1550</left>
-      <top>745</top>
-      <width>333</width>
-      <height>52</height>
-      <visible>Integer.IsGreater(Container(8202).NumItems,0)</visible>
-      <label>$INFO[Container(8202).CurrentItem]   /   $INFO[Container(8202).NumItems]</label>
-      <font>fj24</font>
-      <textcolor>AFFFFFFF</textcolor>
-      <align>right</align>
       <aligny>center</aligny>
     </control>
     <control type="list" id="8202">
-      <left>418</left>
-      <top>801</top>
-      <width>1480</width>
-      <height>219</height>
+      <left>423</left>
+      <top>663</top>
+      <width>1476</width>
+      <height>319</height>
       <orientation>horizontal</orientation>
-      <preloaditems>2</preloaditems>
-      <scrolltime tween="cubic" easing="out">210</scrolltime>
-      <ondown>8003</ondown>
+      <ondown>8100</ondown>
       <onleft>8003</onleft>
       <onright>8202</onright>
       <onback>8003</onback>
-      <onup condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</onup>
-      <onup condition="!Integer.IsGreater(Container(8201).NumItems,0)">8100</onup>
-      <itemlayout width="370" height="219">
+      <preloaditems>1</preloaditems>
+      <scrolltime>180</scrolltime>
+      <content target="videos" limit="10">plugin://plugin.video.fanfilm/show/trending</content>
+      <itemlayout width="246" height="319">
         <control type="image">
-          <left>9</left>
+          <left>35</left>
           <top>9</top>
-          <width>352</width>
-          <height>199</height>
-          <texture diffuse="fjord/mask318.png" background="true" fallback="fjord/card2.jpg">$INFO[ListItem.Icon]</texture>
-          <aspectratio>stretch</aspectratio>
-        </control>
-        <control type="image">
-          <left>33</left>
-          <top>32</top>
-          <width>63</width>
-          <height>63</height>
-          <texture background="true">$INFO[ListItem.Property(fjordicon)]</texture>
-          <aspectratio>keep</aspectratio>
-        </control>
-        <control type="image">
-          <left>9</left>
-          <top>9</top>
-          <width>352</width>
-          <height>199</height>
-          <visible>!String.IsEmpty(ListItem.Property(fjtitle))</visible>
-          <texture diffuse="fjord/mask318.png">fjord/shelfshade.png</texture>
-          <aspectratio>stretch</aspectratio>
+          <width>176</width>
+          <height>265</height>
+          <aspectratio>scale</aspectratio>
+          <texture diffuse="fjord/mask216.png" background="true" fallback="DefaultVideo.png">$VAR[FJPoster]</texture>
         </control>
         <control type="label">
-          <left>34</left>
-          <top>125</top>
-          <width>311</width>
-          <height>66</height>
+          <left>5</left>
+          <top>279</top>
+          <width>236</width>
+          <height>40</height>
           <label>$INFO[ListItem.Label]</label>
-          <font>fj25</font>
-          <textcolor>FFFFFFFF</textcolor>
-          <align>left</align>
-          <aligny>center</aligny>
-          <shadowcolor>FA000000</shadowcolor>
-        </control>
-        <control type="label">
-          <left>34</left>
-          <top>95</top>
-          <width>300</width>
-          <height>35</height>
-          <visible>!String.IsEmpty(ListItem.Property(fjtitle))</visible>
-          <label>$INFO[ListItem.Label2]</label>
           <font>fj22</font>
-          <textcolor>FFFFFFFF</textcolor>
-          <align>left</align>
+          <textcolor>FFD0D8E4</textcolor>
+          <align>center</align>
           <aligny>center</aligny>
+          <scroll>false</scroll>
         </control>
       </itemlayout>
-      <focusedlayout width="370" height="219">
+      <focusedlayout width="246" height="319">
         <control type="image">
-          <left>3</left>
+          <left>29</left>
           <top>3</top>
-          <width>364</width>
-          <height>211</height>
+          <width>188</width>
+          <height>277</height>
+          <texture>fjord/outline216.png</texture>
           <visible>Control.HasFocus(8202)</visible>
-          <texture border="30">fjord/solid.png</texture>
         </control>
         <control type="image">
-          <left>9</left>
+          <left>35</left>
           <top>9</top>
-          <width>352</width>
-          <height>199</height>
-          <texture diffuse="fjord/mask318.png" background="true" fallback="fjord/card2.jpg">$INFO[ListItem.Icon]</texture>
-          <aspectratio>stretch</aspectratio>
-        </control>
-        <control type="image">
-          <left>33</left>
-          <top>32</top>
-          <width>63</width>
-          <height>63</height>
-          <texture background="true">$INFO[ListItem.Property(fjordicon)]</texture>
-          <aspectratio>keep</aspectratio>
-        </control>
-        <control type="image">
-          <left>9</left>
-          <top>9</top>
-          <width>352</width>
-          <height>199</height>
-          <visible>!String.IsEmpty(ListItem.Property(fjtitle))</visible>
-          <texture diffuse="fjord/mask318.png">fjord/shelfshade.png</texture>
-          <aspectratio>stretch</aspectratio>
+          <width>176</width>
+          <height>265</height>
+          <aspectratio>scale</aspectratio>
+          <texture diffuse="fjord/mask216.png" background="true" fallback="DefaultVideo.png">$VAR[FJPoster]</texture>
         </control>
         <control type="label">
-          <left>34</left>
-          <top>125</top>
-          <width>311</width>
-          <height>66</height>
+          <left>5</left>
+          <top>279</top>
+          <width>236</width>
+          <height>40</height>
+          <label>$INFO[ListItem.Label]</label>
+          <font>fj22</font>
+          <textcolor>FFD0D8E4</textcolor>
+          <align>center</align>
+          <aligny>center</aligny>
+          <scroll>false</scroll>
+          <visible>!Control.HasFocus(8202)</visible>
+        </control>
+        <control type="label">
+          <left>5</left>
+          <top>279</top>
+          <width>236</width>
+          <height>40</height>
           <label>$INFO[ListItem.Label]</label>
           <font>fj25</font>
           <textcolor>FFFFFFFF</textcolor>
-          <align>left</align>
+          <align>center</align>
           <aligny>center</aligny>
           <scroll>true</scroll>
-          <scrollspeed>55</scrollspeed>
-          <shadowcolor>FA000000</shadowcolor>
-        </control>
-        <control type="label">
-          <left>34</left>
-          <top>95</top>
-          <width>300</width>
-          <height>35</height>
-          <visible>!String.IsEmpty(ListItem.Property(fjtitle))</visible>
-          <label>$INFO[ListItem.Label2]</label>
-          <font>fj22</font>
-          <textcolor>FFFFFFFF</textcolor>
-          <align>left</align>
-          <aligny>center</aligny>
-          <scroll>true</scroll>
-          <scrollspeed>55</scrollspeed>
+          <visible>Control.HasFocus(8202)</visible>
         </control>
       </focusedlayout>
-      <content>
-        <item id="5">
-          <label>Kolejne odcinki</label>
-          <label2>Sprawdź, który odcinek jest następny.</label2>
-          <icon>fjord/card4.jpg</icon>
-          <property name="fjordicon">fjord/nav3.png</property>
-          <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/next_up",return)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
-        </item>
-        <item id="6">
-          <label>Dzisiaj</label>
-          <label2>Odcinki emitowane dzisiaj.</label2>
-          <icon>fjord/card5.jpg</icon>
-          <property name="fjordicon">fjord/nav3.png</property>
-          <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/aired_today",return)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
-        </item>
-        <item id="7">
-          <label>Premiery</label>
-          <label2>Sprawdź premiery seriali.</label2>
-          <icon>fjord/card6.jpg</icon>
-          <property name="fjordicon">fjord/nav4.png</property>
-          <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/premiere",return)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
-        </item>
-        <item id="8">
-          <label>Szukaj serialu</label>
-          <label2>Wpisz tytuł serialu.</label2>
-          <icon>fjord/card7.jpg</icon>
-          <property name="fjordicon">fjord/nav0.png</property>
-          <onclick condition="System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(Videos,"plugin://plugin.video.fanfilm/show/search",return)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.fanfilm)">ActivateWindow(AddonBrowser,addons://user/,return)</onclick>
-        </item>
-      </content>
+      <visible>System.AddonIsEnabled(plugin.video.fanfilm)</visible>
+      <onup condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</onup>
+      <onup>8100</onup>
     </control>
-    <control type="group">
-      <left>0</left>
-      <top>0</top>
-      <width>1920</width>
-      <height>1080</height>
+    <control type="label">
+      <left>444</left>
+      <top>700</top>
+      <width>1350</width>
+      <height>60</height>
+      <label>Brak pozycji. Otwórz katalog powyżej.</label>
+      <font>fj25</font>
+      <textcolor>FFA9BAC8</textcolor>
+      <aligny>center</aligny>
       <visible>!Integer.IsGreater(Container(8202).NumItems,0)</visible>
-      <control type="image">
-        <left>430</left>
-        <top>815</top>
-        <width>1456</width>
-        <height>149</height>
-        <texture border="30">fjord/soft.png</texture>
-      </control>
-      <control type="label">
-        <left>467</left>
-        <top>844</top>
-        <width>1240</width>
-        <height>86</height>
-        <visible>Container(8202).IsUpdating</visible>
-        <label>Wczytuję…</label>
-        <font>font13</font>
-        <textcolor>CEFFFFFF</textcolor>
-        <align>left</align>
-        <aligny>center</aligny>
-      </control>
-      <control type="label">
-        <left>467</left>
-        <top>844</top>
-        <width>1240</width>
-        <height>86</height>
-        <visible>!Container(8202).IsUpdating</visible>
-        <label>Brak wyników. Otwórz katalog u góry.</label>
-        <font>font13</font>
-        <textcolor>DEFFFFFF</textcolor>
-        <align>left</align>
-        <aligny>center</aligny>
-      </control>
     </control>
   </controls>
 </window>

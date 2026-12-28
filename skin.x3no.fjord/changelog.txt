@@ -1,3 +1,25 @@
+v0.6.8
+- Wydanie testowe skórki z aktualnym panelem Web TV, ekranem Muzyka i menu napisów.
+
+v0.6.7
+- Przywrócono szczegółowe metadane listy źródeł: język, informacje techniczne, dostawca, host i rozmiar. Nie wyświetlamy powtarzalnej etykiety „Bez testu”. Poprawka lokalnej integracji FanFilm.
+- W menu Napisy dodano pobieranie angielskiego SRT i tłumaczenie na polski w Kodi; wyszukiwanie angielskiego jest tymczasowe, preferencje polskich napisów pozostają.
+- Po zakończeniu pobierania lokalnego SRT i tłumaczeniu Fjord może automatycznie włączyć polskie napisy w tym samym filmie. Wymaga działającej lokalnej Ollamy i modelu; jeżeli serwis nie zapisze rozpoznawalnego pliku SRT, pozostaje wybór ręczny.
+- Zachowano wszystkie zmiany wersji 0.6.6: półki VOD, okładki i ekran muzyki.
+
+
+v0.6.6
+- Nowy ekran Odkrywaj: historia i poziome półki rzeczywistych plakatów, do 10 popularnych filmów i seriali z aktywnego katalogu.
+- Osobne półki popularnych i aktualnie trendujących tytułów w Filmach i Serialach; zachowano dostęp do katalogu i wyszukiwania.
+- Nowy ekran Muzyka z okładkami lokalnych albumów, wykonawcami, radiem, katalogiem i skrótem do odtwarzacza. Uporządkowano siatkę okładek i akcent odtwarzacza.
+- Menu Napisy: bezpośrednie wyszukiwanie, ustawienia, instalacja oficjalnego OpenSubtitles.com oraz lokalne tłumaczenie SRT do polskiego (Ollama).
+- Opcjonalne rozpoznawanie angielskiej mowy w lokalnym pliku (FFmpeg i whisper.cpp) przed tłumaczeniem. Zachowanie kodów czasowych; wymaga osobnego przygotowania narzędzi.
+- Nie zmieniono konfiguracji IPTV/PVR, kont, źródeł odtwarzania ani profilu użytkownika.
+
+
+0.6.5 - Unified PVR entry, channel numbering, Web TV EPG IDs and release notes.
+0.6.4 - Station artwork and Web TV list.
+0.6.3 - Web TV, PVR programme and cross-platform fixes.
 0.6.1 - Kodi repository, public previews, TV tiles, guide shortcuts conditional on availability.
 0.6.0 - App grid, TV guide, playback preferences, media shelves and empty states.
 0.5.0 - macOS. Title shelves, YouTube, exit, subtitles and playback details.

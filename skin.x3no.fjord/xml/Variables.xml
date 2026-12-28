@@ -1048,7 +1048,7 @@
   </variable>
   <variable name="FJOnAir">
     <value condition="!String.IsEmpty(Window(Home).Property(Fjord.live))">$INFO[Window(Home).Property(Fjord.live)]</value>
-    <value>Web TV i moje kanały</value>
+    <value>Wszystkie kanały</value>
   </variable>
   <variable name="FJSectionMyVideoNav">
     <value condition="!Integer.IsGreater(Container(55).NumItems,0)">Brak pozycji</value>
@@ -1141,5 +1141,44 @@
   <variable name="FJStationNow">
     <value condition="!String.IsEmpty(ListItem.Property(Fjord.Now))">$INFO[ListItem.Property(Fjord.Now)]</value>
     <value condition="!ListItem.IsParentFolder + [String.Contains(Container.FolderPath,mode=fjord) | String.Contains(Container.FolderPath,mode=lives)]">Brak danych EPG</value>
+  </variable>
+  <variable name="FJTVPDirectory">
+    <value condition="System.AddonIsEnabled(plugin.video.TVP_VOD) + !String.IsEmpty(Window(Home).Property(Fjord.tvready))">plugin://plugin.video.TVP_VOD/?mode=fjord</value>
+    <value condition="System.AddonIsEnabled(plugin.video.TVP_VOD)">plugin://plugin.video.TVP_VOD/?mode=lives</value>
+  </variable>
+  <variable name="FJTVPVRPath">
+    <value condition="PVR.HasTVChannels + !Skin.HasSetting(FJHidePVR)">pvr://channels/tv/*/</value>
+  </variable>
+  <variable name="FJTVPVRPath">
+    <value condition="PVR.HasTVChannels + !Skin.HasSetting(FJHidePVR)">pvr://channels/tv/*/</value>
+  </variable>
+  <variable name="FJLiveStation">
+    <value condition="!String.IsEmpty(ListItem.Property(Fjord.Station))">$INFO[ListItem.Property(Fjord.Station)]</value>
+    <value condition="!String.IsEmpty(ListItem.ChannelName)">$INFO[ListItem.ChannelName]</value>
+    <value>$INFO[ListItem.Label]</value>
+  </variable>
+  <variable name="FJLiveLogo">
+    <value condition="!String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
+    <value>$INFO[ListItem.Icon]</value>
+  </variable>
+  <variable name="FJLiveDetail">
+    <value condition="String.IsEqual(ListItem.Property(FJOrigin),web)">$INFO[ListItem.Label2]</value>
+    <value condition="!String.IsEmpty(ListItem.Property(Fjord.Now))">$INFO[ListItem.Property(Fjord.Now)]</value>
+    <value condition="!String.IsEmpty(ListItem.Title)">$INFO[ListItem.Title]</value>
+    <value>Brak danych EPG</value>
+  </variable>
+  <variable name="FJLiveTime">
+    <value condition="!String.IsEmpty(ListItem.Property(Fjord.Time))">$INFO[ListItem.Property(Fjord.Time)]</value>
+    <value>$INFO[ListItem.StartTime,, – ]$INFO[ListItem.EndTime]</value>
+  </variable>
+  <variable name="FJLiveNext">
+    <value condition="!String.IsEmpty(ListItem.Property(Fjord.Next))">$INFO[ListItem.Property(Fjord.Next),Następnie    ]</value>
+    <value>$INFO[ListItem.NextStartTime,,     ]$INFO[ListItem.NextTitle,Następnie   ]</value>
+  </variable>
+  <variable name="FJLiveHeader">
+    <value condition="!System.AddonIsEnabled(plugin.video.TVP_VOD)">Moje kanały   /   Włącz dodatek TVP VOD, aby zobaczyć TVP</value>
+    <value condition="Container(8610).IsUpdating">Moje kanały   /   Wczytywanie…</value>
+    <value condition="Integer.IsEqual(Container(8610).NumItems,16)">Moje kanały   /   Brak odpowiedzi TVP</value>
+    <value>Moje kanały   /   Wszystkie</value>
   </variable>
 </includes>

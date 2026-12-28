@@ -5,35 +5,39 @@ on:
     tags: ['v*']
   pull_request:
     branches: [main]
+
 permissions:
-  contents: write
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Validate XML and check the Web TV playlist against the skin
-        run: |
-          python3 -c "from pathlib import Path; import xml.etree.ElementTree as ET; [ET.parse(p) for p in Path('skin.x3no.fjord').rglob('*.xml')]"
-          python3 scripts/build_webtv.py --check
-      - name: Check addon.xml version matches tag
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 scripts/package.py site
+      - name: Verify tag and notes
         if: startsWith(github.ref, 'refs/tags/v')
         run: |
-          TAG_VERSION=${GITHUB_REF#refs/tags/v}
-          ADDON_VERSION=$(python3 -c "import xml.etree.ElementTree as ET; print(ET.parse('skin.x3no.fjord/addon.xml').getroot().get('version'))")
-          [ "$TAG_VERSION" = "$ADDON_VERSION" ] || exit 1
+          version=$(python3 -c "import xml.etree.ElementTree as ET; print(ET.parse('skin.x3no.fjord/addon.xml').getroot().get('version'))")
+          test "$GITHUB_REF_NAME" = "v$version"
+          test -s "docs/releases/$version.md"
   release:
     needs: validate
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
-      - name: Build skin ZIP
-        run: |
-          VERSION=${GITHUB_REF#refs/tags/v}
-          zip -r "skin.x3no.fjord-${VERSION}.zip" skin.x3no.fjord -x "*.git*" "*.DS_Store"
-      - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
+      - uses: actions/checkout@v6
         with:
-          files: skin.x3no.fjord-*.zip
-          generate_release_notes: true
+          persist-credentials: false
+      - run: python3 scripts/package.py site
+      - name: Publish test build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" site/*/*.zip --verify-tag --prerelease \
+            --title "Fjord ${GITHUB_REF_NAME#v} · Kodi 21" \
+            --notes-file "docs/releases/${GITHUB_REF_NAME#v}.md"

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="skin.x3no.fjord" version="0.6.3" name="X3nO Fjord" provider-name="X3nO / Estuary by Team Kodi">
+<addon id="skin.x3no.fjord" version="0.6.8" name="X3nO Fjord" provider-name="X3nO / Estuary by Team Kodi">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
   </requires>
@@ -24,6 +24,6 @@
     </assets>
     <source>https://github.com/x3no-eu/Fjord</source>
     <website>https://github.com/x3no-eu/Fjord</website>
-    <news>0.6.3 • Web TV, skróty do TVP i PVR, czytelniejsza lista kanałów i domyślna przeglądarka na komputerach.</news>
+    <news>0.6.8 • Wydanie testowe. Muzyka, półki VOD, logotypy Web TV i menu napisów.</news>
   </extension>
 </addon>

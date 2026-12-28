@@ -110,7 +110,7 @@
             <top>252</top>
             <width>1160</width>
             <height>112</height>
-            <visible>!false + !ListItem.IsParentFolder</visible>
+            <visible>false</visible>
             <label>$VAR[FJBlurb]</label>
             <font>fj28</font>
             <textcolor>DBE6EFFF</textcolor>
@@ -119,7 +119,7 @@
           </control>
           <control type="label">
             <left>87</left>
-            <top>389</top>
+            <top>237</top>
             <width>1530</width>
             <height>55</height>
             <label>$VAR[FJSubMyMusicNav]</label>
@@ -131,9 +131,9 @@
         </control>
         <control type="panel" id="50">
           <left>76</left>
-          <top>449</top>
+          <top>300</top>
           <width>1764</width>
-          <height>323</height>
+          <height>650</height>
           <onleft>9000</onleft>
           <onright>9000</onright>
           <viewtype label="Lista">icon</viewtype>
@@ -151,21 +151,12 @@
               <texture border="30">fjord/pane.png</texture>
             </control>
             <control type="image">
-              <left>9</left>
-              <top>9</top>
-              <width>276</width>
-              <height>245</height>
-              <visible>!ListItem.IsParentFolder</visible>
-              <texture diffuse="fjord/mask318.png" colordiffuse="9CFFFFFF">special://skin/media/fjord/card4.jpg</texture>
-              <aspectratio>scale</aspectratio>
-            </control>
-            <control type="image">
-              <left>40</left>
-              <top>27</top>
-              <width>214</width>
-              <height>209</height>
+              <left>12</left>
+              <top>12</top>
+              <width>270</width>
+              <height>240</height>
               <visible>!ListItem.IsParentFolder + String.IsEmpty(ListItem.Property(Fjord.Station))</visible>
-              <texture background="true" fallback="DefaultVideo.png">$INFO[ListItem.Icon]</texture>
+              <texture background="true" fallback="DefaultAlbumCover.png" diffuse="fjord/mask256.png">$INFO[ListItem.Icon]</texture>
               <aspectratio>keep</aspectratio>
             </control>
             <control type="image">
@@ -218,21 +209,12 @@
               <texture border="30">fjord/pane.png</texture>
             </control>
             <control type="image">
-              <left>9</left>
-              <top>9</top>
-              <width>276</width>
-              <height>245</height>
-              <visible>!ListItem.IsParentFolder</visible>
-              <texture diffuse="fjord/mask318.png" colordiffuse="9CFFFFFF">special://skin/media/fjord/card4.jpg</texture>
-              <aspectratio>scale</aspectratio>
-            </control>
-            <control type="image">
-              <left>40</left>
-              <top>27</top>
-              <width>214</width>
-              <height>209</height>
+              <left>12</left>
+              <top>12</top>
+              <width>270</width>
+              <height>240</height>
               <visible>!ListItem.IsParentFolder + String.IsEmpty(ListItem.Property(Fjord.Station))</visible>
-              <texture background="true" fallback="DefaultVideo.png">$INFO[ListItem.Icon]</texture>
+              <texture background="true" fallback="DefaultAlbumCover.png" diffuse="fjord/mask256.png">$INFO[ListItem.Icon]</texture>
               <aspectratio>keep</aspectratio>
             </control>
             <control type="image">

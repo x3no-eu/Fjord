@@ -43,7 +43,7 @@
       <top>58</top>
       <width>900</width>
       <height>80</height>
-      <label>TV na żywo</label>
+      <label>Program i ustawienia TV</label>
       <font>fj38</font>
       <textcolor>FFFFFFFF</textcolor>
       <align>left</align>
@@ -84,7 +84,7 @@
       <top>628</top>
       <width>1560</width>
       <height>48</height>
-      <label>Wybierz źródło i naciśnij OK</label>
+      <label>Wybierz opcję i naciśnij OK</label>
       <font>fj25</font>
       <textcolor>BFFFFFFF</textcolor>
       <align>center</align>
@@ -165,29 +165,22 @@
       </focusedlayout>
       <content>
         <item>
-          <label>Web TV</label>
-          <label2>Polskie kanały internetowe. Wybierz stację, aby rozpocząć oglądanie.</label2>
-          <icon>fjord/tv.png</icon>
-          <onclick>ActivateWindow(1161)</onclick>
-        </item>
-        <item>
-          <label>Moje kanały</label>
-          <label2>Telewizja z Twoich źródeł PVR i IPTV w Kodi.</label2>
+          <label>Kanały TV</label>
+          <label2>TVP, stacje internetowe i ramówka w jednym miejscu.</label2>
           <icon>fjord/nav1.png</icon>
           <visible>PVR.HasTVChannels</visible>
           <onclick>ActivateWindow(TVChannels)</onclick>
         </item>
         <item>
-          <visible>System.AddonIsEnabled(plugin.video.TVP_VOD)</visible>
-          <label>Kanały TVP</label>
-          <label2>Przejdź do kanałów telewizyjnych TVP.</label2>
-          <icon>fjord/nav4.png</icon>
-          <onclick condition="!String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=fjord",return)</onclick>
-          <onclick condition="String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=lives",return)</onclick>
+          <label>Web TV • dodatkowe</label>
+          <label2>Otwarte stacje internetowe.</label2>
+          <icon>fjord/tv.png</icon>
+          <onclick>ActivateWindow(1161)</onclick>
+          <visible>!PVR.HasTVChannels</visible>
         </item>
         <item>
           <label>Odśwież EPG</label>
-          <label2>Pobierz najnowszy program z Polish Team.</label2>
+          <label2>Odśwież program TVP. PVR odnawia się codziennie.</label2>
           <icon>fjord/nav9.png</icon>
           <onclick condition="!String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=fjord&amp;refresh=1",return)</onclick>
           <onclick condition="String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=lives",return)</onclick>
@@ -204,9 +197,9 @@
           <label>Ramówka</label>
           <label2>Zobacz, co będzie w telewizji przez kolejne dni.</label2>
           <icon>fjord/nav1.png</icon>
-          <onclick condition="System.AddonIsEnabled(plugin.video.TVP_VOD) + !String.IsEmpty(Window(Home).Property(Fjord.tvready))">RunPlugin(plugin://plugin.video.TVP_VOD/?mode=fjord_plan)</onclick>
-          <onclick condition="!System.AddonIsEnabled(plugin.video.TVP_VOD) | String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(TVGuide)</onclick>
           <visible>[System.AddonIsEnabled(plugin.video.TVP_VOD) + !String.IsEmpty(Window(Home).Property(Fjord.tvready))] | PVR.HasTVChannels</visible>
+          <onclick condition="PVR.HasTVChannels">ActivateWindow(TVGuide)</onclick>
+          <onclick condition="!PVR.HasTVChannels + !String.IsEmpty(Window(Home).Property(Fjord.tvready))">RunPlugin(plugin://plugin.video.TVP_VOD/?mode=fjord_plan)</onclick>
         </item>
         <item>
           <label>Klient IPTV</label>
@@ -214,6 +207,14 @@
           <icon>fjord/nav8.png</icon>
           <onclick condition="!System.HasAddon(pvr.iptvsimple)">InstallAddon(pvr.iptvsimple)</onclick>
           <onclick condition="System.HasAddon(pvr.iptvsimple)">Addon.OpenSettings(pvr.iptvsimple)</onclick>
+        </item>
+        <item>
+          <label>TVP • bez PVR</label>
+          <label2>Otwórz kanały bez klienta IPTV.</label2>
+          <icon>fjord/nav4.png</icon>
+          <visible>!PVR.HasTVChannels + System.AddonIsEnabled(plugin.video.TVP_VOD)</visible>
+          <onclick condition="!String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=fjord",return)</onclick>
+          <onclick condition="String.IsEmpty(Window(Home).Property(Fjord.tvready))">ActivateWindow(Videos,"plugin://plugin.video.TVP_VOD/?mode=lives",return)</onclick>
         </item>
       </content>
     </control>

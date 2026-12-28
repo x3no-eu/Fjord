@@ -202,7 +202,7 @@
             <visible>VideoPlayer.HasTeletext</visible>
           </control>
           <control type="button" id="70046">
-            <onclick>ActivateWindow(osdsubtitlesettings)</onclick>
+            <onclick>RunScript(special://skin/scripts/subtitles.py)</onclick>
             <visible>!VideoPlayer.Content(LiveTV) | VideoPlayer.HasSubtitles</visible>
             <width>142</width>
             <height>74</height>

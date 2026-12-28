@@ -1,0 +1,800 @@
+<?xml version='1.0' encoding='utf-8'?>
+<window id="1162">
+  <defaultcontrol always="true">8300</defaultcontrol>
+  <backgroundcolor>FF090B11</backgroundcolor>
+  <controls>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>fjord/night.jpg</texture>
+      <aspectratio>scale</aspectratio>
+    </control>
+    <control type="image">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>fjord/shadow.png</texture>
+      <aspectratio>scale</aspectratio>
+    </control>
+    <control type="label">
+      <left>80</left>
+      <top>40</top>
+      <width>1300</width>
+      <height>85</height>
+      <label>Muzyka</label>
+      <font>fj66</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <aligny>center</aligny>
+    </control>
+    <control type="label">
+      <left>82</left>
+      <top>121</top>
+      <width>1700</width>
+      <height>48</height>
+      <label>Biblioteka, radia i katalogi</label>
+      <font>fj28</font>
+      <textcolor>FFADC0D2</textcolor>
+      <aligny>center</aligny>
+    </control>
+    <control type="button" id="8300">
+      <left>82</left>
+      <top>190</top>
+      <width>333</width>
+      <height>62</height>
+      <label>Albumy</label>
+      <font>fj25</font>
+      <align>center</align>
+      <aligny>center</aligny>
+      <textcolor>FFFFFFFF</textcolor>
+      <focusedcolor>FF080910</focusedcolor>
+      <onup>8300</onup>
+      <onleft>8300</onleft>
+      <onright>8301</onright>
+      <onclick>ActivateWindow(Music,musicdb://albums/,return)</onclick>
+      <pulseonselect>false</pulseonselect>
+      <texturefocus border="24">fjord/solid.png</texturefocus>
+      <texturenofocus border="24">fjord/soft.png</texturenofocus>
+      <ondown condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</ondown>
+      <ondown condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</ondown>
+      <ondown condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</ondown>
+      <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8300</ondown>
+    </control>
+    <control type="button" id="8301">
+      <left>434</left>
+      <top>190</top>
+      <width>333</width>
+      <height>62</height>
+      <label>Wykonawcy</label>
+      <font>fj25</font>
+      <align>center</align>
+      <aligny>center</aligny>
+      <textcolor>FFFFFFFF</textcolor>
+      <focusedcolor>FF080910</focusedcolor>
+      <onup>8301</onup>
+      <onleft>8300</onleft>
+      <onright>8302</onright>
+      <onclick>ActivateWindow(Music,musicdb://artists/,return)</onclick>
+      <pulseonselect>false</pulseonselect>
+      <texturefocus border="24">fjord/solid.png</texturefocus>
+      <texturenofocus border="24">fjord/soft.png</texturenofocus>
+      <ondown condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</ondown>
+      <ondown condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</ondown>
+      <ondown condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</ondown>
+      <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8301</ondown>
+    </control>
+    <control type="button" id="8302">
+      <left>786</left>
+      <top>190</top>
+      <width>333</width>
+      <height>62</height>
+      <label>Katalog muzyki</label>
+      <font>fj25</font>
+      <align>center</align>
+      <aligny>center</aligny>
+      <textcolor>FFFFFFFF</textcolor>
+      <focusedcolor>FF080910</focusedcolor>
+      <onup>8302</onup>
+      <onleft>8301</onleft>
+      <onright>8303</onright>
+      <onclick condition="System.AddonIsEnabled(plugin.audio.mp3streams)">ActivateWindow(Music,"plugin://plugin.audio.mp3streams/",return)</onclick>
+      <pulseonselect>false</pulseonselect>
+      <texturefocus border="24">fjord/solid.png</texturefocus>
+      <texturenofocus border="24">fjord/soft.png</texturenofocus>
+      <onclick condition="!System.AddonIsEnabled(plugin.audio.mp3streams)">ActivateWindow(AddonBrowser)</onclick>
+      <ondown condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</ondown>
+      <ondown condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</ondown>
+      <ondown condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</ondown>
+      <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8302</ondown>
+    </control>
+    <control type="button" id="8303">
+      <left>1138</left>
+      <top>190</top>
+      <width>333</width>
+      <height>62</height>
+      <label>Radio</label>
+      <font>fj25</font>
+      <align>center</align>
+      <aligny>center</aligny>
+      <textcolor>FFFFFFFF</textcolor>
+      <focusedcolor>FF080910</focusedcolor>
+      <onup>8303</onup>
+      <onleft>8302</onleft>
+      <onright>8304</onright>
+      <onclick condition="System.AddonIsEnabled(plugin.audio.rmfon)">ActivateWindow(Music,"plugin://plugin.audio.rmfon/",return)</onclick>
+      <pulseonselect>false</pulseonselect>
+      <texturefocus border="24">fjord/solid.png</texturefocus>
+      <texturenofocus border="24">fjord/soft.png</texturenofocus>
+      <onclick condition="!System.AddonIsEnabled(plugin.audio.rmfon)">ActivateWindow(AddonBrowser)</onclick>
+      <ondown condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</ondown>
+      <ondown condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</ondown>
+      <ondown condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</ondown>
+      <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8303</ondown>
+    </control>
+    <control type="button" id="8304">
+      <left>1490</left>
+      <top>190</top>
+      <width>333</width>
+      <height>62</height>
+      <label>Odtwarzacz</label>
+      <font>fj25</font>
+      <align>center</align>
+      <aligny>center</aligny>
+      <textcolor>FFFFFFFF</textcolor>
+      <focusedcolor>FF080910</focusedcolor>
+      <onup>8304</onup>
+      <onleft>8303</onleft>
+      <onright>8304</onright>
+      <onclick condition="Player.HasAudio">ActivateWindow(Visualisation)</onclick>
+      <pulseonselect>false</pulseonselect>
+      <texturefocus border="24">fjord/solid.png</texturefocus>
+      <texturenofocus border="24">fjord/soft.png</texturenofocus>
+      <onclick condition="!Player.HasAudio">ActivateWindow(Music)</onclick>
+      <ondown condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</ondown>
+      <ondown condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</ondown>
+      <ondown condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</ondown>
+      <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+      <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+      <ondown>8304</ondown>
+    </control>
+    <control type="group">
+      <control type="list" id="8201">
+        <left>75</left>
+        <top>1367</top>
+        <width>1764</width>
+        <height>319</height>
+        <orientation>horizontal</orientation>
+        <onleft>8300</onleft>
+        <onright>8201</onright>
+        <onback>8300</onback>
+        <preloaditems>1</preloaditems>
+        <scrolltime>180</scrolltime>
+        <content target="music" limit="20">musicdb://recentlyaddedalbums/</content>
+        <itemlayout width="294" height="319">
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </itemlayout>
+        <focusedlayout width="294" height="319">
+          <control type="image">
+            <left>27</left>
+            <top>3</top>
+            <width>240</width>
+            <height>240</height>
+            <texture>fjord/outline272.png</texture>
+            <visible>Control.HasFocus(8201)</visible>
+          </control>
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+            <visible>!Control.HasFocus(8201)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj25</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <visible>Control.HasFocus(8201)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </focusedlayout>
+        <onup condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</onup>
+        <onup condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</onup>
+        <onup condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</onup>
+        <onup>8300</onup>
+        <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+        <ondown>8300</ondown>
+      </control>
+      <control type="list" id="8202">
+        <left>75</left>
+        <top>1715</top>
+        <width>1764</width>
+        <height>319</height>
+        <orientation>horizontal</orientation>
+        <onleft>8300</onleft>
+        <onright>8202</onright>
+        <onback>8300</onback>
+        <preloaditems>1</preloaditems>
+        <scrolltime>180</scrolltime>
+        <content target="music" limit="20">musicdb://albums/</content>
+        <itemlayout width="294" height="319">
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </itemlayout>
+        <focusedlayout width="294" height="319">
+          <control type="image">
+            <left>27</left>
+            <top>3</top>
+            <width>240</width>
+            <height>240</height>
+            <texture>fjord/outline272.png</texture>
+            <visible>Control.HasFocus(8202)</visible>
+          </control>
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+            <visible>!Control.HasFocus(8202)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj25</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <visible>Control.HasFocus(8202)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </focusedlayout>
+        <onup condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</onup>
+        <onup condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</onup>
+        <onup condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</onup>
+        <onup condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</onup>
+        <onup>8300</onup>
+        <ondown>8300</ondown>
+      </control>
+      <control type="list" id="8203">
+        <left>75</left>
+        <top>323</top>
+        <width>1764</width>
+        <height>319</height>
+        <orientation>horizontal</orientation>
+        <onleft>8300</onleft>
+        <onright>8203</onright>
+        <onback>8300</onback>
+        <preloaditems>1</preloaditems>
+        <scrolltime>180</scrolltime>
+        <content>
+          <item id="1">
+            <label>RMF ON</label>
+            <icon>special://home/addons/plugin.audio.rmfon/icon.png</icon>
+            <onclick>ActivateWindow(Music,"plugin://plugin.audio.rmfon/",return)</onclick>
+            <visible>System.AddonIsEnabled(plugin.audio.rmfon)</visible>
+          </item>
+          <item id="2">
+            <label>Radio ZET</label>
+            <icon>special://home/addons/plugin.audio.eurozet/icon.png</icon>
+            <onclick>ActivateWindow(Music,"plugin://plugin.audio.eurozet/",return)</onclick>
+            <visible>System.AddonIsEnabled(plugin.audio.eurozet)</visible>
+          </item>
+          <item id="3">
+            <label>Polskie Radio</label>
+            <icon>special://home/addons/plugin.audio.moje_pr/icon.png</icon>
+            <onclick>ActivateWindow(Music,"plugin://plugin.audio.moje_pr/",return)</onclick>
+            <visible>System.AddonIsEnabled(plugin.audio.moje_pr)</visible>
+          </item>
+          <item id="4">
+            <label>myTuner</label>
+            <icon>special://home/addons/plugin.audio.mytuner/icon.png</icon>
+            <onclick>ActivateWindow(Music,"plugin://plugin.audio.mytuner/",return)</onclick>
+            <visible>System.AddonIsEnabled(plugin.audio.mytuner)</visible>
+          </item>
+          <item id="5">
+            <label>MyRadio</label>
+            <icon>special://home/addons/plugin.audio.myradio/icon.png</icon>
+            <onclick>ActivateWindow(Music,"plugin://plugin.audio.myradio/",return)</onclick>
+            <visible>System.AddonIsEnabled(plugin.audio.myradio)</visible>
+          </item>
+        </content>
+        <itemlayout width="294" height="319">
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </itemlayout>
+        <focusedlayout width="294" height="319">
+          <control type="image">
+            <left>27</left>
+            <top>3</top>
+            <width>240</width>
+            <height>240</height>
+            <texture>fjord/outline272.png</texture>
+            <visible>Control.HasFocus(8203)</visible>
+          </control>
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+            <visible>!Control.HasFocus(8203)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj25</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <visible>Control.HasFocus(8203)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </focusedlayout>
+        <onup>8300</onup>
+        <ondown condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</ondown>
+        <ondown condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</ondown>
+        <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+        <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+        <ondown>8300</ondown>
+        <animation effect="fade" start="100" end="0" time="60" condition="[Control.HasFocus(8205) | Control.HasFocus(8201) | Control.HasFocus(8202)]">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>82</left>
+        <top>272</top>
+        <width>1700</width>
+        <height>45</height>
+        <label>Wybierz radio</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <visible>Integer.IsGreater(Container(8203).NumItems,0)</visible>
+        <animation effect="fade" start="100" end="0" time="60" condition="[Control.HasFocus(8205) | Control.HasFocus(8201) | Control.HasFocus(8202)]">Conditional</animation>
+      </control>
+      <control type="list" id="8204">
+        <left>75</left>
+        <top>671</top>
+        <width>1764</width>
+        <height>319</height>
+        <orientation>horizontal</orientation>
+        <onleft>8300</onleft>
+        <onright>8204</onright>
+        <onback>8300</onback>
+        <preloaditems>1</preloaditems>
+        <scrolltime>180</scrolltime>
+        <content target="music" limit="24">plugin://plugin.audio.rmfon/?mode=radio</content>
+        <itemlayout width="294" height="319">
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </itemlayout>
+        <focusedlayout width="294" height="319">
+          <control type="image">
+            <left>27</left>
+            <top>3</top>
+            <width>240</width>
+            <height>240</height>
+            <texture>fjord/outline272.png</texture>
+            <visible>Control.HasFocus(8204)</visible>
+          </control>
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+            <visible>!Control.HasFocus(8204)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj25</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <visible>Control.HasFocus(8204)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </focusedlayout>
+        <visible>System.AddonIsEnabled(plugin.audio.rmfon)</visible>
+        <onup condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</onup>
+        <onup>8300</onup>
+        <ondown condition="Integer.IsGreater(Container(8205).NumItems,0)">8205</ondown>
+        <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+        <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+        <ondown>8300</ondown>
+        <animation effect="fade" start="100" end="0" time="60" condition="[Control.HasFocus(8201) | Control.HasFocus(8202)]">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>82</left>
+        <top>620</top>
+        <width>1700</width>
+        <height>45</height>
+        <label>Stacje RMF ON</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <visible>Integer.IsGreater(Container(8204).NumItems,0)</visible>
+        <animation effect="fade" start="100" end="0" time="60" condition="[Control.HasFocus(8201) | Control.HasFocus(8202)]">Conditional</animation>
+      </control>
+      <control type="list" id="8205">
+        <left>75</left>
+        <top>1019</top>
+        <width>1764</width>
+        <height>319</height>
+        <orientation>horizontal</orientation>
+        <onleft>8300</onleft>
+        <onright>8205</onright>
+        <onback>8300</onback>
+        <preloaditems>1</preloaditems>
+        <scrolltime>180</scrolltime>
+        <content target="music" limit="24">plugin://plugin.audio.rmfon/?mode=sections&amp;categ=podcasts</content>
+        <itemlayout width="294" height="319">
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </itemlayout>
+        <focusedlayout width="294" height="319">
+          <control type="image">
+            <left>27</left>
+            <top>3</top>
+            <width>240</width>
+            <height>240</height>
+            <texture>fjord/outline272.png</texture>
+            <visible>Control.HasFocus(8205)</visible>
+          </control>
+          <control type="image">
+            <left>33</left>
+            <top>9</top>
+            <width>228</width>
+            <height>228</height>
+            <aspectratio>scale</aspectratio>
+            <texture diffuse="fjord/mask272.png" background="true" fallback="DefaultAlbumCover.png">$INFO[ListItem.Icon]</texture>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj22</font>
+            <textcolor>FFD0D8E4</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>false</scroll>
+            <visible>!Control.HasFocus(8205)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>242</top>
+            <width>284</width>
+            <height>40</height>
+            <label>$INFO[ListItem.Label]</label>
+            <font>fj25</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <visible>Control.HasFocus(8205)</visible>
+          </control>
+          <control type="label">
+            <left>5</left>
+            <top>283</top>
+            <width>284</width>
+            <height>30</height>
+            <label>$INFO[ListItem.Artist]</label>
+            <font>fj22</font>
+            <textcolor>FFB3C2D3</textcolor>
+            <align>center</align>
+            <aligny>center</aligny>
+          </control>
+        </focusedlayout>
+        <visible>System.AddonIsEnabled(plugin.audio.rmfon)</visible>
+        <onup condition="Integer.IsGreater(Container(8204).NumItems,0)">8204</onup>
+        <onup condition="Integer.IsGreater(Container(8203).NumItems,0)">8203</onup>
+        <onup>8300</onup>
+        <ondown condition="Integer.IsGreater(Container(8201).NumItems,0)">8201</ondown>
+        <ondown condition="Integer.IsGreater(Container(8202).NumItems,0)">8202</ondown>
+        <ondown>8300</ondown>
+        <animation effect="fade" start="100" end="0" time="60" condition="[Control.HasFocus(8202)]">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>82</left>
+        <top>968</top>
+        <width>1700</width>
+        <height>45</height>
+        <label>Podcasty RMF ON</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <visible>Integer.IsGreater(Container(8205).NumItems,0)</visible>
+        <animation effect="fade" start="100" end="0" time="60" condition="[Control.HasFocus(8202)]">Conditional</animation>
+      </control>
+      <control type="label">
+        <left>82</left>
+        <top>1316</top>
+        <width>1700</width>
+        <height>45</height>
+        <label>Ostatnio dodane albumy</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <visible>Integer.IsGreater(Container(8201).NumItems,0)</visible>
+      </control>
+      <control type="label">
+        <left>82</left>
+        <top>1664</top>
+        <width>1700</width>
+        <height>45</height>
+        <label>Albumy</label>
+        <font>fj36</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <visible>Integer.IsGreater(Container(8202).NumItems,0)</visible>
+      </control>
+      <animation effect="slide" start="0,0" end="0,-348" time="180" condition="Control.HasFocus(8205) | Control.HasFocus(8201) | Control.HasFocus(8202)">Conditional</animation>
+      <animation effect="slide" start="0,0" end="0,-348" time="180" condition="Control.HasFocus(8201) | Control.HasFocus(8202)">Conditional</animation>
+      <animation effect="slide" start="0,0" end="0,-348" time="180" condition="Control.HasFocus(8202)">Conditional</animation>
+    </control>
+  </controls>
+</window>

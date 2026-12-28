@@ -3,6 +3,12 @@
 Wszystkie istotne zmiany w projekcie Fjord są dokumentowane w tym pliku.
 Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 
+## [0.6.8](docs/releases/0.6.8.md) · wersja testowa
+
+- Dodano ekran Muzyka, półki VOD i lokalne tłumaczenie napisów SRT.
+- Ujednolicono listy Web TV i PVR oraz dodano logotypy na liście 16 stacji.
+- Instalator repozytorium 1.0.1 używa struktury katalogów Kodi 21.
+
 ## [0.6.3]
 
 - Dodano Web TV z 16 stacjami i wspólny wybór źródeł na ekranie TV na żywo.
